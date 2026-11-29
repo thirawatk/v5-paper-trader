@@ -1,95 +1,125 @@
-# 📊 Daily Entry Report — Fri 27 Nov 2026 ICT
+# 📊 Daily Entry Report — Mon 30 Nov 2026 ICT
 
-**Regime: RISK-OFF · US markets CLOSED Thu 26 Nov (Thanksgiving) — last completed session = Wed 25 Nov close · today = half-day Black Friday (13:00 ET / 01:00 ICT Sat) · VIX 26.8 · SPY $716.70 vs $732.71 reclaim gate = CLOSED (−2.19%)**
-**Scan verdict: 0 qualifying candidates (floor 7.0) · Watchlist: 0 🟢 signals (3 names 🔴 WAIT) · Desk book FLAT (cash $7,326.71)**
-**Data caveat: scan ran 04:30 ICT before the Friday open — all prices are Wed 25 Nov closes; no new US session since the last report.**
+**Day verdict: NO NEW ENTRY.** 0 of 4 scan candidates cleared the Thorp 25/40 gate. All four are WATCH-ONLY with defined buy-stop triggers; $2,500 new-entry budget unspent. Scan ran 04:30:52 ICT (1,113 matched / 1,463 universe).
 
 ## 🔍 Full Scan Results
-Scanned: **1,316 stocks** (1,463-name universe; 2,477 liquid market rows pulled) | Candidates: **0** (≥7.0)
+Scanned: 1,113 stocks (2,051 market rows, liquidity floors applied) | Candidates: 4 (score ≥ 7.0)
 
 | Ticker | Score | Price | %Δ | Setup reason |
-|---|---:|---:|---:|---|
-| HAS | 6.5 | $110.58 | −1.48% | RSI 42.4 · above SMA50 $105.55 / SMA200 $94.84, but 6.5% under SMA20 $118.26 — pullback in a higher-timeframe uptrend, 0.5pt below floor |
-| HRB | 6.0 | $47.33 | +3.45% | RSI 44.9 · reclaimed SMA50 $46.94 on a +3.5% day, still below SMA20 $50.02 |
-| MDT | 6.0 | $96.06 | −0.07% | RSI 42.8 · holds SMA50 $94.89 / SMA200 $88.16, below SMA20 $100.63 — large-cap dip |
+|---|---|---|---|---|
+| HAS | 8.0 🆕 | $109.09 | -1.35% | PULLBACK — 9% slide from $120s, 3.5% above SMA50, below SMA20; RSI 39.6, Stoch 8.3, Vol 0.53x |
+| HRB | 7.5 🆕 | $47.15 | -0.38% | PULLBACK — -18.9% off 52w high, basing on SMA50/100 confluence ($46.7–47.0); RSI 44.2, Stoch 21.2 |
+| MDT | 7.5 🆕 | $95.41 | -0.68% | PULLBACK — post-earnings gap hold above SMA50 $94.87; RSI 41.2, Stoch 15.0, Vol 0.47x |
+| SJM | 7.5 🆕 | $126.86 | -2.46% | PULLBACK — gap-down retest of SMA50 $125.57; RSI 43.1, Stoch 37.1, 💰CMF+ 0.106 |
 
-Near-misses only — all below the 7.0 quality floor. All three carry negative CMF (HAS −0.151, HRB −0.026, MDT −0.049) and negative MACD histogram → no accumulation signature. No expert briefs issued for sub-floor names.
+_Scanner RSI is TradingView-based; expert briefs use Yahoo RSI14 (HAS 40.8 / HRB 44.2 / MDT 41.3 / SJM 44.3) — ~1pt methodology gap, no decision impact._
 
-## ⚡ Intra-Day Watchlist Snapshot (informational — Wed 25 Nov close)
+## ⚡ Intra-Day Watchlist Snapshot (informational — Fri 27 Nov 22:30 ICT)
+
 | Ticker | Price | %Δ | RSI | Vol | SMA 20 | SMA 50 | SMA 100 | 5d | Verdict |
-|---|---:|---:|---:|---:|---:|---:|---:|---|---|
-| GOOG | $270.98 | −2.02% | 42.8 | 0.93× | $280.97 | $315.29 | $329.65 | 4🔴/1🟢 | watch |
-| RDDT | $91.51 | +1.30% | 47.5 | 0.53× | $96.48 | $128.93 | $147.28 | 2🔴/3🟢 | watch |
-| GDDY | $105.14 | +2.80% | 27.6 | 0.78× | $110.19 | $105.45 | $100.27 | 2🔴/3🟢 | 🔴 WAIT |
-| NVDU | $54.03 | −7.67% | 33.3 | 1.06× | $80.92 | $116.59 | $124.21 | 4🔴/1🟢 | not tradable (2× NVDA proxy) |
-| ZS | $230.86 | −0.33% | 64.9 | 1.33× | $210.00 | $214.71 | $190.12 | 2🔴/3🟢 | context only — no signal (flat book) |
-| BCC | $67.63 | +2.83% | 35.5 | 0.99× | $69.98 | $73.32 | $76.12 | 2🔴/3🟢 | watch |
-| FBK | $52.52 | +0.27% | 37.0 | 0.73× | $53.77 | $53.04 | $55.78 | 2🔴/3🟢 | watch |
-| AMZN | $244.43 | −3.12% | 40.0 | 1.13× | $257.19 | $255.12 | $255.34 | 4🔴/1🟢 | context only — no signal (flat book) |
-| MRVL | $130.93 | −0.49% | 49.0 | 0.81× | $154.97 | $215.01 | $215.38 | 4🔴/1🟢 | watch |
-| GEV | $715.00 | −0.78% | 42.4 | 1.22× | $796.18 | $883.89 | $936.52 | 4🔴/1🟢 | watch (sizing constraint) |
-| MKSI | $183.82 | −3.92% | 52.4 | 1.36× | $203.19 | $227.96 | $262.29 | 4🔴/1🟢 | retired — no plan |
-| OPEN | $1.26 | +6.78% | 32.1 | 1.13× | $1.45 | $1.94 | $2.81 | 3🔴/2🟢 | watch |
-| ACMR | $40.28 | −0.15% | 51.2 | 1.14× | $45.22 | $58.32 | $69.40 | 3🔴/2🟢 | 🔴 WAIT |
-| AMKR | $32.02 | +0.66% | 52.9 | 1.10× | $35.07 | $42.92 | $49.00 | 3🔴/2🟢 | watch |
-| CRWV | $42.57 | −0.08% | 49.0 | 1.14× | $49.59 | $65.72 | $75.58 | 4🔴/1🟢 | 🔴 WAIT |
-| WTM | $2,213.07 | +0.11% | 31.9 | 0.86× | $2,254.41 | $2,159.75 | $2,145.93 | 1🔴/4🟢 | watch |
-| ITRN | $43.70 | −2.91% | 31.7 | 1.57× | $48.93 | $50.50 | $51.98 | 4🔴/1🟢 | 🔴 STAND DOWN (<$48.76 pivot) |
-| NVDA | $149.30 | −3.91% | 37.7 | 1.04× | $172.48 | $203.65 | $208.62 | 4🔴/1🟢 | watch |
-
-Note: the job brief still lists ZS/AMZN as held, but the monitor POSITIONS dict is `{}` — both were closed (ZS 17 Nov, AMZN 20 Nov). The dict is the book of record; neither is a new-entry candidate either way.
+|---|---|---|---|---|---|---|---|---|---|
+| GOOG | $269.26 | -0.63% | 40.10 | 0.20x | $280.32 | $313.80 | $328.76 | 4🔴/1🟢 | — |
+| RDDT | $94.84 | +3.64% | 49.70 | 0.07x | $94.74 | $127.77 | $146.28 | 1🔴/4🟢 | — |
+| GDDY | $105.56 | +0.40% | 34.30 | 0.09x | $110.17 | $105.60 | $100.46 | 1🔴/4🟢 | WAIT |
+| NVDU | $52.39 | -3.04% | 29.30 | 0.41x | $77.26 | $114.92 | $123.50 | 4🔴/1🟢 | — |
+| ZS | $233.54 | +1.16% | 70.60 | 0.25x | $209.29 | $215.44 | $191.02 | 2🔴/3🟢 | — (held book ref) |
+| BCC | $67.90 | +0.40% | 43.50 | 0.04x | $69.49 | $73.17 | $76.08 | 1🔴/4🟢 | — |
+| FBK | $52.73 | +0.40% | 39.40 | 0.03x | $53.73 | $53.02 | $55.75 | 1🔴/4🟢 | — |
+| AMZN | $251.29 | +2.81% | 45.30 | 0.16x | $257.56 | $255.12 | $255.41 | 3🔴/2🟢 | — (held book ref) |
+| MRVL | $137.24 | +4.82% | 48.40 | 0.22x | $150.91 | $212.94 | $214.43 | 3🔴/2🟢 | — |
+| GEV | $725.07 | +1.41% | 43.40 | 0.17x | $788.04 | $879.90 | $933.06 | 3🔴/2🟢 | — |
+| MKSI | $185.05 | +0.67% | 47.30 | 0.07x | $201.63 | $226.86 | $260.65 | 3🔴/2🟢 | — |
+| OPEN | $1.34 | +6.35% | 47.40 | 0.18x | $1.42 | $1.92 | $2.78 | 3🔴/2🟢 | — |
+| ACMR | $42.98 | +6.70% | 47.90 | 0.33x | $44.90 | $57.82 | $68.85 | 3🔴/2🟢 | WAIT |
+| AMKR | $33.06 | +3.23% | 50.50 | 0.11x | $34.67 | $42.63 | $48.66 | 2🔴/3🟢 | — |
+| CRWV | $42.15 | -0.97% | 45.90 | 0.29x | $48.66 | $64.96 | $75.10 | 4🔴/1🟢 | WAIT |
+| WTM | $2202.79 | -0.46% | 39.50 | 0.06x | $2252.28 | $2162.64 | $2146.28 | 2🔴/3🟢 | — |
+| ITRN | $45.15 | +3.32% | 37.40 | 0.16x | $48.52 | $50.35 | $51.89 | 3🔴/2🟢 | — |
+| NVDA | $147.21 | -1.40% | 34.60 | 0.22x | $169.16 | $202.21 | $208.05 | 4🔴/1🟢 | — |
 
 ## 📍 Entry Verdicts & Levels (new entries only)
-| Ticker | Verdict | Regime | Entry Zone | Stop | TP | Trigger/Notes |
+
+| Ticker | Verdict | Regime | Entry Zone (buy-stop) | Stop | TP2 | Trigger/Notes |
 |---|---|---|---|---|---|---|
-| GDDY | 🔴 WAIT | DOWNTREND | — | — | — | RSI 27.6 oversold but below SMA50 $105.45 — structurally broken; needs reclaim + green close |
-| ACMR | 🔴 WAIT | DOWNTREND | — | — | — | Below all SMAs; needs green close > SMA20 $45.22 — knife, no market-buy |
-| CRWV | 🔴 WAIT | DOWNTREND | — | — | — | Below all SMAs; needs green close > SMA20 $49.59; fib 78.6% $51.78 below |
-| **—** | **🚫 NO NEW ENTRY** | RISK-OFF | — | — | — | 0 qualifying candidates; no 🟢 verdicts; SPY gate closed |
+| HAS | 🟡 WATCH | PULLBACK | $111.52 (above 11-25 high $111.47) | $108.15 (below 11-25 low $108.20) | $116.95 | NOT PRINTED — needs SOS close > $111.47 on ≥2.5M; scanner ATR stop $102.80 |
+| HRB | 🟡 WATCH | PULLBACK | $48.15 (above 11-25 high) | $45.74 (below 11-25 low $45.76) | $51.45 | NOT PRINTED — needs close > $48.15 / 11-19 SOW high $48.58; scanner stop $43.71 |
+| MDT | 🟡 WATCH | PULLBACK | $96.95 (above 11-27 high $96.90) | $94.55 (below 11-27 low $94.60) | $102.08 | NOT PRINTED — needs SOS close > $97.20 (AR high) on ≥10M; scanner stop $90.07 |
+| SJM | 🟡 WATCH | PULLBACK | $132.85 (above 11-25 high $132.78) | $125.00 (below 11-24 gap low $125.10) | $136.85 | NOT PRINTED — needs reclaim of SMA20 $131.34 + SOS > $132.78; scanner stop $118.87 |
 
 ## 🧠 3-Expert Analysis (delegate_task — 3 independent subagents per ticker)
-**No surviving tickers → 0 delegations.** Thorp / Wyckoff / Medallion briefs are issued only for 🟢 survivors; the scan returned none (best score 6.5 vs 7.0 floor) and every watchlist verdict is 🔴 WAIT or no-signal. No placeholder verdicts written.
 
-Consensus: **NO BET — stay in cash.** Budget $2,500 → **$0 deployed.** Thorp litmus: with SPY 2.2% below its reclaim gate and VIX 26.8, cash carries the better risk-adjusted expectancy than any sub-floor setup.
+### HAS | Entry $111.52 | Stop $108.15 | TP1 $113.00 | TP2 $116.95 | R:R 1.6 | Trigger: NOT PRINTED — Friday half-session closed in bottom third, no SOS close > $111.47 on ≥2.5M.
+| Expert | Verdict | Conf | Action |
+|---|---|---|---|
+| Thorp | NO BET — 17/40 | MED | Stand down: buying 3.5% above SMA50 = pre-support; down-day volume (3.5M, 3.07M) distributive, not climactic |
+| Wyckoff | WAIT — Phase B | MED | Buy-stop $111.52 above 11-25 bar; stop $108.15 below 11-25 low; invalidation close < $108.20 (=SOW) |
+| Medallion | WEAK | LOW | 5d ~55% / 10d ~58% / 20d ~59% vs ~55–60% unconditional — edge inside noise; pullback has NOT reached SMA50 |
+Consensus: NO ENTRY (0/3 for; direction long-only if triggered) | Size 0 sh (if forced: 13 sh = $1,449, notional cap binds, risk $44) | Stop $108.15 | Invalidation close < $108.20 | Catalyst risk: none until ~Feb 9 earnings | Do NOT chase: no market-buy above $111.52, no entry while SMA20 rolls down | Budget $2,500
+
+### HRB | Entry $48.15 | Stop $45.74 | TP1 $49.90 | TP2 $51.45 | R:R 1.4 | Trigger: NOT PRINTED — 11-25 wide-range reversal unconfirmed; $48.15/$48.58 untaken.
+| Expert | Verdict | Conf | Action |
+|---|---|---|---|
+| Thorp | NO BET — 21/40 | MED | Score <25: no structural edge; 11-25 volume only 0.84x avg — expansion without demand expansion |
+| Wyckoff | WAIT — Phase C | MED | Spring 11-23 (44.77) constructive but unconfirmed; buy-stop $48.15; stop $45.74; invalidation close < $44.77 |
+| Medallion | WEAK | LOW | 5d ~56% / 10d ~58% / 20d ~60%; drift/beta not signal; early-Dec fiscal Q2 gap risk unquantified |
+Consensus: NO ENTRY (0/3) | Size 0 sh (if forced: 31 sh = $1,477, risk $60) | Stop $45.74 | Invalidation close < $44.77 | Catalyst risk: fiscal Q2 report early Dec (seasonally weak quarter) can gap through the stop | Do NOT buy-stop inside $48.15–$48.58 supply without ≥1.8M volume close | Budget $2,500
+
+### MDT | Entry $96.95 | Stop $94.55 | TP1 $100.00 | TP2 $102.08 | R:R 2.1 | Trigger: NOT PRINTED — 11-27 opened at high, closed lower third (distribution); needs SOS close > $97.20 on ≥10M.
+| Expert | Verdict | Conf | Action |
+|---|---|---|---|
+| Thorp | NO BET — 21/40 | MED | Negative-gap drift runs against longs; scanner plan only 1.77R to its own TP2; 20M shares overhead 97.4–100.9 |
+| Wyckoff | WAIT — Phase B | MED | SC 11-24 (20.05M, low 94.49), AR 97.16, ST 94.60; no spring/SOS/LPS yet; buy-stop $96.95, stop $94.55, invalidation close < $94.49 |
+| Medallion | WEAK | LOW | 5d ~52% / 10d ~53% / 20d ~55% — at/below unconditional; "SMA50 hold" is a 0.2-ATR cushion, half-session volume artifact |
+Consensus: NO ENTRY (0/3) | Size 0 sh (if forced: 16 sh = $1,551, risk $46) | Stop $94.55 | Invalidation close < $94.49 | Catalyst risk: low (Q2 print likely already 11-24); gap-zone supply is the real cap | Do NOT front-run before AR-high reclaim with volume | Budget $2,500
+
+### SJM | Entry $132.85 | Stop $125.00 | TP1 $136.20 | TP2 $136.85 | R:R 0.5 | Trigger: NOT PRINTED — Friday closed at 12% of range, gap fill failing; needs SOS > $132.78.
+| Expert | Verdict | Conf | Action |
+|---|---|---|---|
+| Thorp | NO BET — 17/40 | MED | Geometry broken: TP1 only 0.76R from trigger, stop sits above the 11-24 gap low — routine sweep ejects |
+| Wyckoff | WAIT — Phase C | MED | Spring 11-24 (125.10) + ST 11-25; 11-27 weak test, inconclusive. Buy-stop $132.85, stop $125.00, invalidation close < $125.10 |
+| Medallion | WEAK | LOW | 5d ~50% / 10d ~49% / 20d ~50% — no edge; negative post-earnings drift persists 20–60 sessions; staples low dispersion |
+Consensus: NO ENTRY (0/3) | Size 0 sh (if forced: 11 sh = $1,436, risk $46) | Stop $125.00 | Invalidation close < $125.10 | Catalyst risk: low (Q2 likely 11-24); failing gap fill is the tell against | Do NOT buy the thin $126–128 LVN air pocket; require LPS > $128 first | Budget $2,500
 
 ## 🚨 Active Positions — informational only (owned by 906420a9f2e2)
-| Ticker | Price | Entry | P&L | Regime | RSI | ATR | Monitor flag |
-|---|---:|---:|---:|---|---:|---:|---|
-| — | — | — | — | RISK-OFF | — | — | POSITIONS = {} — book FLAT |
 
-- Monitor run 04:30 ICT: open positions 0 · exit signals 0. Position actions remain with job 906420a9f2e2 — nothing re-decided here.
-- Last lifecycles: ZS closed 17 Nov (+$568.40, +25.3%); AMZN closed 20 Nov (−$22.69).
-- Re-entry gate: SPY close > $732.71 plus a fresh 🟢 setup — SPY $716.70 (gate closed).
+| Ticker | Price | Entry | P&L | Regime | RSI | ATR | Monitor flag |
+|---|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — | Monitor: 0 open positions, 0 exit signals (Fri 27 Nov 22:30) |
+
+Per the 23 Nov ruling the paper desk is flat — cash $7,326.71; AMZN stopped 20 Nov @ $253.44 (life-cycle −$22.69). No exit flags exist. Any ZS/AMZN book reference is context only — **pending 04:30 position review** by job 906420a9f2e2.
 
 ## 📈 Journey Snapshot
+
 | Account | Capital | Deployed | Total | Today | Target |
-|---|---:|---:|---:|---:|---:|
-| Journey | $9,583.97 | $466.92 (5/5) | $10,050.89 (+0.51%) | $0.00 (0.00%) | $100/day |
+|---|---|---|---|---|---|
+| Journey (paper) | $9,583.97 | $466.92 (5/5) | $10,050.89 🟢 +0.51% | $+0.00 (0.00%) | $100/day (1%) |
 
 | Ticker | Entry→ | R | Days | Status |
-|---|---|---:|---:|---|
-| ARKW | $154.06→$151.38 | −0.4R | 4d | 🔴 |
-| HUBS | $240.51→$239.86 | −0.0R | 4d | 🔴 |
-| ZM | $109.84→$106.30 | −0.5R | 4d | 🔴 |
-| DXC | $14.98→$14.96 | −0.0R | 19d | 🔴 |
-| ALKS | $49.95→$51.07 | +0.3R | 2d | 🟢 |
+|---|---|---|---|---|
+| ARKW | $154.06→$151.38 | -0.4R | 4d | 🔴 |
+| HUBS | $240.51→$239.86 | -0.0R | 4d | 🔴 |
+| ZM | $109.84→$106.30 | -0.5R | 4d | 🔴 |
+| DXC | $14.98→$15.23 | +0.1R | 20d | 🟢 |
+| ALKS | $49.95→$50.99 | +0.3R | 3d | 🟢 |
 
-Stats: W4/L4 (50% WR) · total +0.56R · avg +0.07R/trade · P&L +$50.88 · PF 1.14 · max DD 1.7% · 1,422 stocks scanned · VIX 26.8
-
-## 🌐 LT DCA Context (informational — owned by job e2e9a512dcf0, already alerted this morning)
-| Ticker | Price | RSI | 52w DD | Trigger |
-|---|---:|---:|---:|---|
-| VOO | $658.87 | 44.0 | −8.3% | Below SMA100 $697.38 — deep-value DCA window open (long-term hold, never a desk trade) |
-| VXUS | $78.02 | 40.8 | −12.0% | Below SMA100 $84.61 — deep-value DCA window open (long-term hold, never a desk trade) |
+Stats: 8 trades | W4/L4 (50%) | PF 1.14 | Max DD 1.7% | Total +0.56R (+$50.88) | vs target 51%
 
 ## 📋 SUMMARY — All Entry Points
+
 | Ticker | Side | Entry | Stop | TP1 | TP2 | R:R | Trigger State | Expert Consensus | Budget $2,500 |
 |---|---|---|---|---|---|---|---|---|---|
-| — | NONE | — | — | — | — | — | NO TRIGGER (0 ≥7.0 · all WAIT · SPY gate closed) | NO BET — cash | $0 / $2,500 |
+| HAS | LONG (conditional) | $111.52 | $108.15 | $113.00 (0.4R) | $116.95 (1.6R) | 1.6 | NOT PRINTED | 0/3 — NO BET 17/40 · WAIT · WEAK | $0 committed |
+| HRB | LONG (conditional) | $48.15 | $45.74 | $49.90 (0.7R) | $51.45 (1.4R) | 1.4 | NOT PRINTED | 0/3 — NO BET 21/40 · WAIT · WEAK | $0 committed |
+| MDT | LONG (conditional) | $96.95 | $94.55 | $100.00 (1.3R) | $102.08 (2.1R) | 2.1 | NOT PRINTED | 0/3 — NO BET 21/40 · WAIT · WEAK | $0 committed |
+| SJM | LONG (conditional) | $132.85 | $125.00 | $136.20 (0.4R) | $136.85 (0.5R) | 0.5 | NOT PRINTED | 0/3 — NO BET 17/40 · WAIT · WEAK | $0 committed |
 
 ## 🏁 Final Results (3-expert consensus on the day's best entry)
+
 | Ticker | Best Call | Direction | Size | Entry | Stop | TP | R:R | Expert Consensus | Invalidation | Catalyst risk | Budget $2,500 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| — | No qualifying entry | FLAT | 0 sh | — | — | — | — | No candidate ≥7.0; watchlist all WAIT; 0 delegations | — | Half-day tape (13:00 ET close) — thin liquidity, weekend gap risk | $0 / $2,500 |
+| HAS | NO TRADE | — | 0 sh | — | — | — | — | 3/3 against (17/40) | n/a | None until Feb earnings | $2,500 available |
+| HRB | NO TRADE (watch #1) | — | 0 sh | — | — | — | — | 3/3 against (21/40) | n/a | Early-Dec fiscal Q2 gap | $2,500 available |
+| MDT | NO TRADE (watch #2) | — | 0 sh | — | — | — | — | 3/3 against (21/40) | n/a | Low — Q2 likely already printed | $2,500 available |
+| SJM | NO TRADE | — | 0 sh | — | — | — | — | 3/3 against (17/40) | n/a | Low — gap fill failing | $2,500 available |
 
-**Bottom line:** No trade. Zero qualifying setups, SPY $716.70 vs $732.71 reclaim gate (−2.19%), VIX 26.8, book flat with $7,326.71 cash. Re-engage only on a green trigger above the listed SMA levels with the SPY gate open. Next full session: Monday 30 Nov.
+**Bottom line:** Nothing to buy at Monday's open. Four valid pullback watches, all sub-threshold on the Thorp edge score and unconfirmed on Wyckoff triggers. Best of the weak lot: HRB (21/40) — spring at $44.77 with a defined invalidation — but its early-December earnings gap risk makes it untouchable until the report clears. Re-evaluate only if a candidate prints its buy-stop trigger on ≥1.8–2.5M volume; otherwise sit in cash.
