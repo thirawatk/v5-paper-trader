@@ -1,4 +1,4 @@
-# 📊 Long-Term Entry Report — Sat 28 Nov 2026 04:30 ICT
+# 📊 Long-Term Entry Report — Mon 30 Nov 2026 04:30 ICT
 
 ## 📊 VOO Long-Term Entry Alert
 
