@@ -1,41 +1,40 @@
-# 📡 Entry Monitor Report — Thu 03 Dec 2026 20:30 ICT
+# 📡 Entry Monitor Report — Thu 03 Dec 2026 21:30 ICT
 
 ## 1️⃣ Watchlist Snapshot
 
 | Ticker | Price | Δ% | RSI | Vol | SMA20 | SMA50 | SMA100 | Regime | 5d |
 |--------|------:|:--:|---:|---:|------:|------:|-------:|--------|----:|
-| GOOG | $288.49 | -2.73% | 48.90 | 0.80x | $282.59 | $310.54 | $326.94 | BOUNCE | 2🔴/3🟢 |
-| RDDT | $97.18 | -1.64% | 39.00 | 0.64x | $95.33 | $124.28 | $143.22 | BOUNCE | 1🔴/4🟢 |
-| GDDY | $103.30 | +1.77% | 32.40 | 1.45x | $108.09 | $105.70 | $100.84 | DOWNTREND | 2🔴/3🟢 |
-| NVDU | $55.74 | -5.91% | 35.30 | 0.64x | $68.73 | $109.78 | $121.48 | DOWNTREND | 2🔴/3🟢 |
-| ZS | $264.94 | +2.73% | 80.50 | 0.88x | $214.42 | $218.93 | $194.63 | UPTREND | 2🔴/3🟢 |
-| BCC | $65.20 | +0.88% | 36.60 | 0.81x | $67.86 | $72.48 | $75.81 | DOWNTREND | 2🔴/3🟢 |
-| FBK | $51.06 | -0.58% | 24.50 | 0.94x | $53.29 | $52.91 | $55.60 | DOWNTREND | 3🔴/2🟢 |
-| AMZN | $262.47 | -0.00% | 47.70 | 1.13x | $260.05 | $255.51 | $255.88 | UPTREND | 2🔴/3🟢 |
-| MRVL | $153.92 | +0.16% | 43.40 | 1.47x | $146.71 | $206.78 | $212.03 | BOUNCE | 1🔴/4🟢 |
-| GEV | $819.28 | +2.06% | 51.50 | 0.69x | $776.55 | $871.33 | $925.05 | BOUNCE | 1🔴/4🟢 |
-| MKSI | $210.47 | +0.01% | 43.70 | 0.64x | $202.64 | $223.95 | $256.00 | BOUNCE | 1🔴/4🟢 |
-| OPEN | $1.18 | -0.42% | 41.50 | 1.19x | $1.33 | $1.83 | $2.67 | DOWNTREND | 2🔴/3🟢 |
-| ACMR | $45.14 | -4.43% | 39.70 | 0.52x | $45.08 | $56.25 | $67.21 | BOUNCE | 2🔴/3🟢 |
-| AMKR | $34.67 | -6.17% | 43.20 | 0.82x | $34.39 | $41.65 | $47.66 | BOUNCE | 1🔴/4🟢 |
-| CRWV | $52.11 | +2.12% | 40.50 | 0.61x | $48.37 | $62.95 | $74.01 | BOUNCE | 1🔴/4🟢 |
+| GOOG | $286.67 | -0.63% | 45.40 | 0.05x | $282.56 | $309.58 | $326.23 | BOUNCE | 2🔴/3🟢 |
+| RDDT | $94.70 | -2.55% | 43.10 | 0.02x | $94.97 | $123.13 | $142.13 | DOWNTREND | 2🔴/3🟢 |
+| GDDY | $101.45 | -1.79% | 31.70 | 0.05x | $107.24 | $105.80 | $100.94 | DOWNTREND | 3🔴/2🟢 |
+| NVDU | $52.20 | -6.35% | 36.90 | 0.17x | $65.84 | $107.98 | $120.69 | DOWNTREND | 2🔴/3🟢 |
+| ZS | $294.63 | +11.21% | 84.80 | 0.12x | $217.93 | $220.53 | $196.06 | UPTREND | 1🔴/4🟢 |
+| BCC | $64.46 | -1.13% | 38.70 | 0.01x | $67.18 | $72.22 | $75.72 | DOWNTREND | 3🔴/2🟢 |
+| FBK | $49.63 | -2.80% | 21.50 | 0.02x | $52.98 | $52.85 | $55.51 | DOWNTREND | 4🔴/1🟢 |
+| AMZN | $257.36 | -1.95% | 44.00 | 0.05x | $259.62 | $255.67 | $255.98 | PULLBACK | 2🔴/3🟢 |
+| MRVL | $156.14 | +1.44% | 46.20 | 0.05x | $146.53 | $204.68 | $211.36 | BOUNCE | 0🔴/5🟢 |
+| GEV | $834.90 | +1.91% | 52.20 | 0.03x | $776.65 | $868.99 | $922.74 | BOUNCE | 0🔴/5🟢 |
+| MKSI | $217.50 | +3.34% | 48.40 | 0.03x | $203.76 | $223.05 | $254.59 | BOUNCE | 0🔴/5🟢 |
+| OPEN | $1.15 | -2.12% | 45.90 | 0.04x | $1.29 | $1.80 | $2.63 | DOWNTREND | 3🔴/2🟢 |
+| ACMR | $45.76 | +1.37% | 43.80 | 0.02x | $45.14 | $55.55 | $66.68 | BOUNCE | 1🔴/4🟢 |
+| AMKR | $35.04 | +1.07% | 45.80 | 0.03x | $34.36 | $41.29 | $47.30 | BOUNCE | 1🔴/4🟢 |
+| CRWV | $52.83 | +1.38% | 45.50 | 0.03x | $48.59 | $62.27 | $73.74 | BOUNCE | 0🔴/5🟢 |
 | WTM | $2111.67 | +0.26% | 17.00 | 0.68x | $2226.67 | $2166.43 | $2144.49 | DOWNTREND | 3🔴/2🟢 |
-| ITRN | $49.11 | +3.02% | 47.40 | 1.09x | $47.83 | $50.08 | $51.64 | BOUNCE | 1🔴/4🟢 |
-| NVDA | $151.72 | -3.16% | 40.50 | 0.55x | $161.70 | $197.93 | $206.52 | DOWNTREND | 2🔴/3🟢 |
+| ITRN | $48.97 | -0.29% | 49.60 | 0.01x | $47.63 | $50.02 | $51.58 | BOUNCE | 1🔴/4🟢 |
+| NVDA | $147.14 | -3.02% | 41.60 | 0.06x | $159.05 | $196.36 | $205.87 | DOWNTREND | 2🔴/3🟢 |
 
 ## 2️⃣ Entry Verdicts
 
 | Ticker | Price | Δ% | RSI | Verdict / Plan |
 |--------|------:|---:|:--:|---------------|
-| GOOG | $288.49 | -2.73% | 48.90 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE \| Entry unclear |
-| GDDY | $103.30 | +1.77% | 32.40 | 📍 **VERDICT: 🔴 WAIT** \| DOWNTREND \| Below SMA50 structurally broken |
-| AMZN | $262.47 | -0.00% | 47.70 | 📍 **VERDICT: 🟢 UPTREND** \| Entry on dip: $257.78–$252.35 \| Stop: $236.59 \| TP: $275.34 |
-| MRVL | $153.92 | +0.16% | 43.40 | 📍 **VERDICT: ⚠️ BOUNCE** \| Risky \| Wait for SMA50 reclaim (>$206.78) \| Entry then: $206.78 |
-| GEV | $819.28 | +2.06% | 51.50 | 📍 **VERDICT: ⚠️ BOUNCE** \| Risky \| Wait for SMA50 reclaim (>$871.33) \| Entry then: $871.33 |
-| MKSI | $210.47 | +0.01% | 43.70 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
-| ACMR | $45.14 | -4.43% | 39.70 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
-| AMKR | $34.67 | -6.17% | 43.20 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
-| CRWV | $52.11 | +2.12% | 40.50 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
+| GOOG | $286.67 | -0.63% | 45.40 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE \| Entry unclear |
+| AMZN | $257.36 | -1.95% | 44.00 | 📍 **VERDICT: 🟡 NEAR ENTRY** \| PULLBACK \| Entry: $255.67 (SMA50) \| Stop: $240.41 \| TP1: $259.62 \| Confirmation: close >$259.62 or MACD hist >0 |
+| MRVL | $156.14 | +1.44% | 46.20 | 📍 **VERDICT: ⚠️ BOUNCE** \| Risky \| Wait for SMA50 reclaim (>$204.68) \| Entry then: $204.68 |
+| GEV | $834.90 | +1.91% | 52.20 | 📍 **VERDICT: ⚠️ BOUNCE** \| Risky \| Wait for SMA50 reclaim (>$868.99) \| Entry then: $868.99 |
+| MKSI | $217.50 | +3.34% | 48.40 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
+| ACMR | $45.76 | +1.37% | 43.80 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
+| AMKR | $35.04 | +1.07% | 45.80 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
+| CRWV | $52.83 | +1.38% | 45.50 | 📍 **VERDICT: ⏳ MONITOR** \| Regime: BOUNCE |
 
 ## 3️⃣ Exit Signals
 
@@ -44,5 +43,5 @@
 
 ## 4️⃣ Summary
 
-- Tickers watched: 18 | Entry verdicts: 9 | Exit signals: 0 | Open positions: 0
+- Tickers watched: 18 | Entry verdicts: 8 | Exit signals: 0 | Open positions: 0
 
