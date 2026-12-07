@@ -1,110 +1,94 @@
-# 📊 Daily Entry Report — Fri 04 Dec 2026 ICT
+# 📊 Daily Entry Report — Tue 08 Dec 2026 ICT
 
 ## 🔍 Full Scan Results
-Scanned: **1,327 stocks** (TradingView bulk) | Qualifying ≥7.0: **2**
-Market rows pulled: 2,533 | Universe file: 1,463
+Scanned: 1,309 stocks (2,454 rows pulled) | Candidates: **1** (score ≥ 7.0)
 
 | Ticker | Score | Price | %Δ | Setup reason |
 |--------|------:|------:|----:|--------------|
-| ACGL | 7.50 | $104.36 | -1.76% | PULLBACK · RSI 42 · Stoch 13.8 · Vol 0.74x · $34.0B |
-| BR | 7.25 | $178.93 | -1.76% | PULLBACK · RSI 42.8 · Stoch 13.9 · Vol 1.27x · CMF+ · $20.2B |
+| ASO | 7.0 | $62.03 | -6.63% | PULLBACK — RSI 39.9, Stoch 5.0, vol 2.0x; 6th straight lower close into SMA50 $61.95 |
 
-Both are **oversold-depth pullbacks, not trend continuations** — an important distinction this report tests below.
+**Scan stats:** Universe file 1,463 tickers; 1,309 actually priced; only ASO cleared the 7.0 composite bar. Weakest scan in weeks — 14 of 15 watchlist names are still in DOWNTREND regime.
 
 ## ⚡ Intra-Day Watchlist Snapshot (informational)
-
 | Ticker | Price | %Δ | RSI | Vol | SMA 20 | SMA 50 | SMA 100 | 5d | Verdict |
-|--------|------:|----:|---:|----:|-------:|-------:|--------:|:--:|---------|
-| GOOG | $287.74 | -0.26% | 45.9 | 0.57x | $282.62 | $309.60 | $326.24 | 2🔴/3🟢 | ⏳ MONITOR |
-| RDDT | $97.57 | +0.40% | 47.0 | 0.57x | $95.11 | $123.19 | $142.16 | 1🔴/4🟢 | — |
-| GDDY | $98.15 | -4.99% | 28.5 | 1.27x | $107.08 | $105.74 | $100.91 | 3🔴/2🟢 | DOWNTREND |
-| BCC | $65.02 | -0.28% | 40.2 | 0.84x | $67.21 | $72.23 | $75.72 | 3🔴/2🟢 | DOWNTREND |
-| FBK | $49.89 | -2.29% | 22.2 | 1.34x | $53.00 | $52.86 | $55.51 | 4🔴/1🟢 | DOWNTREND |
-| MRVL | $161.45 | +4.89% | 48.7 | 1.08x | $146.79 | $204.79 | $211.42 | 0🔴/5🟢 | ⚠️ BOUNCE |
-| GEV | $841.39 | +2.70% | 53.0 | 0.66x | $776.97 | $869.12 | $922.80 | 0🔴/5🟢 | ⚠️ BOUNCE |
-| MKSI | $223.27 | +6.08% | 50.7 | 0.76x | $204.05 | $223.16 | $254.64 | 0🔴/5🟢 | 🟢 UPTREND |
-| NVDA | $150.57 | -0.76% | 42.9 | 0.69x | $159.22 | $196.43 | $205.90 | 2🔴/3🟢 | DOWNTREND |
-| ACMR | $45.95 | +1.79% | 44.2 | 0.73x | $45.15 | $55.55 | $66.68 | 1🔴/4🟢 | ⏳ MONITOR |
-| AMKR | $36.24 | +4.53% | 48.3 | 0.61x | $34.42 | $41.31 | $47.32 | 1🔴/4🟢 | ⏳ MONITOR |
-| CRWV | $54.62 | +4.82% | 47.7 | 0.64x | $48.68 | $62.31 | $73.76 | 0🔴/5🟢 | ⏳ MONITOR |
-| NVDU | $54.76 | -1.76% | 38.1 | 0.81x | $65.97 | $108.03 | $120.71 | 2🔴/3🟢 | DOWNTREND |
-| OPEN | $1.17 | -0.85% | 46.6 | 0.85x | $1.29 | $1.80 | $2.63 | 3🔴/2🟢 | DOWNTREND |
-| WTM | $2,098.68 | -0.62% | 17.1 | 0.87x | $2,212.79 | $2,167.77 | $2,143.80 | 4🔴/1🟢 | DOWNTREND |
-| ITRN | $50.41 | +2.65% | 53.6 | 0.92x | $47.70 | $50.05 | $51.60 | 0🔴/5🟢 | UPTREND |
-
-Watchlist names are **context only** today — none printed a confirmed entry trigger, and ZS/AMZN are held (never new-entry candidates).
+|--------|------:|----:|----:|----:|-------:|-------:|--------:|:--:|---------|
+| GOOG | $283.98 | +0.79% | 51.6 | 0.70x | $282.62 | $307.31 | $324.66 | 3🔴/2🟢 | ⏳ MONITOR — regime BOUNCE, entry unclear |
+| RDDT | $96.57 | -0.84% | 56.8 | 1.10x | $95.37 | $121.02 | $140.26 | 3🔴/2🟢 | ⏳ MONITOR |
+| GDDY | $100.47 | -0.15% | 31.6 | 1.11x | $105.41 | $105.80 | $101.04 | 3🔴/2🟢 | ⏳ MONITOR |
+| BCC | $62.89 | -2.09% | 38.6 | 1.03x | $66.36 | $71.71 | $75.43 | 4🔴/1🟢 | 🔴 WAIT |
+| FBK | $48.40 | -2.20% | 19.1 | 1.24x | $52.47 | $52.70 | $55.30 | 5🔴/0🟢 | 🔴 WAIT — oversold, no base |
+| MRVL | $146.71 | -3.42% | 50.6 | 0.78x | $147.99 | $200.34 | $210.46 | 2🔴/3🟢 | 🔴 WAIT |
+| GEV | $731.42 | -6.85% | 46.3 | 1.06x | $775.57 | $861.20 | $917.05 | 2🔴/3🟢 | 🔴 WAIT — untradeable size |
+| MKSI | $201.57 | -3.47% | 49.0 | 0.58x | $206.12 | $220.99 | $251.89 | 2🔴/3🟢 | 🔴 WAIT |
+| ACMR | $39.70 | -4.61% | 43.7 | 1.02x | $45.02 | $54.11 | $65.73 | 3🔴/2🟢 | 🔴 WAIT — knife |
+| CRWV | $45.23 | -5.65% | 45.0 | 0.82x | $48.84 | $60.62 | $73.19 | 2🔴/3🟢 | 🔴 WAIT — knife |
+| AMKR | $31.63 | -5.04% | 45.6 | 0.88x | $34.50 | $40.49 | $46.66 | 3🔴/2🟢 | 🔴 WAIT |
+| ITRN | $49.61 | -0.96% | 60.5 | 0.67x | $47.70 | $49.97 | $51.47 | 2🔴/3🟢 | ⏳ MONITOR |
+| NVDU | $40.87 | -11.55% | 35.8 | 0.65x | $61.16 | $104.12 | $118.99 | 4🔴/1🟢 | 🔴 WAIT — 2x levered, bleeding |
+| OPEN | $1.08 | -2.70% | 47.4 | 0.98x | $1.24 | $1.74 | $2.56 | 4🔴/1🟢 | 🔴 WAIT — sub-$1.09 break alert live |
+| NVDA | $130.87 | -5.72% | 39.4 | 0.84x | $154.29 | $192.83 | $204.40 | 4🔴/1🟢 | 🔴 WAIT — below all SMAs |
+| MNST | $45.19 | +0.09% | 46.2 | 0.95x | $44.18 | $44.72 | $45.38 | 0🔴/5🟢 | ⏳ MONITOR — only green 5d in book |
+| ZS | $273.85 | -7.78% | 73.0 | 0.66x | $226.79 | $223.96 | $198.90 | 3🔴/2🟢 | ℹ️ HELD — no new entry |
+| AMZN | $255.26 | +0.29% | 48.4 | 0.64x | $259.21 | $255.91 | $256.04 | 3🔴/2🟢 | ℹ️ FLAT since 20 Nov stop |
 
 ## 📍 Entry Verdicts & Levels (new entries only)
-
 | Ticker | Verdict | Regime | Entry Zone | Stop | TP | Trigger/Notes |
-|--------|---------|--------|-----------|------|----|---------------|
-| ACGL | 🚫 NO TRADE | Range → lower (late Phase B) | none valid | n/a | n/a | Distributive roll-over, no SOS bar; vol 0.81x decline, CMF -0.167, MACD hist worsening |
-| BR | 🚫 NO TRADE | Post-distribution early markdown | none valid | n/a | n/a | Failed LPSY on 0.29x upthrust, price pinned at 200-SMA, MACD hist worsening |
+|--------|---------|--------|-----------:|-----:|---:|---------------|
+| ASO | 🔴 **NO ENTRY TODAY** | Uptrend pullback → distribution | n/a — defer post-earnings | $58.86 (ATR) / $56.65 (scan) | $68.75 | **Earnings TODAY 08:00 ET, EPS est $1.06.** Pre-earnings buy-stop is not operable. |
 
-Both scanner suggestions are **rejected**. Neither setup passes the confirmation rule (green trigger candle / Wyckoff buy-stop) and neither has a measured statistical edge.
+**Why no entry:** the scan's own geometry is unprofitable before any earnings consideration — trigger $66.27 → TP2 $68.75 = **0.26R**, breakeven probability **79.5%** against a measured 48.4% hit rate. Then multiply by an earnings gap that has moved this name ±3% or more on 10 of 11 prints.
 
 ## 🧠 3-Expert Analysis (delegate_task — 3 independent subagents per ticker)
 
-### ACGL | Entry: none | Stop: none | TP1: — | TP2: — | R:R: — | Trigger: **NOT PRINTED** — 12/03 closed upper-third but on 0.81x volume; fails the SOS high-volume requirement
+### ASO | Entry $66.37 (post-gap ST) | Stop $58.86 | TP1 $68.75 | TP2 $73.00 | R:R 0.34 / 0.94 | Trigger: **NOT PRINTED** — 12-07 was a wide-range down bar closing at 16% of range on 2.0x volume. No AR, no ST, no spring.
 
 | Expert | Verdict | Conf | Action |
-|--------|---------|:----:|--------|
-| Thorp edge | NO BET · **15/40** | High | Falling setup, no structure, no walk-forward |
-| Wyckoff 2.0 | **WAIT** · late Phase B distribution | High | No SC/AR/ST; nearest VPOC 96.11 is *below* |
-| Medallion | **INVALID** · n=1 | High | Exact rule fired once in 10y; relaxed grids all underperform unconditional |
+|--------|---------|------|--------|
+| Thorp Edge (/40) | **NO BET — 27/40** | High | Reject on payoff: R1 0.26 needs 79.5% win vs 48.4% observed. Edge is *negative* vs unconditional base rate at 5d. |
+| Wyckoff 2.0 | **WAIT** | High | Distribution completing: upthrust at $73.88 on 0.52M vol → 11-30 wide break on 2.47M → 6 lower closes. 12-07 = selling-climax *candidate* only. No ST = no trade. |
+| Medallion | **NOISE / INSUFFICIENT** | High | t-stats 0.15 / 0.68 / 0.94 at 5/10/20d. n_eff ≈ 10 (10 of 32 signals in Mar–Apr 2025 alone). Cannot approach t>3.0. |
+| Cross-check (web) | **VERIFIED + WARNING** | — | NASDAQ, liquid, Q3 print confirmed Dec 8 pre-open. Stephens + Monness downgrades into the print (Dec 1). Short interest 19.5% of float = gap amplifier. |
 
-Consensus: **stand aside.** If a spring later prints off $102.50, re-run. Invalidation: daily close < **$102.50** → next magnet VPOC **$96.11**. Do NOT buy the SMA50 touch ($103.00) as it is the shelf price is breaking. Budget use: $0.
+**Consensus: NO BET — 3 of 3 experts negative, fact-check adds a downgrade catalyst. Direction: none. Size: 0. Budget used: $0 of $2,500.**
 
-### BR | Entry: none | Stop: none | TP1: — | TP2: — | R:R: — | Trigger: **NOT PRINTED** — 12/03 broke $180.11 support, closed lower third, 1.23x volume (down-bar)
+**If Tay still wants exposure post-print — the only defensible plan:** wait for gap resolution + 2 bars. If the selling-climax low $61.45 holds on lighter volume, buy-stop above the ST candle high, stop below the ST candle low, **max 15 shares** (gap risk still decaying), TP1 $66.02, TP2 $69.48. Invalidation: close below $61.45 → next node $54.90 (SMA100/EMA200).
 
-| Expert | Verdict | Conf | Action |
-|--------|---------|:----:|--------|
-| Thorp edge | NO BET · **16/40** | High | Backtested: RSI<32 @ SMA50 → n=39, WR 33%, **-0.309R/trade**, PF 0.52 |
-| Wyckoff 2.0 | **WAIT** · Phase A/B markdown | High | UT/UTAD $195–196, failed LPSY, 11-27 upthrust on 0.29x was the tell |
-| Medallion | **INVALID** · n=17 ep. | High | 20d excess **-1.95pp** vs unconditional; no \|t\| > 1.1 |
-
-Consensus: **stand aside.** Provisional long trigger only on a spring off $174–177 or SOS reclaim of **$183.60** on >1.5x volume; then stop $173.76, invalidation close < $173.86. Do NOT catch the knife at the 200-SMA. Budget use: $0.
-
-**Cross-expert note (the one thing that matters today):** the Thorp child's BR backtest is the strongest evidence in this report — a *same-shaped* setup (RSI<32 in an uptrend) lost 0.31R/trade over 39 instances on BR itself. That is the strategy being proposed, tested on the strategy's own ticker, and it is negative with a CI excluding zero.
+**Do-NOT:** do not arm a pre-earnings buy-stop; do not market-buy; do not carry 25 shares through a ±9% gap on a $107 risk budget (−9% = −$140, 1.3× full risk).
 
 ## 🚨 Active Positions — informational only (owned by 906420a9f2e2)
-
 | Ticker | Price | Entry | P&L | Regime | RSI | ATR | Monitor flag |
 |--------|------:|------:|----:|--------|----:|----:|--------------|
-| ZS | $302.75 (+14.27%) | held | — | UPTREND | 85.6 | — | none |
-| AMZN | $258.78 (-1.41%) | held | — | PULLBACK | 44.7 | — | 🟡 near entry context |
+| ZS | $273.85 | n/a (claim) | — | UPTREND | 73.0 | — | -7.78% today; monitor shows 0 exit signals |
+| AMZN | $255.26 | flat | — | DOWNTREND | 48.4 | — | Stopped 20 Nov @ $253.44, life −$22.69 |
+| OPEN | $1.08 | unknown | — | DOWNTREND | 47.4 | — | $1.09 break alert live — below level now |
 
-Monitor summary: 18 watched, 8 entry verdicts, **0 exit signals**, 0 open positions on the monitor book. Any position action belongs to the 04:30 position review — **no recommendations issued here.**
+**No recommendations here.** Exit signals: 0. Any position action belongs to the 04:30 position review.
 
 ## 📈 Journey Snapshot
-
 | Account | Capital | Deployed | Total | Today | Target |
-|---------|--------:|---------:|------:|------:|--------|
-| Journey | $9,583.97 | $466.92 (5/5) | $10,050.89 🟢 +0.51% | $0.00 | $100/day |
+|---------|--------:|---------:|------:|------:|-------:|
+| Trading Journey | $9,702.01 | $464.19 (5/5) | $10,166.20 🟢 +1.66% | $0.00 | $100/day (1%) |
 
 | Ticker | Entry→ | R | Days | Status |
-|--------|--------|---:|-----:|--------|
-| ARKW | $154.06→$151.38 | -0.4R | 4 | 🔴 |
-| HUBS | $240.51→$239.86 | -0.0R | 4 | 🔴 |
-| ZM | $109.84→$106.30 | -0.5R | 4 | 🔴 |
-| DXC | $14.98→$15.32 | +0.2R | 24 | 🟢 |
-| ALKS | $49.95→$52.72 | +0.7R | 7 | 🟢 |
+|--------|-------:|---:|-----:|--------|
+| ARKW | $154.06→$151.38 | -0.4 | 4 | 🔴 |
+| HUBS | $240.51→$239.86 | -0.0 | 4 | 🔴 |
+| ZM | $109.84→$106.30 | -0.5 | 4 | 🔴 |
+| DXC | $14.98→$15.42 | +0.2 | 26 | 🟢 |
+| BCO | $127.46→$128.30 | +0.1 | 1 | 🟢 |
 
-Stats: 8 trades (W4/L4) · WR 50% · PF 1.14 · Total R +0.56 · Max DD 1.7% · VIX 18.7
+**Stats:** W5/L4 (56%) | PF 1.46 | Max DD 1.7% | Total R +1.76 (avg +0.20R) | P&L +$166.19 | VIX 23.5
+
+**Long-term:** VOO $662.89 (-0.97%), RSI 42.5, **-7.7% from 52w high, below SMA100 $696.17** → DCA trigger active (2 signals). VIX 23.5 = elevated, good for adding.
 
 ## 📋 SUMMARY — All Entry Points
-
 | Ticker | Side | Entry | Stop | TP1 | TP2 | R:R | Trigger State | Expert Consensus | Budget $2,500 |
-|--------|------|------:|-----:|----:|----:|:---:|---------------|------------------|--------------:|
-| ACGL | LONG | none — $107.54 only on EMA21 reclaim | $102.28 | $115.43 | $120.69 | 1.5R/2.5R | ❌ NOT PRINTED | 3/3 WAIT · 15/40 | $0 used |
-| BR | LONG | none — $185.10 only above 12/02 high | $176.00 | $198.75 | $212.40 | 1.5R/3R | ❌ NOT PRINTED | 3/3 WAIT · 16/40 | $0 used |
+|--------|------|------:|-----:|----:|----:|-----|---------------|------------------|---------------|
+| ASO | Long (deferred) | $66.37 | $58.86 | $68.75 | $73.00 | 0.34 / 0.94 | ❌ NOT PRINTED — earnings gap today | 🔴 3/3 NO BET | $0 used |
 
 ## 🏁 Final Results (3-expert consensus on the day's best entry)
-
 | Ticker | Best Call | Direction | Size | Entry | Stop | TP | R:R | Expert Consensus | Invalidation | Catalyst risk | Budget $2,500 |
-|--------|-----------|-----------|-----:|------:|-----:|---:|:---:|------------------|--------------|---------------|--------------:|
-| *(none)* | **NO NEW ENTRY** | — | 0 sh | — | — | — | — | Unanimous 3/3 NO BET / WAIT on both candidates | — | — | **$0 of $2,500** |
+|--------|-----------|-----------|-----:|------:|-----:|---:|-----|------------------|--------------|---------------|---------------|
+| ASO | **STAND DOWN** — no new entry | n/a | 0 sh | — | — | — | <1.0 | 🔴 3/3 NO BET (Thorp 27/40, Wyckoff WAIT, Medallion NOISE) | n/a | **Q3 earnings 08:00 ET today**; 2 downgrades into print; 19.5% short float | $0 / $2,500 |
 
-**Bottom line:** the scan surfaced two PULLBACK candidates that survived the score filter but failed all three expert gates. ACGL is rolling over inside its own value area with no shock event; BR is a textbook failed upthrust with the only backtested version of its setup losing money. Thorp's litmus: *if you can't make a convincing, quantified case over the index, don't trade.* Today there is no such case — cash is the position. Re-evaluate ACGL on a spring at $102.50 and BR on an SOS reclaim of $183.60.
-
-*Paper/plan only — no orders placed. Three independent expert reviews per ticker via Thorp edge, Wyckoff 2.0, and Medallion methodologies.*
+**Bottom line:** zero qualifying new entries. The one candidate fails Thorp's payoff test (0.26R, p=79.5%), fails Wyckoff structure (no ST after a selling climax), and fails Medallion significance (t<1, n_eff≈10) — and it reports earnings in three hours. Cash is a position. The only live action item is the **VOO DCA window** (-7.7% from high, below SMA100) for the long-term book.
