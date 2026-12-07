@@ -1,18 +1,18 @@
-# 📊 Long-Term Entry Report — Mon 07 Dec 2026 04:31 ICT
+# 📊 Long-Term Entry Report — Tue 08 Dec 2026 04:30 ICT
 
 ## 📊 VOO Long-Term Entry Alert
 
-Price: $669.37 (-1.49%) | RSI: 40.2 | Trend: bearish
+Price: $662.89 (-0.97%) | RSI: 42.5 | Trend: bearish
 
-SMA50: $693.05 | SMA100: $696.44 | EMA200: $672.35
+SMA50: $692.09 | SMA100: $696.17 | EMA200: $672.20
 
-52-week high: $718.47 | Drawdown: -6.8%
+52-week high: $718.47 | Drawdown: -7.7%
 
-ATR: $14.24 (2.1%)
+ATR: $13.79 (2.1%)
 
 🔔 Signals:
-  • -6.8% from 52-week high
-  • Below SMA100 ($696.44) — deep value zone
+  • -7.7% from 52-week high
+  • Below SMA100 ($696.17) — deep value zone
 
 💡 Long-term DCA opportunity — consider adding at these levels
 
@@ -22,4 +22,4 @@ ATR: $14.24 (2.1%)
 
 | Ticker | Price | Chg | RSI | Trend | SMA50 | SMA100 | EMA200 | 52w High | Drawdown | ATR | Signals |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|VOO|$669.37|-1.49%|40.2|bearish|$693.05|$696.44|$672.35|$718.47|-6.8%|$14.24|-6.8% from 52-week high; Below SMA100 ($696.44) — deep value zone|
+|VOO|$662.89|-0.97%|42.5|bearish|$692.09|$696.17|$672.20|$718.47|-7.7%|$13.79|-7.7% from 52-week high; Below SMA100 ($696.17) — deep value zone|
