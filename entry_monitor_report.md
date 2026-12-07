@@ -1,4 +1,4 @@
-# 📡 Entry Monitor Report — Mon 07 Dec 2026 04:30 ICT
+# 📡 Entry Monitor Report — Mon 07 Dec 2026 20:30 ICT
 
 ## 1️⃣ Watchlist Snapshot
 
@@ -22,6 +22,7 @@
 | WTM | $2103.34 | +0.22% | 15.70 | 1.03x | $2203.25 | $2169.25 | $2143.43 | DOWNTREND | 3🔴/2🟢 |
 | ITRN | $50.09 | -0.63% | 55.30 | 0.60x | $47.71 | $50.01 | $51.54 | UPTREND | 1🔴/4🟢 |
 | NVDA | $138.81 | -7.81% | 39.80 | 0.90x | $157.08 | $194.71 | $205.17 | DOWNTREND | 3🔴/2🟢 |
+| MNST | $45.15 | +3.18% | 42.40 | 0.93x | $44.21 | $44.68 | $45.43 | UPTREND | 1🔴/4🟢 |
 
 ## 2️⃣ Entry Verdicts
 
@@ -39,5 +40,5 @@
 
 ## 4️⃣ Summary
 
-- Tickers watched: 18 | Entry verdicts: 4 | Exit signals: 0 | Open positions: 0
+- Tickers watched: 19 | Entry verdicts: 4 | Exit signals: 0 | Open positions: 0
 
