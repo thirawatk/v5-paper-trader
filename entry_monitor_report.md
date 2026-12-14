@@ -1,4 +1,4 @@
-# 📡 Entry Monitor Report — Mon 14 Dec 2026 04:30 ICT
+# 📡 Entry Monitor Report — Mon 14 Dec 2026 20:30 ICT
 
 ## 1️⃣ Watchlist Snapshot
 
@@ -22,6 +22,12 @@
 | WTM | $2043.92 | -1.69% | 23.30 | 1.39x | $2159.41 | $2175.69 | $2137.56 | DOWNTREND | 4🔴/1🟢 |
 | ITRN | $50.13 | +1.75% | 67.80 | 0.81x | $47.71 | $49.88 | $51.23 | UPTREND | 2🔴/3🟢 |
 | NVDA | $127.53 | +1.56% | 51.00 | 0.80x | $145.71 | $184.84 | $201.31 | DOWNTREND | 3🔴/2🟢 |
+| NOAH | $4.97 | +2.47% | 27.60 | 0.38x | $5.58 | $6.51 | $7.45 | DOWNTREND | 2🔴/3🟢 |
+| LMAT | $74.43 | +4.86% | 52.80 | 1.14x | $74.51 | $78.95 | $81.74 | DOWNTREND | 4🔴/1🟢 |
+| XPEL | $38.47 | +4.03% | 52.00 | 0.83x | $38.33 | $41.22 | $44.25 | BOUNCE | 3🔴/2🟢 |
+| AVGO | $350.80 | +8.72% | 66.30 | 1.84x | $326.74 | $334.60 | $354.28 | UPTREND | 1🔴/4🟢 |
+| UAL | $113.19 | +10.81% | 62.80 | 1.97x | $106.57 | $106.68 | $111.30 | UPTREND | 3🔴/2🟢 |
+| DLB | $54.97 | -1.01% | 47.60 | 0.91x | $56.81 | $59.78 | $59.85 | DOWNTREND | 3🔴/2🟢 |
 
 ## 2️⃣ Entry Verdicts
 
@@ -38,5 +44,5 @@
 
 ## 4️⃣ Summary
 
-- Tickers watched: 18 | Entry verdicts: 3 | Exit signals: 0 | Open positions: 0
+- Tickers watched: 24 | Entry verdicts: 3 | Exit signals: 0 | Open positions: 0
 
