@@ -1,5 +1,5 @@
-📊 **Trading Journey** — Thu Dec 17, 2026
-NYSC/NASDAQ/AMEX | 1417 stocks scanned | VIX 23.3
+📊 **Trading Journey** — Fri Dec 18, 2026
+NYSC/NASDAQ/AMEX | 1415 stocks scanned | VIX 20.2
 
 💰 **Capital:** $9,680.02
 📊 **Deployed:** $465.11 (5/5 positions)
@@ -11,8 +11,8 @@ NYSC/NASDAQ/AMEX | 1417 stocks scanned | VIX 23.3
   🔴 ARKW $154.06→$151.38 | -0.4R | 4d
   🔴 HUBS $240.51→$239.86 | -0.0R | 4d
   🔴 ZM $109.84→$106.30 | -0.5R | 4d
-  🔴 BCO $127.46→$123.72 | -0.5R | 8d
-  🔴 VSTS $16.52→$15.89 | -0.4R | 3d
+  🔴 BCO $127.46→$123.49 | -0.6R | 9d
+  🟢 VSTS $16.52→$16.82 | +0.2R | 4d
 
 **📈 Journey Stats:**
   Trades: 10 (W:5 L:5)
