@@ -20,7 +20,10 @@ from collections import defaultdict
 
 STATE_PATH = "/root/.hermes/profiles/trader/paper_trader_data/live_state.json"
 JOPLIN_BIN = "/root/.hermes/node/bin/joplin"
-NOTEBOOK = "This Week"  # Under Daily/This Week in Memory Palace
+JOPLIN_DB = "/root/.config/joplin/database.sqlite"
+NOTEBOOK = "This Week"  # Legacy — superseded by NOTEBOOK_PATH below
+NOTEBOOK_PARENT = "🏛️ Memory Palace"
+NOTEBOOK_NAME = "Finance"
 
 TZ_BKK = timezone(timedelta(hours=7))
 
@@ -136,11 +139,27 @@ def generate_journal(state: dict) -> tuple[str, str]:
             score = pos.get("confluence_score", 0)
             stop = pos.get("stop_loss", 0)
             entry_time = pos.get("entry_time", "N/A")
+            status = pos.get("status", "")
             emoji = "📈" if side == "LONG" else "📉" if side == "SHORT" else "❓"
+            if pos.get("partial_closed"):
+                # TP1 banked: only 50% of the original size is still live
+                lines.append(
+                    f"- {emoji} **{coin}** {side} @ ${entry:.4f} "
+                    f"| Remaining: ${size * 0.5:.2f} of ${size:.2f} (TP1 hit, 50% banked) "
+                    f"| Score: {score:+.1f} | Stop: ${stop:.4f} | Opened: {entry_time}"
+                )
+            else:
+                lines.append(
+                    f"- {emoji} **{coin}** {side} @ ${entry:.4f} "
+                    f"| Size: ${size:.2f} | Score: {score:+.1f} "
+                    f"| Stop: ${stop:.4f} | Opened: {entry_time}"
+                )
+        runners = sum(1 for p in all_open if p.get("partial_closed"))
+        if runners == len(all_open):
+            lines.append("")
             lines.append(
-                f"- {emoji} **{coin}** {side} @ ${entry:.4f} "
-                f"| Size: ${size:.2f} | Score: {score:+.1f} "
-                f"| Stop: ${stop:.4f} | Opened: {entry_time}"
+                f"> ⚠️ All {len(all_open)} open slot(s) are TP1 runners awaiting TP2 — "
+                f"no new entries can open until they close."
             )
         lines.append("")
     else:
@@ -291,22 +310,69 @@ def generate_journal(state: dict) -> tuple[str, str]:
     return title, "\n".join(lines)
 
 
+def resolve_notebook_id() -> str | None:
+    """Resolve <parent>/<name> notebook to its Joplin folder id (read-only sqlite)."""
+    import sqlite3
+    try:
+        con = sqlite3.connect(f"file:{JOPLIN_DB}?mode=ro", uri=True)
+        row = con.execute(
+            "SELECT f.id FROM folders f JOIN folders p ON f.parent_id = p.id "
+            "WHERE f.title = ? AND p.title = ? LIMIT 1",
+            (NOTEBOOK_NAME, NOTEBOOK_PARENT),
+        ).fetchone()
+        con.close()
+        return row[0] if row else None
+    except Exception as e:
+        print(f"⚠️  Notebook resolve failed: {e}")
+        return None
+
+
+def find_note_id(title: str) -> str | None:
+    """Find a live note id by exact title, preferring the target notebook."""
+    import sqlite3
+    try:
+        con = sqlite3.connect(f"file:{JOPLIN_DB}?mode=ro", uri=True)
+        rows = con.execute(
+            "SELECT id, parent_id FROM notes WHERE title = ? AND deleted_time = 0",
+            (title,),
+        ).fetchall()
+        con.close()
+        if not rows:
+            return None
+        nb_id = resolve_notebook_id()
+        for nid, parent in rows:
+            if nb_id and parent == nb_id:
+                return nid
+        return rows[0][0]
+    except Exception as e:
+        print(f"⚠️  Note lookup failed: {e}")
+        return None
+
+
 def write_to_joplin(title: str, body: str) -> bool:
     try:
-        joplin_cmd(["use", NOTEBOOK])
+        nb_id = resolve_notebook_id()
+        existing_id = find_note_id(title)
 
-        existing = joplin_cmd(["ls"])
-        if title in existing:
+        if existing_id:
             print(f"⚠️  Updating existing note: {title}")
-            joplin_cmd(["set", title, "body", body])
+            joplin_cmd(["set", existing_id, "body", body])
         else:
             joplin_cmd(["mknote", title])
-            joplin_cmd(["set", title, "body", body])
+            existing_id = find_note_id(title)
+            if existing_id:
+                joplin_cmd(["set", existing_id, "body", body])
+
+        # Pin to the target notebook by id — `joplin use <path>` cannot resolve
+        # emoji sub-notebook paths, so notes silently landed in the active folder.
+        if nb_id and existing_id:
+            joplin_cmd(["set", existing_id, "parent_id", nb_id])
 
         joplin_cmd(["tag", "add", "trader", title])
         joplin_cmd(["tag", "add", "workflow", title])
         joplin_cmd(["sync"])
-        print(f"✅ Written to Joplin: {title}")
+        print(f"✅ Written to Joplin: {title}"
+              + (f" → {NOTEBOOK_PARENT}/{NOTEBOOK_NAME}" if nb_id else " (notebook NOT pinned)"))
         return True
 
     except Exception as e:
@@ -335,7 +401,7 @@ def main():
         starting = state.get("starting_capital", 300)
         pnl = equity - starting
         coin_states = state.get("coin_states", {})
-        total_trades = sum(cs.get("trade_counter", 0) for cs in coin_states.values())
+        total_trades = sum(len(v) for v in state.get("trades", {}).values())
         decision_log = state.get("decision_log", [])
         print(f"Equity: ${equity:.2f} | P&L: ${pnl:+.2f}")
         print(f"Coins: {', '.join(coin_states.keys())} | Total trades: {total_trades}")

@@ -56,18 +56,18 @@
       "id": 4,
       "ticker": "ZS",
       "side": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_date": null,
-      "exit_date": null,
+      "exit_date": "2026-11-17",
       "entry_price": 150.0,
       "quantity": 15,
       "cost_basis": 2250.0,
-      "exit_price": null,
-      "pnl_usd": null,
-      "pnl_pct": null,
+      "exit_price": 187.8933,
+      "pnl_usd": 568.4,
+      "pnl_pct": 25.26,
       "hold_days": null,
-      "exit_reason": null,
-      "notes": "TP2 hit ($172.44), overbought RSI 81. Partial profit candidate."
+      "exit_reason": "18 Nov 04:30 3-expert panel: EXIT ALL 3/3 (DOWNTREND, below SMA100, MACD -5.27, 38% single-name weight failed tail test)",
+      "notes": "Fills per plan: 10 sh @ 191.14 (+$411.40) at the 17 Nov open + 5 sh @ 181.40 (+$157.00) at the tagged GTC (17 Nov low 180.47). Weighted exit 187.89. Paper ledger - no broker feed."
     },
     {
       "id": 5,
@@ -94,8 +94,8 @@
       "entry_date": "2026-10-07",
       "exit_date": null,
       "entry_price": 259.55,
-      "quantity": 10,
-      "cost_basis": 2595.55,
+      "quantity": 5,
+      "cost_basis": 1297.78,
       "exit_price": null,
       "pnl_usd": null,
       "pnl_pct": null,
@@ -111,17 +111,35 @@
         "runner": "2 sh trail 2\u00d7ATR below price; exit RSI>85/Stoch>90 or regime DOWNTREND",
         "no_averaging": true
       }
+    },
+    {
+      "id": 7,
+      "ticker": "AMZN",
+      "side": "LONG",
+      "status": "CLOSED-PARTIAL",
+      "entry_date": "2026-10-07",
+      "exit_date": "2026-11-18",
+      "entry_price": 259.55,
+      "exit_price": 262.25,
+      "quantity": 5,
+      "cost_basis": 1297.78,
+      "pnl_usd": 13.48,
+      "pnl_pct": 1.04,
+      "hold_days": 42,
+      "exit_reason": "18 Nov 04:30 3-expert panel: TRIM 5 to cut a 35.4% single-name weight (Thorp tail test); size decision, not a view change",
+      "notes": "Partial exit of position #6 at the 18 Nov cash open (O 262.25, floor $254.50 cleared). Paper ledger - confirm against broker. 5 sh remain with GTC stop $249.33."
     }
   ],
   "realized_summary": {
-    "closed_trades": 4,
-    "wins": 4,
+    "closed_trades": 5,
+    "partial_exits": 1,
+    "wins": 5,
     "losses": 0,
     "win_rate": 100.0,
-    "total_pnl_usd": 2266.34,
-    "note": "PTC +53.13, S +310.00, NVDU 14sh@163.20 +1024.80, NVDU 13sh@157.57 +878.41 = +2,266.34"
+    "total_pnl_usd": 2848.22,
+    "note": "PTC +53.13, S +310.00, NVDU 14sh@163.20 +1024.80, NVDU 13sh@157.57 +878.41, ZS 15sh@187.89 +568.40, AMZN 5sh@262.25 +13.48 = +2,848.22"
   },
-  "open_positions_value_at_cost": 4845.55,
+  "open_positions_value_at_cost": 1297.78,
   "planned_trades": [
     {
       "id": "MKSI-SW-1",
@@ -158,8 +176,8 @@
     }
   ],
   "cash_available": {
-    "amount": 1922.0,
-    "as_of": "2026-10-10",
-    "source": "user-confirmed"
+    "amount": 6051.65,
+    "as_of": "2026-11-18",
+    "source": "paper ledger: prior $4,740.40 cash + AMZN trim proceeds $1,311.25 (5 sh @ 262.25)"
   }
 }

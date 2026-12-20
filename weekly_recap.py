@@ -7,6 +7,7 @@ Watchdog: prints recap to stdout; cron delivers verbatim.
 """
 import json, glob, os, sys, re
 from datetime import datetime, timezone, timedelta
+from pathlib import Path
 
 BKK = timezone(timedelta(hours=7))
 NOW = datetime.now(BKK)
@@ -19,6 +20,7 @@ JOURNEY_STATE = f"{BASE}/scripts/journey_state.json"
 CRYPTO_STATE = f"{BASE}/paper_trader_data/live_state.json"
 REAL_JOURNAL = f"{BASE}/scripts/trade_journal.json"
 CRYPTO_JOURNAL = f"{BASE}/scripts/crypto_trade_journal.json"
+RECAP_FILE = f"{BASE}/scripts/weekly_recap.md"
 
 sys.path.insert(0, f"{BASE}/scripts")
 
@@ -204,7 +206,12 @@ def main():
     out.append("")
 
     out.append("_Auto-generated Sunday recap — scan digest + paper + real._")
-    print("\n".join(out))
+
+    Path(RECAP_FILE).write_text("\n".join(out))
+    print(f"📊 **Weekly Recap — {NOW.strftime('%a %d %b %Y')}** (W{NOW.isocalendar()[1]})")
+    print(f"Scan setups: {len(alerts)} · Paper: V5 / Journey / crypto · Real: stocks + crypto")
+    print("Full recap attached as .md")
+    print(f"\nMEDIA:{RECAP_FILE}")
 
 
 if __name__ == "__main__":

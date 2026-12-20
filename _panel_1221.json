@@ -1,0 +1,1192 @@
+{
+ "book": {
+  "positions": 0,
+  "cash": 7326.71,
+  "risk_unit": 73.27,
+  "cap_4pct": 293.07
+ },
+ "regime": {
+  "close": 727.39,
+  "chg_pct": 1.15,
+  "rsi_wilder": 51.47,
+  "atr14": 13.6579,
+  "close_loc_pct": 92.3,
+  "vol_ratio": 1.64,
+  "sma20": 718.09,
+  "sma50": 742.0,
+  "sma100": 754.42,
+  "ema200": 747.55,
+  "vs_sma20_pct": 1.3,
+  "vs_sma50_pct": -1.97,
+  "vs_ema200_pct": -2.7,
+  "gate": "OPEN \u2014 2nd consecutive close above SMA20; vol 1.64x (first >1.2x event of the bounce)"
+ },
+ "actionable": [
+  {
+   "ticker": "FBK",
+   "monitor_verdict": "no section emitted today \u2014 arm gate close > 44.55",
+   "close": 44.19,
+   "chg_pct": -0.47,
+   "rsi_wilder": 25.71,
+   "atr14": 1.3671,
+   "atr_pct": 3.09,
+   "close_loc_pct": 12.5,
+   "vol_ratio": 3.18,
+   "sma20": 48.57,
+   "sma50": 51.43,
+   "sma100": 54.05,
+   "high6m": 62.655,
+   "low6m": 42.54,
+   "high20": 53.22,
+   "low20": 42.54,
+   "entry": 44.55,
+   "stop": 42.54,
+   "tp1": 46.3,
+   "tp2": 48.2,
+   "risk_per_share": 2.01,
+   "R1": 0.87,
+   "p_be_pct": 53.5,
+   "R2": 1.82,
+   "stop_atr": 1.47,
+   "size_shares_at_1pct": 36.45,
+   "notional_at_1pct": 1624.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": 0.81,
+   "entry_dist_atr": 0.26,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 49.4,
+     "high": 50.07,
+     "low": 49.12,
+     "close": 49.89,
+     "volume": 404800
+    },
+    {
+     "date": "2026-12-04",
+     "open": 50.42,
+     "high": 51.005,
+     "low": 49.32,
+     "close": 49.49,
+     "volume": 267700
+    },
+    {
+     "date": "2026-12-07",
+     "open": 49.73,
+     "high": 50.145,
+     "low": 48.32,
+     "close": 48.4,
+     "volume": 377100
+    },
+    {
+     "date": "2026-12-08",
+     "open": 48.72,
+     "high": 48.81,
+     "low": 47.79,
+     "close": 48.27,
+     "volume": 282400
+    },
+    {
+     "date": "2026-12-09",
+     "open": 48.23,
+     "high": 48.72,
+     "low": 47.265,
+     "close": 47.88,
+     "volume": 586500
+    },
+    {
+     "date": "2026-12-10",
+     "open": 47.45,
+     "high": 47.9,
+     "low": 46.804,
+     "close": 46.97,
+     "volume": 348800
+    },
+    {
+     "date": "2026-12-11",
+     "open": 46.57,
+     "high": 46.685,
+     "low": 44.434,
+     "close": 45.93,
+     "volume": 592800
+    },
+    {
+     "date": "2026-12-14",
+     "open": 46.3,
+     "high": 46.3,
+     "low": 44.25,
+     "close": 44.33,
+     "volume": 473300
+    },
+    {
+     "date": "2026-12-15",
+     "open": 44.01,
+     "high": 44.545,
+     "low": 42.78,
+     "close": 42.8,
+     "volume": 609700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 43.1,
+     "high": 43.76,
+     "low": 42.54,
+     "close": 43.51,
+     "volume": 727200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 43.74,
+     "high": 44.58,
+     "low": 43.485,
+     "close": 44.4,
+     "volume": 546700
+    },
+    {
+     "date": "2026-12-18",
+     "open": 44.28,
+     "high": 44.89,
+     "low": 44.09,
+     "close": 44.19,
+     "volume": 1237300
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "AMZN",
+   "monitor_verdict": "UPTREND \u2014 entry on dip 257.78-252.35, stop 239.56, TP 275.34",
+   "close": 264.38,
+   "chg_pct": 1.91,
+   "rsi_wilder": 57.08,
+   "atr14": 8.4061,
+   "atr_pct": 3.18,
+   "close_loc_pct": 70.2,
+   "vol_ratio": 2.06,
+   "sma20": 255.14,
+   "sma50": 256.59,
+   "sma100": 257.57,
+   "high6m": 287.2,
+   "low6m": 225.55,
+   "high20": 267.0,
+   "low20": 235.96,
+   "entry": 257.78,
+   "stop": 239.56,
+   "tp1": 275.34,
+   "tp2": 290.0,
+   "risk_per_share": 18.22,
+   "R1": 0.96,
+   "p_be_pct": 50.9,
+   "R2": 1.77,
+   "stop_atr": 2.17,
+   "size_shares_at_1pct": 4.02,
+   "notional_at_1pct": 1037.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": -2.5,
+   "entry_dist_atr": -0.79,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 258.13,
+     "high": 260.96,
+     "low": 255.18,
+     "close": 258.78,
+     "volume": 34739100
+    },
+    {
+     "date": "2026-12-04",
+     "open": 255.93,
+     "high": 259.43,
+     "low": 252.33,
+     "close": 254.52,
+     "volume": 37754900
+    },
+    {
+     "date": "2026-12-07",
+     "open": 255.83,
+     "high": 257.85,
+     "low": 254.15,
+     "close": 255.26,
+     "volume": 30139500
+    },
+    {
+     "date": "2026-12-08",
+     "open": 256.85,
+     "high": 261.56,
+     "low": 255.66,
+     "close": 259.43,
+     "volume": 30973200
+    },
+    {
+     "date": "2026-12-09",
+     "open": 259.67,
+     "high": 260.8,
+     "low": 254.09,
+     "close": 257.55,
+     "volume": 28756900
+    },
+    {
+     "date": "2026-12-10",
+     "open": 254.77,
+     "high": 258.53,
+     "low": 249.19,
+     "close": 249.89,
+     "volume": 35438600
+    },
+    {
+     "date": "2026-12-11",
+     "open": 251.09,
+     "high": 255.9,
+     "low": 250.6,
+     "close": 252.39,
+     "volume": 36229300
+    },
+    {
+     "date": "2026-12-14",
+     "open": 253.02,
+     "high": 256.49,
+     "low": 250.69,
+     "close": 253.28,
+     "volume": 38395900
+    },
+    {
+     "date": "2026-12-15",
+     "open": 257.91,
+     "high": 259.52,
+     "low": 250.82,
+     "close": 250.87,
+     "volume": 37430000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 249.81,
+     "high": 251.8,
+     "low": 245.56,
+     "close": 250.29,
+     "volume": 49620500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 254.8,
+     "high": 260.3,
+     "low": 253.87,
+     "close": 259.43,
+     "volume": 47635400
+    },
+    {
+     "date": "2026-12-18",
+     "open": 260.9,
+     "high": 266.71,
+     "low": 258.89,
+     "close": 264.38,
+     "volume": 89609600
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "MRVL",
+   "monitor_verdict": "BOUNCE/Risky \u2014 wait for SMA50 reclaim >179.65",
+   "close": 175.2,
+   "chg_pct": -0.84,
+   "rsi_wilder": 57.79,
+   "atr14": 12.5235,
+   "atr_pct": 7.15,
+   "close_loc_pct": 77.0,
+   "vol_ratio": 1.22,
+   "sma20": 149.25,
+   "sma50": 179.65,
+   "sma100": 207.15,
+   "high6m": 314.17,
+   "low6m": 117.8,
+   "high20": 176.92,
+   "low20": 117.8,
+   "entry": 179.65,
+   "stop": 158.77,
+   "tp1": 207.03,
+   "tp2": 225.0,
+   "risk_per_share": 20.88,
+   "R1": 1.31,
+   "p_be_pct": 43.3,
+   "R2": 2.17,
+   "stop_atr": 1.67,
+   "size_shares_at_1pct": 3.51,
+   "notional_at_1pct": 630.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": 2.54,
+   "entry_dist_atr": 0.36,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 156.22,
+     "high": 165.76,
+     "low": 155.51,
+     "close": 161.45,
+     "volume": 36056900
+    },
+    {
+     "date": "2026-12-04",
+     "open": 152.26,
+     "high": 155.09,
+     "low": 147.83,
+     "close": 151.91,
+     "volume": 29088900
+    },
+    {
+     "date": "2026-12-07",
+     "open": 143.65,
+     "high": 149.0,
+     "low": 138.97,
+     "close": 146.71,
+     "volume": 24276900
+    },
+    {
+     "date": "2026-12-08",
+     "open": 148.71,
+     "high": 149.03,
+     "low": 144.26,
+     "close": 146.79,
+     "volume": 16855900
+    },
+    {
+     "date": "2026-12-09",
+     "open": 146.14,
+     "high": 154.07,
+     "low": 146.05,
+     "close": 153.88,
+     "volume": 18481100
+    },
+    {
+     "date": "2026-12-10",
+     "open": 151.8,
+     "high": 157.36,
+     "low": 145.0,
+     "close": 145.17,
+     "volume": 21708500
+    },
+    {
+     "date": "2026-12-11",
+     "open": 144.73,
+     "high": 150.98,
+     "low": 142.34,
+     "close": 148.86,
+     "volume": 18817700
+    },
+    {
+     "date": "2026-12-14",
+     "open": 151.68,
+     "high": 160.0,
+     "low": 147.36,
+     "close": 147.51,
+     "volume": 21493100
+    },
+    {
+     "date": "2026-12-15",
+     "open": 150.07,
+     "high": 154.78,
+     "low": 149.14,
+     "close": 149.16,
+     "volume": 19741400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 157.65,
+     "high": 161.14,
+     "low": 151.7,
+     "close": 159.15,
+     "volume": 23943300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 165.11,
+     "high": 176.92,
+     "low": 164.62,
+     "close": 176.69,
+     "volume": 32941400
+    },
+    {
+     "date": "2026-12-18",
+     "open": 172.31,
+     "high": 176.91,
+     "low": 169.47,
+     "close": 175.2,
+     "volume": 35652800
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "GEV",
+   "monitor_verdict": "UPTREND \u2014 entry on dip 907.24-862.28, stop 776.63, TP 1052.78",
+   "close": 817.66,
+   "chg_pct": 1.55,
+   "rsi_wilder": 56.21,
+   "atr14": 44.4012,
+   "atr_pct": 5.43,
+   "close_loc_pct": 77.8,
+   "vol_ratio": 1.08,
+   "sma20": 752.03,
+   "sma50": 817.26,
+   "sma100": 892.76,
+   "high6m": 1195.9399,
+   "low6m": 671.79,
+   "high20": 869.93,
+   "low20": 671.79,
+   "entry": 862.28,
+   "stop": 776.63,
+   "tp1": 1052.78,
+   "tp2": 1100.0,
+   "risk_per_share": 85.65,
+   "R1": 2.22,
+   "p_be_pct": 31.0,
+   "R2": 2.78,
+   "stop_atr": 1.93,
+   "size_shares_at_1pct": 0.86,
+   "notional_at_1pct": 738.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": 5.46,
+   "entry_dist_atr": 1.0,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 830.03,
+     "high": 869.93,
+     "low": 830.03,
+     "close": 841.39,
+     "volume": 2807900
+    },
+    {
+     "date": "2026-12-04",
+     "open": 802.98,
+     "high": 809.28,
+     "low": 772.738,
+     "close": 785.17,
+     "volume": 3377700
+    },
+    {
+     "date": "2026-12-07",
+     "open": 729.0,
+     "high": 740.0,
+     "low": 719.625,
+     "close": 731.42,
+     "volume": 4159100
+    },
+    {
+     "date": "2026-12-08",
+     "open": 738.0,
+     "high": 741.21,
+     "low": 716.38,
+     "close": 739.55,
+     "volume": 3102000
+    },
+    {
+     "date": "2026-12-09",
+     "open": 729.82,
+     "high": 747.92,
+     "low": 728.0,
+     "close": 741.49,
+     "volume": 3056700
+    },
+    {
+     "date": "2026-12-10",
+     "open": 721.89,
+     "high": 738.27,
+     "low": 689.77,
+     "close": 691.76,
+     "volume": 3978000
+    },
+    {
+     "date": "2026-12-11",
+     "open": 691.39,
+     "high": 700.88,
+     "low": 681.8,
+     "close": 684.93,
+     "volume": 5271000
+    },
+    {
+     "date": "2026-12-14",
+     "open": 701.0,
+     "high": 726.59,
+     "low": 684.656,
+     "close": 703.58,
+     "volume": 3833500
+    },
+    {
+     "date": "2026-12-15",
+     "open": 711.99,
+     "high": 730.615,
+     "low": 706.16,
+     "close": 706.16,
+     "volume": 3011200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 737.0,
+     "high": 769.63,
+     "low": 737.0,
+     "close": 767.07,
+     "volume": 3941600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 792.0,
+     "high": 816.0,
+     "low": 790.0,
+     "close": 805.2,
+     "volume": 3356900
+    },
+    {
+     "date": "2026-12-18",
+     "open": 801.25,
+     "high": 822.655,
+     "low": 800.2,
+     "close": 817.66,
+     "volume": 4052700
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "MKSI",
+   "monitor_verdict": "UPTREND \u2014 entry 208.58 SMA50, stop 191.56, TP1 216.40, TP2 229.76",
+   "close": 213.27,
+   "chg_pct": -2.0,
+   "rsi_wilder": 53.55,
+   "atr14": 12.6668,
+   "atr_pct": 5.94,
+   "close_loc_pct": 34.8,
+   "vol_ratio": 1.03,
+   "sma20": 201.13,
+   "sma50": 208.58,
+   "sma100": 241.32,
+   "high6m": 447.62,
+   "low6m": 173.14,
+   "high20": 227.0,
+   "low20": 175.04,
+   "entry": 208.58,
+   "stop": 191.56,
+   "tp1": 216.4,
+   "tp2": 229.76,
+   "risk_per_share": 17.02,
+   "R1": 0.46,
+   "p_be_pct": 68.5,
+   "R2": 1.24,
+   "stop_atr": 1.34,
+   "size_shares_at_1pct": 4.3,
+   "notional_at_1pct": 898.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": -2.2,
+   "entry_dist_atr": -0.37,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 218.46,
+     "high": 227.0,
+     "low": 216.52,
+     "close": 223.27,
+     "volume": 1296700
+    },
+    {
+     "date": "2026-12-04",
+     "open": 213.35,
+     "high": 213.52,
+     "low": 206.17,
+     "close": 208.82,
+     "volume": 1140700
+    },
+    {
+     "date": "2026-12-07",
+     "open": 202.96,
+     "high": 202.96,
+     "low": 196.87,
+     "close": 201.57,
+     "volume": 1113700
+    },
+    {
+     "date": "2026-12-08",
+     "open": 203.56,
+     "high": 204.03,
+     "low": 198.03,
+     "close": 198.66,
+     "volume": 883000
+    },
+    {
+     "date": "2026-12-09",
+     "open": 196.35,
+     "high": 202.38,
+     "low": 194.66,
+     "close": 202.2,
+     "volume": 949500
+    },
+    {
+     "date": "2026-12-10",
+     "open": 197.31,
+     "high": 203.39,
+     "low": 191.12,
+     "close": 191.76,
+     "volume": 1030300
+    },
+    {
+     "date": "2026-12-11",
+     "open": 194.58,
+     "high": 200.58,
+     "low": 191.77,
+     "close": 198.93,
+     "volume": 1002100
+    },
+    {
+     "date": "2026-12-14",
+     "open": 197.87,
+     "high": 206.61,
+     "low": 194.88,
+     "close": 195.06,
+     "volume": 1245500
+    },
+    {
+     "date": "2026-12-15",
+     "open": 196.26,
+     "high": 202.29,
+     "low": 191.8,
+     "close": 192.22,
+     "volume": 1197800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 203.44,
+     "high": 207.15,
+     "low": 198.85,
+     "close": 205.33,
+     "volume": 1423200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 214.22,
+     "high": 219.6,
+     "low": 213.6,
+     "close": 217.62,
+     "volume": 1432800
+    },
+    {
+     "date": "2026-12-18",
+     "open": 213.7,
+     "high": 217.49,
+     "low": 211.02,
+     "close": 213.27,
+     "volume": 1399000
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "ACMR",
+   "monitor_verdict": "MONITOR \u2014 BOUNCE; testing SMA20 41.19",
+   "close": 41.53,
+   "chg_pct": 0.34,
+   "rsi_wilder": 47.22,
+   "atr14": 3.1897,
+   "atr_pct": 7.68,
+   "close_loc_pct": 95.0,
+   "vol_ratio": 1.02,
+   "sma20": 41.19,
+   "sma50": 47.21,
+   "sma100": 61.81,
+   "high6m": 127.19,
+   "low6m": 35.72,
+   "high20": 47.43,
+   "low20": 35.72,
+   "entry": 38.65,
+   "stop": 36.06,
+   "tp1": 41.58,
+   "tp2": 43.36,
+   "risk_per_share": 2.59,
+   "R1": 1.13,
+   "p_be_pct": 46.9,
+   "R2": 1.82,
+   "stop_atr": 0.81,
+   "size_shares_at_1pct": 28.29,
+   "notional_at_1pct": 1093.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": -6.93,
+   "entry_dist_atr": -0.9,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 45.68,
+     "high": 47.24,
+     "low": 45.25,
+     "close": 45.95,
+     "volume": 1011600
+    },
+    {
+     "date": "2026-12-04",
+     "open": 43.96,
+     "high": 45.34,
+     "low": 41.51,
+     "close": 41.62,
+     "volume": 1067200
+    },
+    {
+     "date": "2026-12-07",
+     "open": 39.53,
+     "high": 39.92,
+     "low": 38.4,
+     "close": 39.7,
+     "volume": 1319800
+    },
+    {
+     "date": "2026-12-08",
+     "open": 40.24,
+     "high": 40.24,
+     "low": 38.91,
+     "close": 39.465,
+     "volume": 887200
+    },
+    {
+     "date": "2026-12-09",
+     "open": 38.89,
+     "high": 40.32,
+     "low": 38.606,
+     "close": 40.28,
+     "volume": 820000
+    },
+    {
+     "date": "2026-12-10",
+     "open": 39.04,
+     "high": 40.2,
+     "low": 37.642,
+     "close": 37.81,
+     "volume": 764900
+    },
+    {
+     "date": "2026-12-11",
+     "open": 38.07,
+     "high": 38.65,
+     "low": 37.4,
+     "close": 38.2,
+     "volume": 1488700
+    },
+    {
+     "date": "2026-12-14",
+     "open": 37.87,
+     "high": 39.275,
+     "low": 36.3,
+     "close": 36.35,
+     "volume": 815900
+    },
+    {
+     "date": "2026-12-15",
+     "open": 36.49,
+     "high": 37.69,
+     "low": 36.06,
+     "close": 36.1,
+     "volume": 822100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 37.92,
+     "high": 38.83,
+     "low": 36.725,
+     "close": 38.47,
+     "volume": 610800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 40.45,
+     "high": 41.535,
+     "low": 40.23,
+     "close": 41.39,
+     "volume": 1163500
+    },
+    {
+     "date": "2026-12-18",
+     "open": 40.52,
+     "high": 41.62,
+     "low": 39.83,
+     "close": 41.53,
+     "volume": 1207900
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "AMKR",
+   "monitor_verdict": "MONITOR \u2014 BOUNCE; testing SMA20 32.60",
+   "close": 33.15,
+   "chg_pct": -1.22,
+   "rsi_wilder": 48.67,
+   "atr14": 2.2597,
+   "atr_pct": 6.82,
+   "close_loc_pct": 78.3,
+   "vol_ratio": 1.54,
+   "sma20": 32.6,
+   "sma50": 36.5,
+   "sma100": 44.08,
+   "high6m": 96.29,
+   "low6m": 28.94,
+   "high20": 37.24,
+   "low20": 28.94,
+   "entry": 32.65,
+   "stop": 28.94,
+   "tp1": 36.85,
+   "tp2": 40.0,
+   "risk_per_share": 3.71,
+   "R1": 1.13,
+   "p_be_pct": 46.9,
+   "R2": 1.98,
+   "stop_atr": 1.64,
+   "size_shares_at_1pct": 19.75,
+   "notional_at_1pct": 645.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": -1.51,
+   "entry_dist_atr": -0.22,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 34.99,
+     "high": 36.78,
+     "low": 34.88,
+     "close": 36.24,
+     "volume": 2405500
+    },
+    {
+     "date": "2026-12-04",
+     "open": 34.3,
+     "high": 34.45,
+     "low": 33.14,
+     "close": 33.31,
+     "volume": 2464400
+    },
+    {
+     "date": "2026-12-07",
+     "open": 32.11,
+     "high": 32.14,
+     "low": 31.23,
+     "close": 31.63,
+     "volume": 3034300
+    },
+    {
+     "date": "2026-12-08",
+     "open": 32.0,
+     "high": 32.3,
+     "low": 31.11,
+     "close": 31.57,
+     "volume": 2731300
+    },
+    {
+     "date": "2026-12-09",
+     "open": 31.03,
+     "high": 32.06,
+     "low": 30.59,
+     "close": 32.03,
+     "volume": 3429100
+    },
+    {
+     "date": "2026-12-10",
+     "open": 31.03,
+     "high": 32.16,
+     "low": 29.94,
+     "close": 29.98,
+     "volume": 2787500
+    },
+    {
+     "date": "2026-12-11",
+     "open": 30.14,
+     "high": 31.02,
+     "low": 29.8,
+     "close": 30.55,
+     "volume": 2967300
+    },
+    {
+     "date": "2026-12-14",
+     "open": 30.46,
+     "high": 31.32,
+     "low": 29.66,
+     "close": 29.7,
+     "volume": 2661100
+    },
+    {
+     "date": "2026-12-15",
+     "open": 29.95,
+     "high": 30.5,
+     "low": 28.94,
+     "close": 28.96,
+     "volume": 2763500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 30.8,
+     "high": 31.22,
+     "low": 29.95,
+     "close": 30.98,
+     "volume": 3712100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 32.43,
+     "high": 33.64,
+     "low": 32.43,
+     "close": 33.56,
+     "volume": 3688200
+    },
+    {
+     "date": "2026-12-18",
+     "open": 32.9,
+     "high": 33.38,
+     "low": 32.32,
+     "close": 33.15,
+     "volume": 5102400
+    }
+   ],
+   "note": ""
+  },
+  {
+   "ticker": "GOOG",
+   "monitor_verdict": "MONITOR \u2014 BOUNCE; testing psych 280, closed 278.61",
+   "close": 278.61,
+   "chg_pct": 1.21,
+   "rsi_wilder": 49.06,
+   "atr14": 9.7306,
+   "atr_pct": 3.49,
+   "close_loc_pct": 91.5,
+   "vol_ratio": 2.05,
+   "sma20": 276.17,
+   "sma50": 294.44,
+   "sma100": 318.77,
+   "high6m": 381.81,
+   "low6m": 255.825,
+   "high20": 298.15,
+   "low20": 255.825,
+   "entry": 275.79,
+   "stop": 255.82,
+   "tp1": 295.77,
+   "tp2": 319.35,
+   "risk_per_share": 19.97,
+   "R1": 1.0,
+   "p_be_pct": 50.0,
+   "R2": 2.18,
+   "stop_atr": 2.05,
+   "size_shares_at_1pct": 3.67,
+   "notional_at_1pct": 1012.0,
+   "cap_binds": true,
+   "entry_dist_from_close_pct": -1.01,
+   "entry_dist_atr": -0.29,
+   "last12": [
+    {
+     "date": "2026-12-03",
+     "open": 286.81,
+     "high": 288.75,
+     "low": 285.41,
+     "close": 287.74,
+     "volume": 14607800
+    },
+    {
+     "date": "2026-12-04",
+     "open": 285.68,
+     "high": 290.54,
+     "low": 279.71,
+     "close": 281.75,
+     "volume": 19757600
+    },
+    {
+     "date": "2026-12-07",
+     "open": 286.35,
+     "high": 287.65,
+     "low": 283.1,
+     "close": 283.98,
+     "volume": 17782400
+    },
+    {
+     "date": "2026-12-08",
+     "open": 286.39,
+     "high": 286.39,
+     "low": 279.84,
+     "close": 280.06,
+     "volume": 18637400
+    },
+    {
+     "date": "2026-12-09",
+     "open": 280.04,
+     "high": 280.96,
+     "low": 274.45,
+     "close": 278.59,
+     "volume": 19913700
+    },
+    {
+     "date": "2026-12-10",
+     "open": 275.5,
+     "high": 278.45,
+     "low": 267.1,
+     "close": 268.34,
+     "volume": 24618700
+    },
+    {
+     "date": "2026-12-11",
+     "open": 262.97,
+     "high": 266.09,
+     "low": 259.08,
+     "close": 264.8,
+     "volume": 29688500
+    },
+    {
+     "date": "2026-12-14",
+     "open": 266.09,
+     "high": 271.56,
+     "low": 262.99,
+     "close": 263.04,
+     "volume": 19703100
+    },
+    {
+     "date": "2026-12-15",
+     "open": 264.8,
+     "high": 266.59,
+     "low": 258.81,
+     "close": 258.92,
+     "volume": 20063100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 259.88,
+     "high": 262.82,
+     "low": 255.825,
+     "close": 261.96,
+     "volume": 20606400
+    },
+    {
+     "date": "2026-12-17",
+     "open": 267.025,
+     "high": 276.49,
+     "low": 266.91,
+     "close": 275.29,
+     "volume": 28579000
+    },
+    {
+     "date": "2026-12-18",
+     "open": 274.765,
+     "high": 279.26,
+     "low": 271.6,
+     "close": 278.61,
+     "volume": 50811900
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "sleeve": [
+  {
+   "ticker": "AVGO",
+   "status": "exited 18 Dec at TP1 381.91 (closed trade, +$6.14)",
+   "close": 391.05,
+   "chg_pct": 0.51,
+   "rsi_wilder": 67.48,
+   "atr14": 18.9049,
+   "close_loc_pct": 69.7,
+   "vol_ratio": 2.93,
+   "entry": 353.27,
+   "stop": 329.4,
+   "tp1": 381.91,
+   "tp2": 412.94,
+   "stop_dist_atr": 3.26,
+   "to_tp2_pct": 5.6
+  },
+  {
+   "ticker": "ON",
+   "status": "OPEN 1.1137 sh @ 71.05, 19 Dec, sl 66.45",
+   "close": 71.8,
+   "chg_pct": 1.41,
+   "rsi_wilder": 56.73,
+   "atr14": 4.041,
+   "close_loc_pct": 96.6,
+   "vol_ratio": 1.35,
+   "entry": 71.05,
+   "stop": 66.45,
+   "tp1": 76.57,
+   "tp2": 82.55,
+   "stop_dist_atr": 1.32,
+   "to_tp2_pct": 14.97
+  },
+  {
+   "ticker": "DXPE",
+   "status": "OPEN 0.4554 sh @ 163.59, 19 Dec, sl 152.34",
+   "close": 164.47,
+   "chg_pct": 0.69,
+   "rsi_wilder": 55.99,
+   "atr14": 7.1616,
+   "close_loc_pct": 47.4,
+   "vol_ratio": 1.74,
+   "entry": 163.59,
+   "stop": 152.34,
+   "tp1": 177.09,
+   "tp2": 191.72,
+   "stop_dist_atr": 1.69,
+   "to_tp2_pct": 16.57
+  }
+ ],
+ "market_movers": [
+  {
+   "ticker": "RDDT",
+   "close": 107.84,
+   "chg_pct": 7.27,
+   "rsi_wilder": 60.33,
+   "vol_ratio": 3.19,
+   "close_loc_pct": 84.5,
+   "atr14": 5.6345,
+   "sma20": 95.53,
+   "sma50": 111.83
+  },
+  {
+   "ticker": "ZS",
+   "close": 284.45,
+   "chg_pct": 5.78,
+   "rsi_wilder": 62.96,
+   "vol_ratio": 0.94,
+   "close_loc_pct": 51.1,
+   "atr14": 16.9386,
+   "sma20": 259.67,
+   "sma50": 235.43
+  },
+  {
+   "ticker": "CRWV",
+   "close": 55.51,
+   "chg_pct": 7.56,
+   "rsi_wilder": 57.46,
+   "vol_ratio": 1.61,
+   "close_loc_pct": 93.9,
+   "atr14": 5.2322,
+   "sma20": 46.38,
+   "sma50": 53.14
+  },
+  {
+   "ticker": "OPEN",
+   "close": 1.16,
+   "chg_pct": 16.0,
+   "rsi_wilder": 46.95,
+   "vol_ratio": 1.23,
+   "close_loc_pct": 90.0,
+   "atr14": 0.131,
+   "sma20": 1.12,
+   "sma50": 1.5
+  },
+  {
+   "ticker": "TXN",
+   "close": 299.9,
+   "chg_pct": 3.1,
+   "rsi_wilder": 56.55,
+   "vol_ratio": 3.55,
+   "close_loc_pct": 97.3,
+   "atr14": 14.3478,
+   "sma20": 278.61,
+   "sma50": 287.34
+  },
+  {
+   "ticker": "VLO",
+   "close": 357.36,
+   "chg_pct": 2.84,
+   "rsi_wilder": 53.89,
+   "vol_ratio": 2.35,
+   "close_loc_pct": 77.8,
+   "atr14": 13.2194,
+   "sma20": 341.02,
+   "sma50": 374.1
+  }
+ ]
+}

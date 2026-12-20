@@ -1,0 +1,49 @@
+### EXR | Entry $154.96 | Stop $152.22 | TP1 $159.83 (VAH, 1.78R) | TP2 $163.74 (20d high, 3.20R) | R:R 1.78R | Trigger: NOT PRINTED — close $152.63 at 15.0% of range, 1.42x vol (the only volume EXPANSION in the batch)
+
+| Expert | Verdict | Conf | Action |
+|---|---|:---:|---|
+| Thorp Edge | NO BET · 28/40 | High | Highest score of the day — passes the 25 gate numerically, but the expert vetoes on the 0.95 ATR stop, the distribution volume print, and a 21x cap breach |
+| Wyckoff 2.0 | NO TRADE · Phase B upper edge | Med | 12-15 wide red bar $154.96→$152.22, close 15%, vol 1.42x = SOW/initiative selling. A SOW bar is not a trigger. No Spring, no SOS |
+| Medallion | WATCH · measured n=79, t=3.44 at 20d | Med | The ONLY measured tight signal of the day: 20d +3.25% mean, hit 67%, t=3.44; cross-market 22-REIT pooled t=8.07. BUT edge half the size in 2016-26, and gate FAILS (lower-third close) |
+
+**Consensus EXR:** 🟡 WATCH ONLY. The 20d mean-reversion edge is real and measured — but the entry bar is a SOW distribution print, the stop is 0.95 ATR, and the 4% cap makes 1% risk unsizeable. Wait for a close in the upper third on ≥1.2x volume.
+
+### HAYW | Entry $15.94 | Stop $15.22 | TP1 $16.53 (VPOC, 0.82R) | TP2 $16.89 (VAH, 1.32R) | R:R 0.82R | Trigger: NOT PRINTED — close $15.23 at 1.4% of range, 0.90x vol
+
+| Expert | Verdict | Conf | Action |
+|---|---|:---:|---|
+| Thorp Edge | NO BET · 19/40 | High | The one candidate whose structural stop clears 1 ATR (1.24–1.27) — but R1 to VPOC is 0.78 (p=0.56), structurally unprofitable. 148 sh = $2,359 = 8x cap |
+| Wyckoff 2.0 | NO TRADE · Phase D markdown | High | 12-04 $17.29 = UTAD at range top; five lower highs then 12-15 breaks $15.22 on 2.68M closing at 1.4%. No Spring, no SOS — supply, with volume not climactic |
+| Medallion | NOISE · measured n=13, t≈0 | Med | Measured 1,448 bars: 5/10/20d conditional +0.17/−0.29/−0.06% vs unconditional, t 0.11/−0.13/−0.02. Hit 38.5/46.2/53.8%. Gate FAILS. N_eff 4.84 |
+
+**Consensus HAYW:** NO BET. Closed at 1.4% of range on a fresh 20d low with the first un-profitable target (0.78R) — the honest stop does not rescue an unprofitable payoff.
+
+### LLY | Entry $1371.00 | Stop $1341.49 | TP1 $1393.16 (VPOC, 0.75R) | TP2 $1438.50 (VAH, 2.29R) | R:R 0.75R | Trigger: NOT PRINTED — close $1347.48 at 20.3% of range, 0.79x vol
+
+| Expert | Verdict | Conf | Action |
+|---|---|:---:|---|
+| Thorp Edge | NO BET · 15/40 | High | Lowest score of the day. TP1 0.75R < 1.0R = structurally unprofitable; capacity 1/5 — 1 share = $1,371 = 4.6x the $293 cap. UNSIZABLE |
+| Wyckoff 2.0 | NO TRADE · Phase C/B, no setup | Med | 12-08 $1451.26 = failed LPSY; five lower closes; 12-15 weak drift at 20.3% of range on 0.79x vol. No SOS, no Spring |
+| Medallion | WATCH · prior-grade | Med | Prior-only (n=0 measured for this exact pattern), prior edge within raw drift. Gate FAILS (lower-third close). N_eff ≈ 2.6 |
+
+**Consensus LLY:** NO BET. Structurally unsizable under the desk cap (1 share = 4.6x the $293 cap) and TP1 sits at 0.75R.
+
+### SIGI | Entry $100.47 | Stop $98.31 | TP1 $102.69 (VPOC, 1.03R) | TP2 $104.90 (VAH, 2.05R) | R:R 1.03R | Trigger: NOT PRINTED — close $98.41 at 4.6% of range, 0.95x vol
+
+| Expert | Verdict | Conf | Action |
+|---|---|:---:|---|
+| Thorp Edge | NO BET · 19/40 | High | 3rd consecutive NO BET (22 → 19/40) with price $100.12 → $98.41. Cost eats the entire R1 1.03 edge. 49 sh = $4,924 = 16.8x cap |
+| Wyckoff 2.0 | NO TRADE · Phase D→E distribution | High | 12-09 upthrust at $106.03 (open=high) = UTAD; lower highs 106.03→101.75→100.47; 12-15 wide-bar close at 4.6% = LPSY confirmation, not a Spring |
+| Medallion | NOISE · n=26, cluster n=15, t=1.50 | High | Measured 6,289 bars: 5/10d negative edge; 20d +2.09% vs +0.98% uncond but 13/26 windows had SPY +2.75% = beta, not the pattern. Cross-insurer control −1.04%, 50% hit. Gate FAILS |
+
+**Consensus SIGI:** NO BET. Three days of the same call, each on a lower price — distribution structure, not accumulation.
+
+## 🚨 Active Positions — informational only (owned by 906420a9f2e2)
+
+| Ticker | Price | Entry | P&L | Regime | RSI | ATR | Monitor flag |
+|---|---|---|---|---|---|---|---|
+| ZS | $258.48 | — (flat) | — | UPTREND | 58.5 | — | Deal-arb; job 0bf6998c6d4d owns it |
+| AMZN | $250.87 | — (flat) | — | DOWNTREND | 48.7 | — | flat — no position |
+
+**Book: FLAT (0 positions) · cash $7,326.71.** No exit, trim, or stop-change decision exists this run. Position authority = 906420a9f2e2 (04:30 position review).
+

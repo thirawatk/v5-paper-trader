@@ -1,0 +1,69 @@
+
+============================================================
+  V5 PAPER TRADER — 2026-10-29 09:57
+============================================================
+  Capital: $755.86 | Positions: 5 | Closed: 55
+
+[1] Fetching VIX...
+  VIX (Google Finance): 16.8
+
+[2] Scanning 488 S&P 500 stocks...
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CMA"}}}
+$CMA: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$BK: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['CMA', 'BK']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$FLT: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$FBHS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$FRC: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$DFS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$DISH: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$CTRA: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+6 Failed downloads:
+['FLT', 'FBHS', 'FRC', 'DFS', 'DISH', 'CTRA']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$MMC: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$JNPR: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$HOLX: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$IPG: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$K: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+5 Failed downloads:
+['MMC', 'JNPR', 'HOLX', 'IPG', 'K']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$PKI: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$SEE: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$RE: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$PXD: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$MRO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$PEAK: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+6 Failed downloads:
+['PKI', 'SEE', 'RE', 'PXD', 'MRO', 'PEAK']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$WRK: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$WBA: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['WRK', 'WBA']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+  Loaded 462 stocks
+
+[3] Checking 5 open positions...
+you are using nologin method, data you access may be limited
+ERROR:tvDatafeed.main:Connection timed out
+ERROR:tvDatafeed.main:no data, please check the exchange and symbol
+ERROR:tvDatafeed.main:Connection timed out
+ERROR:tvDatafeed.main:no data, please check the exchange and symbol
+
+[4] Scanning for new entries (max 0 slots)...
+
+============================================================
+  DAILY SUMMARY
+============================================================
+  Cash: $755.86
+  Positions (mkt): $1820.98 | risk reserved: $92.83
+  Total value: $845.57 (-15.4%)
+  Open positions: 5 | Closed trades: 55
+  Win rate: 27/55 (49%)
+  Total R: +0.94 | Total P&L: $-112.00
+
+  📄 Report saved: /root/.hermes/profiles/trader/scripts/v5_paper_report.md

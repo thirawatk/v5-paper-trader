@@ -1,0 +1,63 @@
+loaded: {'RLI': 1254, 'SPY': 1254}
+
+========== LAST 12 DAILY BARS (RLI, incl. latest session) ==========
+date        Open    High    Low     Close   chg%    vol/20d  closePos
+2026-11-23    67.37   68.01   67.08   67.74   -0.91%    1.32x     71%
+2026-11-24    68.02   68.70   67.42   68.00   +0.38%    0.96x     46%
+2026-11-25    68.47   68.56   67.21   68.13   +0.20%    2.23x     68%
+2026-11-27    67.69   68.96   67.64   68.43   +0.43%    0.53x     60%
+2026-11-30    68.43   68.43   66.95   67.26   -1.71%    1.70x     21%
+2026-12-01    67.15   67.55   66.39   66.57   -1.03%    0.95x     16%
+2026-12-02    66.81   67.49   66.29   66.84   +0.41%    0.79x     46%
+2026-12-03    66.01   66.28   65.19   66.12   -1.08%    0.87x     85%
+2026-12-04    67.40   67.92   65.95   66.64   +0.79%    0.85x     35%
+2026-12-07    67.77   68.40   66.42   66.60   -0.06%    0.76x      9%
+2026-12-08    66.31   66.75   65.70   66.21   -0.59%    0.64x     49%
+2026-12-09    66.20   66.57   65.70   66.07   -0.21%    0.58x     42%
+
+========== INDICATORS ==========
+close 66.07 ATR14 1.52 (2.31%) RSI14 52.4
+SMA20 67.13 (-1.57%) SMA50 62.38 (+5.92%) SMA100 60.76 (+8.73%)
+EMA200 58.88 (+12.21%)
+52w high 69.73 52w low 43.13 | from 52w high -5.2%
+3m high 69.73 3m low 52.08
+last vol 0.58x 20d avg
+10d H=68.96 L=65.19 | prior 10d H=69.73 L=64.56 -> LH/LL or mixed
+
+========== SIGNAL ECONOMICS (scan plan) ==========
+scan plan: entry(px) 66.07 stop 62.64 TP2 70.36 | risk $3.43/sh ATR-mult 2.25x
+R to TP2 = 1.25R | breakeven win rate p = 0.444
+  entry now (px): risk $3.43 | R1(TP1 67.00)=0.27 p=0.787 | R2(TP2 70.36)=1.25
+  entry pullback $65.50: risk $2.86 | R1(TP1 67.00)=0.52 p=0.656 | R2(TP2 70.36)=1.70
+  entry SMA50 test $64.78: risk $2.14 | R1(TP1 67.00)=1.04 p=0.491 | R2(TP2 70.36)=2.61
+sizing @1% risk ($107): 31 sh = $2,048 notional (81.9% of $2500 budget) risk $106.33
+
+========== WYCKOFF / VOLUME PROFILE (RLI 1y) ==========
+1y range 43.13-69.73 | dist from 3m high -5.2%
+1y VPOC=53.28 VAH=66.19 VAL=47.82 | px vs VPOC +24.0% | in VA: True
+3m VPOC=53.83 | px vs 3m VPOC +22.7%
+CMF20=-0.048 (5d avg +0.014)
+OBV 60d slope +259,933/day (RISING)
+30d up/down vol 13M vs 11M (ratio 1.19)
+distribution days (last 25): 3
+30d leg 60.43->69.73, retrace 39.4%
+last bar body -0.13 (-15% range), close 66.07 (mid)
+
+========== MEDALLION: BASE RATES / SIGNAL QUALITY ==========
+UNCONDITIONAL 5d: n=1249 mean=+0.22% med=+0.01% hit=50.1%
+UNCONDITIONAL 10d: n=1244 mean=+0.47% med=+0.36% hit=53.0%
+UNCONDITIONAL 20d: n=1234 mean=+0.94% med=+0.59% hit=53.0%
+RSI<45 & px>SMA50 (pullback-in-uptrend) | 9 | 5d n=9 mean=-0.89% med=+0.45% hit=56% | 10d n=9 mean=-0.95% med=-0.48% hit=44% | 20d n=9 mean=-2.11% med=-3.82% hit=33%
+
+--- CROSS-MARKET CHECK (same signature on peers, all history) ---
+pooled 5d: n=196 mean=+0.39% med=+0.27% hit=53.1% | t-stat=1.18
+pooled 10d: n=196 mean=+1.36% med=+0.35% hit=55.6% | t-stat=2.35
+pooled 20d: n=196 mean=+2.00% med=+1.11% hit=54.6% | t-stat=2.52
+
+========== 11-FACTOR GATE (daily bars, funding neutral) ==========
+RLI composite +0.07 -> FAIL (gate +/-0.50)
+  positive: VWAP+1.50, VPQ+1.00, VPOC+0.75
+  negative: MOM-1.00, OBV-0.70, MFI-0.30, CMF-0.10
+
+========== SPY BENCHMARK ==========
+SPY last 2026-12-09 C=724.75 5d -1.91% 20d -3.36%

@@ -3,7 +3,7 @@
 Monitor GOOG, RDDT, GDDY, PTC, VOO, and VXUS entry points.
 Runs via cronjob every 30-60 min. Only outputs when conditions trigger (watchdog mode).
 """
-import json, urllib.request, sys, subprocess
+import json, os, urllib.request, sys, subprocess
 from datetime import datetime, timezone, timedelta
 
 SCRIPTS_DIR = "/root/.hermes/profiles/trader/scripts"
@@ -41,14 +41,96 @@ def send_telegram_document(filepath, caption=""):
         print(f"❌ Telegram send error: {e}")
         return False
 
-def write_and_send_report(now_str, triggered):
-    """Write entry_monitor_report.md + best-effort git push.
+def _money(v):
+    if v is None: return "—"
+    try: return f"${float(v):.2f}"
+    except (TypeError, ValueError): return str(v)
 
-    Consolidated design: the Entry Monitor is a no_agent alert watchdog. It writes the
-    report file as an ARTIFACT (read by the Daily Best Entry job 51604df99f62 which folds
-    these signals + the 3-expert analysis into ONE daily report shipped to the DM).
-    No per-run media file here — that's now the single daily report's job."""
-    report = f"# 📡 Entry Monitor Report — {now_str}\n\n" + "\n\n".join(triggered) + "\n"
+def _pct(v):
+    if v is None: return "—"
+    try: return f"{float(v):+.2f}%"
+    except (TypeError, ValueError): return str(v)
+
+def _num(v, d=2):
+    if v is None: return "—"
+    try: return f"{float(v):.{d}f}"
+    except (TypeError, ValueError): return str(v)
+
+def _cell(m):
+    """Flatten a free-text message into a single table cell (pipes escaped)."""
+    import re
+    v = re.search(r"📍 \*\*VERDICT:.*", m) or re.search(r"⚠️ .*\*.*", m)
+    raw = v.group(0) if v else m
+    return re.sub(r"[\r\n]+", " ", raw).strip().replace("|", "\\|")
+
+def write_and_send_report(now_str, results, triggered):
+    """Write entry_monitor_report.md in TABLE VIEW + ship as doc + git push.
+
+    Per-run artifact: watchlist signals + verdicts + exits, tabular.
+    The consolidated 3-expert DAILY report (full 1,463 scan + Journey/LT) is
+    produced separately by Daily Best Entry job 51604df99f62 -> daily_entry_report.md."""
+    import re
+    by_tkr = {a['ticker']: a for a in results}
+    L = [f"# 📡 Entry Monitor Report — {now_str}", ""]
+
+    # 1 Watchlist Snapshot (all tickers with data)
+    L += ["## 1️⃣ Watchlist Snapshot", "",
+          "| Ticker | Price | Δ% | RSI | Vol | SMA20 | SMA50 | SMA100 | Regime | 5d |",
+          "|--------|------:|:--:|---:|---:|------:|------:|-------:|--------|----:|"]
+    for a in results:
+        L.append(f"| {a['ticker']} | {_money(a.get('price'))} | {_pct(a.get('chg_pct'))} | {_num(a.get('rsi14'))} | {_num(a.get('vol_ratio'))}x | {_money(a.get('sma20'))} | {_money(a.get('sma50'))} | {_money(a.get('sma100'))} | {a.get('regime','—')} | {a.get('red_days_5',0)}🔴/{a.get('green_days_5',0)}🟢 |")
+    L.append("")
+
+    # 2/3 split triggered messages into entry verdicts vs exit signals
+    entries, exits = [], []
+    for m in triggered:
+        em = re.search(r"\*\*([A-Z]{2,6})\s+Entry Monitor\*\*", m)
+        xm = re.search(r"\*\*([A-Z]{2,6})\s+EXIT SIGNAL\*\*", m)
+        if em:
+            entries.append((em.group(1), m))
+        elif xm:
+            exits.append((xm.group(1), m))
+
+    # 2 Entry Verdicts
+    L += ["## 2️⃣ Entry Verdicts", "",
+          "| Ticker | Price | Δ% | RSI | Verdict / Plan |",
+          "|--------|------:|---:|:--:|---------------|"]
+    for tk, m in entries:
+        a = by_tkr.get(tk, {})
+        L.append(f"| {tk} | {_money(a.get('price'))} | {_pct(a.get('chg_pct'))} | {_num(a.get('rsi14'))} | {_cell(m)} |")
+    L.append("")
+
+    # 3 Exit Signals
+    L += ["## 3️⃣ Exit Signals", "",
+          "| Ticker | Price | Entry | P&L% | Regime | RSI | Stoch | ATR | SL | TP1 | TP2 | Momentum | Notes |",
+          "|--------|------:|------:|---:|:-----:|---:|-----:|----:|---:|----:|----:|---------:|-------|"]
+    for tk, m in exits:
+        a = by_tkr.get(tk, {})
+        pos = POSITIONS.get(tk, {})
+        entry_p = pos.get('entry')
+        try:
+            dx = calculate_dynamic_exits(a, pos) if entry_p is not None else {}
+        except Exception:
+            dx = {}
+        s = pos.get('qty', 1)
+        if entry_p is not None and a.get('price') is not None:
+            try:
+                pnl_pct = (a['price'] / entry_p - 1.0) * 100.0
+            except Exception:
+                pnl_pct = None
+        else:
+            pnl_pct = None
+        notes = re.sub(r"[\r\n]+", " ", m).strip().replace("|", "\\|")
+        L.append(f"| {tk} | {_money(a.get('price'))} | {_money(entry_p)} | {_pct(pnl_pct)} | {a.get('regime','—')} | {_num(a.get('rsi14'))} | {_num(a.get('stoch_k'))} | {_money(a.get('atr14'))} | {_money(dx.get('stop_loss'))} | {_money(dx.get('tp1'))} | {_money(dx.get('tp2'))} | {dx.get('momentum_tag','—')} | {notes} |")
+    L.append("")
+
+    # 4 Summary
+    pos_count = len(POSITIONS) if isinstance(POSITIONS, dict) else 0
+    exit_count = len(exits)
+    entry_count = len(entries)
+    L += ["## 4️⃣ Summary", "", f"- Tickers watched: {len(results)} | Entry verdicts: {entry_count} | Exit signals: {exit_count} | Open positions: {pos_count}", ""]
+
+    report = "\n".join(L) + "\n"
     try:
         with open(REPORT_FILE, "w") as f:
             f.write(report)
@@ -84,6 +166,9 @@ try:
         "ACMR": ["NASDAQ", "NYSE"],
         "AMKR": ["NASDAQ", "NYSE"],
         "CRWV": ["NASDAQ", "NYSE"],
+        "WTM": ["NYSE"],
+        "ITRN": ["NASDAQ"],
+        "NVDA": ["NASDAQ"],
     }
     _TV_BARS = {"5d": 7, "1mo": 200, "3mo": 66, "6mo": 300, "1y": 300}
     _TV_INTERVAL = {"1d": TVInterval.in_daily, "1h": TVInterval.in_1_hour}
@@ -91,7 +176,8 @@ try:
     def _tv():
         global _TV
         if _TV is None:
-            _TV = TvDatafeed()
+            from tv_feed import get_client
+            _TV = get_client()
         return _TV
 
     def fetch_tv_chart(ticker, period="6mo", interval="1d"):
@@ -155,13 +241,43 @@ TICKERS = {
     "ACMR": "ACMR",
     "AMKR": "AMKR",
     "CRWV": "CRWV",
+    "WTM": "WTM",
+    "ITRN": "ITRN",
+    "NVDA": "NVDA",
 }
+
+EXTRA_WATCHLIST_FILE = "/root/.hermes/profiles/trader/scripts/watchlist_extra.txt"
+
+
+def load_extra_watchlist(path=EXTRA_WATCHLIST_FILE):
+    """Dynamic names owned by the stage-1 sleeve (armed orders and open positions).
+
+    The stage-1 job rewrites this file, so the watchlist follows the sleeve without a
+    code edit, a prompt edit or a job rename. A missing file means no extras.
+    """
+    if not os.path.exists(path):
+        return {}
+    extras = {}
+    with open(path) as handle:
+        for line in handle:
+            symbol = line.split("#", 1)[0].strip().upper()
+            if symbol:
+                extras[symbol] = symbol
+    return extras
+
+
+for _symbol, _mapped in load_extra_watchlist().items():
+    TICKERS.setdefault(_symbol, _mapped)
 
 # Live positions — update as trades are made
 POSITIONS = {
     # NVDU closed 2026-10-07: 14 sh @ 163.20 + 13 sh @ 157.57 → +$1,903.21 total
-    "ZS": {"entry": 150.00, "cost": 2250.00, "currency": "USD"},
-    "AMZN": {"entry": 259.55, "cost": 2595.55, "currency": "USD"},  # 10 sh entered 2026-10-07
+    # ZS closed 2026-11-17 per 18 Nov 04:30 3-expert ruling (exit all 3/3):
+    #   10 sh @ 191.14 (+$411.40) + 5 sh @ 181.40 (+$157.00) = +$568.40 (+25.3%)
+    # AMZN closed 2026-11-20: 2 sh @ 257.37 (-$4.36) on the 04:30 trim, then 3 sh
+    #   stopped out at the $253.44 GTC when price crossed it after the 09:33 ET open
+    #   (open 253.48, high 253.65, low 251.12) — lifecycle -$22.69 on 5 sh @ 259.55.
+    # Flat book. Re-entry requires the SPY gate (>$732.71) plus a fresh setup.
 }
 
 def _fetch_chart_yahoo(ticker, period="5d", interval="1d"):
@@ -707,8 +823,10 @@ def check_entry_fbk(a):
         alerts.append(f"🟢 {a['green_streak']}d green streak, RSI {r} — bounce confirmed")
 
     # Condition 6: Volume spike + red day (capitulation buy opportunity)
-    if vol_ratio > 1.5 and a['chg_pct'] < -1.5:
-        alerts.append(f"🔥 Sell-off ({a['chg_pct']:+.2f}%, {vol_ratio}x vol) — watch for reversal")
+    # Guarded: the DOWNTREND block above may already have appended this exact line.
+    selloff_line = "🔥 Sell-off (%+.2f%%, %sx vol) — watch for reversal" % (a['chg_pct'], vol_ratio)
+    if vol_ratio > 1.5 and a['chg_pct'] < -1.5 and selloff_line not in alerts:
+        alerts.append(selloff_line)
 
     if not alerts:
         return None
@@ -1587,6 +1705,20 @@ def get_verdict(a):
         else:
             return f"📍 **VERDICT: ⏳ MONITOR** | Regime: {r}"
 
+    elif t == 'ITRN':
+        # Consensus 2026-11-08: value BUY (FV $61) but the tape vetoes entry
+        # before the 24-Nov Q3 print. Post-print buy zone $50.00-50.30.
+        today = datetime.now().strftime('%Y-%m-%d')
+        if today < '2026-11-24':
+            return f"📍 **VERDICT: ⏳ WAIT** | Q3 print Tue 24-Nov pre-open — no entry before it | Post-print buy zone $50.00–50.30 | Stop $48.10 | T1 $53.60"
+        if p < 48.76:
+            return f"📍 **VERDICT: 🔴 STAND DOWN** | ${p} below the $48.76 pivot — revisit $45–46 | No entry"
+        if 50.00 <= p <= 50.30:
+            return f"📍 **VERDICT: 🟢 BUY ZONE** | ${p} in $50.00–50.30 | 60 sh (~$3,009) | Stop $48.10 close basis (max loss $123) | T1 $53.60 T2 $55.10"
+        if p > 53.78:
+            return f"📍 **VERDICT: ⚠️ GAP-UP** | ${p} above $53.78 — do not chase past $55.13 | Alt: entry $53.90, stop $50.20, 27 sh"
+        return f"📍 **VERDICT: ⏳ WAIT** | ${p} outside the $50.00–50.30 buy zone | Stop $48.10 | T1 $53.60"
+
     return f"📍 **VERDICT: ⏳** | {r}"
 
 
@@ -1870,7 +2002,7 @@ def main():
 
     results = []
 
-    for ticker in ["GOOG", "RDDT", "GDDY", "NVDU", "ZS", "BCC", "FBK", "AMZN", "MRVL", "GEV", "MKSI", "OPEN", "ACMR", "AMKR", "CRWV"]:
+    for ticker in TICKERS:
         a = analyze_ticker(ticker)
         if not a:
             continue
@@ -1930,7 +2062,7 @@ def main():
         output += "\n".join(triggered)
         print(output)
         # Write .md report + send as Telegram document + git push
-        write_and_send_report(now_str, triggered)
+        write_and_send_report(now_str, results, triggered)
     # else: silent — no entry signals, no output
 
 if __name__ == "__main__":

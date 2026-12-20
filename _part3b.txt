@@ -1,0 +1,52 @@
+## 📈 Journey Snapshot
+
+| Account | Capital | Deployed | Total | Today | Target |
+|---|---:|---:|---:|---:|---:|
+| Journey sleeve | $9,680.02 | $465.11 (5/5) | $10,145.13 🟢 +1.45% | $+0.00 (0.00%) | $100/day (1%) |
+| Paper desk (monitor) | — | 0 positions | — | — | — |
+
+| Ticker | Entry→ | R | Days | Status |
+|---|---|---|---|---|
+| ARKW | $154.06→$151.38 | -0.4R | 4 | 🔴 open |
+| HUBS | $240.51→$239.86 | -0.0R | 4 | 🔴 open |
+| ZM | $109.84→$106.30 | -0.5R | 4 | 🔴 open |
+| BCO | $127.46→$124.29 | -0.4R | 7 | 🔴 open |
+| VSTS | $16.52→$16.58 | +0.0R | 2 | 🟢 open |
+
+Stats: 10 trades (W5/L5), WR 50%, total R +1.54, avg R +0.15, PF 1.38, max DD 1.7%, total P&L +$145.12, vs target 145%. Journey is 5/5 deployed with 4 red — no capacity there anyway.
+
+**LT sleeve (VOO/VXUS — DCA monitor, not a trade signal):** VOO $633.02 (−1.25%), RSI 32.5, −11.9% from 52w high, below SMA100 — "RSI approaching oversold". VXUS $76.59 (−1.07%), RSI 42.9, −13.6% from 52w high. Both are DCA-zone flags only; the LT sleeve never trades an entry.
+
+## 📋 SUMMARY — All Entry Points
+
+| Ticker | Side | Entry | Stop | TP1 | TP2 | R:R | Trigger State | Expert Consensus | Budget $2,500 |
+|---|---|---|---:|---|---|---|---|---|---|
+| ENR | Long | — | — | — | — | 0.97 ATR stop ✗ | NOT PRINTED (SOW bar 12-15, close 2.0% of range) | 0/3 BET (NO BET 17/40, WAIT, NOISE) | $0 |
+| EPAM | Long | — | — | — | — | 0.94 ATR stop ✗ | NOT PRINTED (SOW extension 12-15, close 5.2%) | 0/3 BET (NO BET 19/40, NO TRADE, NOISE) | $0 |
+| CHD | Long | — | — | — | — | 0.81 ATR stop ✗ | NOT PRINTED (low-vol drift 12-15, close 21.6%) | 0/3 BET (NO BET 16/40, NO TRADE, NOISE) | $0 |
+| POOL | Long | — | — | — | — | 0.77 ATR stop ✗ | NOT PRINTED (fresh 20d low close, 5.1%) | 0/3 BET (NO BET 16/40, NO TRADE, NOISE) | $0 |
+| CAH | Long | $265.58 buy-stop | $261.39 | $270.99 (1.29R) | $272.11 (1.56R) | 1.29R / 0.74 ATR stop ✗ | NOT PRINTED (only green close, 59.6% mid-range) | 0/3 BET (NO BET 23/40, WAIT, NOISE) | $0 |
+| RYAN | Long | — | — | — | — | 0.73 ATR stop ✗ | NOT PRINTED (3rd consecutive lower scan, 38.2%) | 0/3 BET (NO BET 21/40, NO TRADE, NOISE) | $0 |
+| EXR | Long | $154.96 buy-stop | $152.22 | $159.83 (1.78R) | $163.74 (3.20R) | 1.78R / 0.95 ATR stop ✗ | NOT PRINTED (1.42x vol on a DOWN bar = distribution) | 0/3 BET (NO BET 28/40, NO TRADE, WATCH) | $0 |
+| HAYW | Long | — | — | $16.53 (0.82R) ✗ | $16.89 (1.32R) | 0.82R to VPOC ✗ | NOT PRINTED (close 1.4% of range) | 0/3 BET (NO BET 19/40, NO TRADE, NOISE) | $0 |
+| LLY | Long | — | — | $1393.16 (0.75R) ✗ | $1438.50 (2.29R) | 0.75R to VPOC ✗ | NOT PRINTED (close 20.3% of range) | 0/3 BET (NO BET 15/40, NO TRADE, WATCH) | $0 |
+| SIGI | Long | — | — | — | — | 0.88 ATR stop ✗ | NOT PRINTED (3rd consecutive NO BET, close 4.6%) | 0/3 BET (NO BET 19/40, NO TRADE, NOISE) | $0 |
+
+**Committed today: $0 of $2,500.** Cash stays in SGOV.
+
+**The blocker is structural, not a lack of candidates.** Three independent findings kill the whole board:
+1. **No trigger printed.** 9/10 closed red, the 10th (CAH) closed mid-range. Zero SOS bars, zero volume expansion into a close except EXR — and that was a down bar.
+2. **Every structural stop is sub-1 ATR** (0.74–1.24, only HAYW above 1.0) — and HAYW's payoff is 0.78R to its first target. There is no combination of honest stop + honest target that clears R1 ≥ 1.0 on this batch.
+3. **Sizing collision.** 1% risk ($107) × a ~0.7–1.0 ATR stop requires $2,359–$6,880 notional vs the $293 (4%) single-name cap — a 8–23× breach on all 10. LLY is not even 1-share sizeable.
+
+## 🏁 Final Results (3-expert consensus on the day's best entry)
+
+| Ticker | Best Call | Direction | Size | Entry | Stop | TP | R:R | Expert Consensus | Invalidation | Catalyst risk | Budget $2,500 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXR | WATCH (best measured edge: 20d mean-reversion n=79, t=3.44) | Long | 0 sh | $154.96 buy-stop | $152.22 | $159.83 / $163.74 | 1.78R / 3.20R | ❌ 0/3 BET — NO BET 28/40 (vetoed on 0.95 ATR stop + distribution volume) | Close < $152.22 (20d low); re-arm only on upper-third close ≥1.2x vol | REIT rate sensitivity; unknown earnings | $0 |
+| CAH | WATCH (only green close, highest Thorp 23/40) | Long | 0 sh | $265.58 buy-stop | $261.39 | $270.99 / $272.11 | 1.29R / 1.56R | ❌ 0/3 BET — NO BET 23/40 (below 25 gate, 0.74 ATR stop) | Close < $261.39 (range floor) | 12-01 gap cause unknown; earnings | $0 |
+| ENR | REJECT (top scan score 8.0, lowest Thorp 17/40) | — | 0 sh | none | — | — | 0.97 ATR stop ✗ | ❌ 0/3 BET — SOW bar, closed at low | Close < $25.06 | none | $0 |
+
+**Why no trade:** a 3-expert panel ran 30 independent verdicts (3 experts × 10 tickers) and produced **zero BET calls**. The three frameworks converged from different directions — Thorp on payoff geometry and the 4% cap, Wyckoff on the absence of any SOS/Spring (every bar was a SOW or drift), Medallion on the measured base rates (t < 3 everywhere; the strongest signal, EXR, fails the close-location gate and its edge has halved since 2015). SPY $688.57 is below SMA20/50/200 with VIX 24.4 — the 9/10 red closes are one market factor, and the measured N_eff of the batch is 2–4 effective bets, not 10.
+
+**Tomorrow's watch:** EXR — re-arm only on a close in the upper third of range on ≥1.2x volume, with a stop ≥1 ATR below that candle's low. CAH — re-arm on a close > $272.74 (range mid) on >1.5x volume. Any candidate that prints a green SOS bar gets re-scored fresh.

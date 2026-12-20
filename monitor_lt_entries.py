@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Long-Term Entry Monitor — VOO/VXUS deep pullback alerts.
+Long-Term Entry Monitor — VOO/VXUS deep pullback alerts (85/15 split).
 Checks daily at US close. Silent unless RSI <30 or -5%+ drawdown from peak.
 """
 import json, urllib.request, sys, subprocess
@@ -42,9 +42,15 @@ def send_telegram_document(filepath, caption=""):
         print(f"❌ Telegram send error: {e}")
         return False
 
-def write_and_send_report(now_str, blocks):
+def write_and_send_report(now_str, blocks, rows):
     """Write lt_entry_report.md, send as Telegram document, best-effort git push."""
     report = f"# 📊 Long-Term Entry Report — {now_str}\n\n" + "\n---\n\n".join(blocks) + "\n"
+    if rows:
+        report += "\n---\n\n## 📋 Summary (table)\n\n"
+        report += "| Ticker | Price | Chg | RSI | Trend | SMA50 | SMA100 | EMA200 | 52w High | Drawdown | ATR | Signals |\n"
+        report += "|---|---|---|---|---|---|---|---|---|---|---|---|\n"
+        for r in rows:
+            report += "|" + "|".join(r) + "|\n"
     try:
         with open(REPORT_FILE, "w") as f:
             f.write(report)
@@ -106,6 +112,7 @@ def sma(data, p):
     return sum(data[-p:]) / p
 
 report_blocks = []
+rows = []
 for ticker in ["VOO", "VXUS"]:
     bars = fetch_yf(ticker, "1y", "1d")
     if not bars or len(bars) < 50:
@@ -167,6 +174,7 @@ for ticker in ["VOO", "VXUS"]:
             f"🔔 Signals:\n" + "\n".join(f"  • {s}" for s in signals) + "\n\n"
             f"💡 Long-term DCA opportunity — consider adding at these levels"
         )
+        rows.append((ticker, f"${price:.2f}", f"{chg:+.2f}%", f"{rsi:.1f}", trend, f"${s50:.2f}", f"${s100:.2f}", f"${e200:.2f}", f"${high_52w:.2f}", f"{drawdown:.1f}%", f"${atr:.2f}", "; ".join(signals)))
         report_blocks.append(block)
         print(f"📊 **{ticker} Long-Term Entry Alert**")
         print(f"Price: ${price:.2f} ({chg:+.2f}%) | RSI: {rsi:.1f} | Trend: {trend}")
@@ -182,6 +190,6 @@ for ticker in ["VOO", "VXUS"]:
 # Write .md report + send as Telegram document + git push (only when signals fired)
 if report_blocks:
     now_str = datetime.now(BKK).strftime("%a %d %b %Y %H:%M ICT")
-    write_and_send_report(now_str, report_blocks)
+    write_and_send_report(now_str, report_blocks, rows)
 
 # If no signals, output nothing (silent)

@@ -180,18 +180,37 @@ def send_telegram_document(filepath, caption=""):
         print(f"❌ Telegram error: {result.stdout[:200]}")
 
 
+def build_summary(state, starting_capital=STARTING_CAPITAL):
+    """Return the short chat summary that accompanies the .md attachment."""
+    trades = state.get("closed_trades") or []
+    pnls = [trade.get("pnl", 0.0) for trade in trades]
+    wins = [pnl for pnl in pnls if pnl > 0]
+    losses = [pnl for pnl in pnls if pnl <= 0]
+    capital = state.get("capital", starting_capital)
+    peak = state.get("peak_capital", capital)
+    total_r = sum(trade.get("r_multiple", 0) or 0 for trade in trades)
+    gross_profit = sum(wins)
+    gross_loss = abs(sum(losses)) or 1e-9
+    win_rate = len(wins) / len(trades) * 100 if trades else 0.0
+    open_positions = len(state.get("positions") or [])
+
+    return (
+        f"📊 **V5 Weekly Report** — {len(trades)} closed · {open_positions} open\n"
+        f"Capital **${capital:,.2f}** ({capital / starting_capital * 100 - 100:+.2f}% vs $1,000) · "
+        f"peak ${peak:,.2f} · drawdown {(capital - peak) / peak * 100:.1f}%\n"
+        f"Win rate **{win_rate:.1f}%** ({len(wins)}W/{len(losses)}L) · "
+        f"PF **{gross_profit / gross_loss:.2f}** · total **{total_r:+.2f}R** · net ${sum(pnls):+,.2f}\n"
+        f"Per-trade table + exit mix attached as .md"
+    )
+
+
 def main():
     report = generate_report()
-
-    # Save .md file
     REPORT_FILE.write_text(report)
-    print(f"Report saved: {REPORT_FILE}")
 
-    # Send to Telegram
-    send_telegram_document(str(REPORT_FILE), "📊 V5 Weekly Report")
-
-    # Also print for no_agent stdout delivery
-    print(report)
+    state = load_state() or {}
+    print(build_summary(state))
+    print(f"\nMEDIA:{REPORT_FILE}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,15 @@
+# 3-expert consensus names — rewritten daily by job a1f31056e3e8
+# rule: any name the panel voted BUY on, plus armed orders and open sleeve positions
+# 2026-12-18: board = 34 stage-1 signals (semis-led bounce, AMKR..MEDP).
+# Panel: ON 3/3 BUY -> armed; DXPE 2/3 BUY (Thorp + Wyckoff) -> armed.
+# 1-vote BUY names (watch only): MTZ, GFS, MCHP, ADI, TXN, VLO.
+# Open sleeve positions (read-only from v5_paper_state_x.json): AVGO.
+ON
+DXPE
+MTZ
+GFS
+MCHP
+ADI
+TXN
+VLO
+AVGO

@@ -20,30 +20,53 @@ import yfinance as yf
 from pathlib import Path
 
 # ═══ CONFIG ═══
+def arg_value(flag):
+    """Return the value of --flag=value or --flag value from sys.argv."""
+    for i, arg in enumerate(sys.argv):
+        if arg.startswith(f"{flag}="):
+            return arg.split("=", 1)[1]
+        if arg == flag and i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+    return None
+
+
 STARTING_CAPITAL = 1000.0
-RISK_PER_TRADE = 0.03       # 3% of capital (rolling WF: +31% alpha vs SPY)
+RISK_PER_TRADE = 0.03       # 3% of equity — CEILING, not a floor
 MAX_POSITIONS = 5
-MIN_CONFLUENCE = 4.0
+MAX_POS_WEIGHT = 0.25       # max notional per position as % of equity (no leverage)
+MIN_CONFLUENCE = 4.5       # gate sweep (WF test, Oct 2026): +7.4% / 16.1% DD vs 4.0's +4.2% / 28.3%
 STOP_ATR = 2.0
 TP1_R = 1.2
 TP2_R = 2.5
 MAX_HOLD_DAYS = 30
 VOLUME_FILTER = 1.2     # entry requires vol > 1.2× 20-day avg
+ORDER_TTL_SESSIONS = 5  # injected buy-stops expire after this many unfilled sessions
 
 # V5 weights
 W_TREND=1.5; W_VWAP=2.0; W_OBV=1.0; W_CMF=1.0
 W_MFI=1.0; W_MOM=1.0; W_VIX=2.0; W_VPQ=2.0; W_CANDLE=1.5
 TOTAL_W=W_TREND+W_VWAP+W_OBV+W_CMF+W_MFI+W_MOM+W_VIX+W_VPQ+W_CANDLE
 
-# Paths
-STATE_FILE = "/root/.hermes/profiles/trader/scripts/v5_paper_state.json"
-SP500_FILE = "/root/.hermes/profiles/trader/scripts/sp500_universe.txt"
-LOG_FILE = "/root/.hermes/profiles/trader/scripts/v5_paper_trades.csv"
-REPORT_FILE = "/root/.hermes/profiles/trader/scripts/v5_paper_report.md"
+_S = "/root/.hermes/profiles/trader/scripts/"
+# Paths — overridable so a separate signal sleeve can run on the same engine
+STATE_FILE = arg_value("--state") or _S + "v5_paper_state.json"
+SP500_FILE = _S + "sp500_universe.txt"
+LOG_FILE = arg_value("--log") or _S + "v5_paper_trades.csv"
+REPORT_FILE = arg_value("--report") or _S + "v5_paper_report.md"
+INJECT_FILE = arg_value("--inject")
 
 # ═══ TRADINGVIEW FEED (primary — Yahoo fallback) ═══
 _TV = None
 QUIET = "--quiet" in sys.argv
+
+# In quiet (cron) mode, suppress noisy third-party stderr chatter
+# (yfinance "Failed downloads", tvDatafeed connection timeouts). The script
+# already handles missing data via try/except; these messages are non-fatal.
+if QUIET:
+    try:
+        sys.stderr = open(os.devnull, "w")
+    except Exception:
+        pass
 
 
 def p(*a, **kw):
@@ -52,11 +75,26 @@ def p(*a, **kw):
         print(*a, **kw)
 
 
+def book_equity(capital, positions):
+    """True equity = free cash + reserved risk + open unrealized P&L."""
+    reserved = sum(x["capital_risked"] for x in positions)
+    unrealized = sum(
+        x["shares"] * (x.get("current_price", x["entry_price"]) - x["entry_price"])
+        for x in positions
+    )
+    return capital + reserved + unrealized
+
+
+def book_market_value(positions):
+    """Open positions valued at market (notional)."""
+    return sum(x["shares"] * x.get("current_price", x["entry_price"]) for x in positions)
+
+
 def _tv():
     global _TV
     if _TV is None:
-        from tvDatafeed import TvDatafeed
-        _TV = TvDatafeed()
+        from tv_feed import get_client
+        _TV = get_client()
     return _TV
 
 
@@ -389,6 +427,108 @@ def score_signal(df, vix_val, idx):
 
 # ═══ MAIN ═══
 
+def load_injected_orders():
+    """Read buy-stop orders from --inject, an external signal board with expert-defined levels."""
+    if not INJECT_FILE or not os.path.exists(INJECT_FILE):
+        return []
+    with open(INJECT_FILE) as f:
+        payload = json.load(f)
+    as_of = payload.get("as_of", "")
+    orders = []
+    for raw in payload.get("orders", []):
+        order = dict(raw)
+        order["id"] = f"{order['ticker']}-{as_of}"
+        orders.append(order)
+    return orders
+
+
+def fill_injected_orders(state, all_data, capital, positions, signals_today):
+    """Arm, fill or expire injected buy-stop orders. Returns (surviving orders, capital)."""
+    orders = load_injected_orders()
+    filled_ids = state.get("filled_order_ids", [])
+
+    # The inject file is the board of record: anything it no longer lists is de-armed.
+    armed_ids = {order["id"] for order in orders}
+    pending = [o for o in state.get("pending", []) if o["id"] in armed_ids]
+
+    for order in orders:
+        if order["id"] in {o["id"] for o in pending} or order["id"] in filled_ids:
+            continue
+        order["sessions_waiting"] = 0
+        pending.append(order)
+
+    surviving = []
+    for order in pending:
+        symbol = order["ticker"]
+        if any(pos["ticker"] == symbol for pos in positions):
+            continue                      # order consumed — the name is already held
+        frame = all_data.get(symbol)
+        if frame is None or len(frame) < 2:
+            surviving.append(order)       # no fresh data — keep it armed
+            continue
+        day_open, day_high = float(frame["open"].iloc[-1]), float(frame["high"].iloc[-1])
+        if not (np.isfinite(day_open) and np.isfinite(day_high)):
+            surviving.append(order)
+            continue
+
+        if day_high < order["buy_stop"]:
+            bar_date = str(frame.index[-1].date())
+            if order.get("last_bar") != bar_date:      # count sessions, not runs
+                order["sessions_waiting"] = order.get("sessions_waiting", 0) + 1
+                order["last_bar"] = bar_date
+            if order["sessions_waiting"] < ORDER_TTL_SESSIONS:
+                surviving.append(order)
+                p(f"  ⏳ {symbol}: armed at ${order['buy_stop']:.2f} "
+                  f"(session {order['sessions_waiting']}/{ORDER_TTL_SESSIONS})")
+            else:
+                p(f"  ⏰ {symbol}: order expired unfilled")
+            continue
+
+        if len(positions) >= MAX_POSITIONS:
+            surviving.append(order)
+            continue
+        fill_price = max(order["buy_stop"], day_open)   # a gap through the stop fills at the open
+        risk_per_share = fill_price - order["stop"]
+        if risk_per_share <= 0:
+            continue
+        equity = book_equity(capital, positions)
+        room = equity - book_market_value(positions)
+        if room <= 0:
+            surviving.append(order)
+            continue
+        risk_budget = equity * float(order.get("risk_pct", 0.005))
+        shares = round(min(risk_budget / risk_per_share, equity * MAX_POS_WEIGHT / fill_price,
+                           room / fill_price), 4)
+        if shares <= 0:
+            continue
+        actual_risk = shares * risk_per_share
+        position = {
+            "ticker": symbol,
+            "entry_date": datetime.now().strftime("%Y-%m-%d"),
+            "entry_price": round(fill_price, 2),
+            "current_price": round(fill_price, 2),
+            "shares": shares,
+            "sl": round(order["stop"], 2),
+            "tp1": round(order["tp1"], 2),
+            "tp2": round(order["tp2"], 2),
+            "capital_risked": round(actual_risk, 2),
+            "atr": round(order.get("atr", 0), 2),
+            "composite": order.get("composite", 0),
+            "source": order.get("source", "injected"),
+            "days_held": 0,
+        }
+        capital -= actual_risk
+        positions.append(position)
+        signals_today.append(position)
+        filled_ids.append(order["id"])
+        p(f"  🎯 {symbol}: FILLED @ ${fill_price:.2f} | {shares}sh | "
+          f"risk ${actual_risk:.2f} | SL ${order['stop']:.2f} | TP1 ${order['tp1']:.2f}")
+
+    state["pending"] = surviving
+    state["filled_order_ids"] = filled_ids
+    return surviving, capital
+
+
 def scan_and_trade():
     p(f"\n{'='*60}")
     p(f"  V5 PAPER TRADER — {datetime.now().strftime('%Y-%m-%d %H:%M')}")
@@ -424,9 +564,24 @@ def scan_and_trade():
         vix_val = 0.0
         p("  VIX unavailable — using 0 (no penalty)")
 
-    # ── Fetch SP500 tickers ──
-    tickers = load_tickers(SP500_FILE)
-    p(f"\n[2] Scanning {len(tickers)} S&P 500 stocks...")
+    # ── Fetch SP500 tickers (or an explicit watchlist / injected signal sleeve) ──
+    watchlist_path = arg_value("--watchlist")
+    if watchlist_path:
+        tickers = load_tickers(watchlist_path)
+        p(f"\n[2] WATCHLIST MODE — scanning {len(tickers)} names from {watchlist_path}")
+    elif INJECT_FILE:
+        tickers = []
+        p(f"\n[2] SIGNAL SLEEVE MODE — orders from {INJECT_FILE}")
+    else:
+        tickers = load_tickers(SP500_FILE)
+        p(f"\n[2] Scanning {len(tickers)} S&P 500 stocks...")
+
+    injected_orders = load_injected_orders()
+    for order in injected_orders:
+        if order["ticker"] not in tickers:
+            tickers.append(order["ticker"])
+    if injected_orders:
+        p(f"  Armed orders: {len(injected_orders)} → {', '.join(o['ticker'] for o in injected_orders)}")
 
     # Batch download recent data
     all_data = {}
@@ -522,6 +677,10 @@ def scan_and_trade():
 
     positions = new_positions
 
+    # ── [3b] Injected signal sleeve — fill armed buy-stop orders ──
+    if INJECT_FILE:
+        _, capital = fill_injected_orders(state, all_data, capital, positions, signals_today)
+
     # ── Scan for new signals ──
     p(f"\n[4] Scanning for new entries (max {MAX_POSITIONS - len(positions)} slots)...")
     open_tickers = {p["ticker"] for p in positions}
@@ -567,11 +726,25 @@ def scan_and_trade():
         atr = float(df["ATR"].iloc[idx])
         if pd.isna(atr) or atr <= 0: continue
 
-        # Calculate position
+        # Calculate position — risk-normalised (fractional), no forced 1-share,
+        # capped by per-position weight AND by remaining gross exposure (never >100% invested).
         sl = close - STOP_ATR * atr
         risk_per_share = close - sl
-        capital_risked = capital * RISK_PER_TRADE
-        shares = max(1, int(capital_risked / risk_per_share))
+        if risk_per_share <= 0:
+            continue
+        equity = book_equity(capital, positions)
+        risk_budget = equity * RISK_PER_TRADE
+        room = equity - book_market_value(positions)   # no leverage
+        if room <= 0:
+            continue
+        shares = min(
+            risk_budget / risk_per_share,        # 3% risk ceiling
+            equity * MAX_POS_WEIGHT / close,     # 25% max weight per name
+            room / close,                        # remaining buying power
+        )
+        shares = round(shares, 4)
+        if shares <= 0 or shares * close < equity * 0.01:   # <1% of equity = noise
+            continue
         actual_risk = shares * risk_per_share
 
         tp1 = close + TP1_R * risk_per_share
@@ -601,20 +774,20 @@ def scan_and_trade():
 
     # ── Save state ──
     state["capital"] = round(capital, 2)
-    state["peak_capital"] = max(state["peak_capital"], capital + sum(p["capital_risked"] for p in positions))
+    state["peak_capital"] = max(state["peak_capital"], book_equity(capital, positions))
     state["positions"] = positions
     state["closed_trades"] = closed_trades
     save_state(state)
 
     # ── Summary ──
-    total_value = capital + sum(p["capital_risked"] for p in positions)
+    total_value = book_equity(capital, positions)
     total_return = (total_value - STARTING_CAPITAL) / STARTING_CAPITAL * 100
 
     p(f"\n{'='*60}")
     p(f"  DAILY SUMMARY")
     p(f"{'='*60}")
     p(f"  Cash: ${capital:.2f}")
-    p(f"  In positions: ${sum(p['capital_risked'] for p in positions):.2f}")
+    p(f"  Positions (mkt): ${book_market_value(positions):.2f} | risk reserved: ${sum(p['capital_risked'] for p in positions):.2f}")
     p(f"  Total value: ${total_value:.2f} ({total_return:+.1f}%)")
     p(f"  Open positions: {len(positions)} | Closed trades: {len(closed_trades)}")
     if closed_trades:
@@ -646,7 +819,9 @@ def generate_markdown_report(state, signals_today, exits_today):
     capital = state["capital"]
     positions = state["positions"]
     closed_trades = state["closed_trades"]
-    total_value = capital + sum(p["capital_risked"] for p in positions)
+    reserved = sum(p["capital_risked"] for p in positions)
+    total_value = book_equity(capital, positions)
+    unrealized = total_value - capital - reserved
     total_return = (total_value - STARTING_CAPITAL) / STARTING_CAPITAL * 100
     now = datetime.now().strftime("%Y-%m-%d %H:%M ICT")
 
@@ -659,7 +834,8 @@ def generate_markdown_report(state, signals_today, exits_today):
     lines.append(f"| Metric | Value |")
     lines.append(f"|--------|-------|")
     lines.append(f"| 💰 Cash | ${capital:.2f} |")
-    lines.append(f"| 📊 In Positions | ${sum(p['capital_risked'] for p in positions):.2f} |")
+    lines.append(f"| 📊 Positions (mkt) | ${book_market_value(positions):.2f} |")
+    lines.append(f"| 📈 Unrealized | ${unrealized:+.2f} |")
     lines.append(f"| 🏦 **Total Value** | **${total_value:.2f}** ({total_return:+.1f}%) |")
     lines.append(f"| 📈 Peak Capital | ${state['peak_capital']:.2f} |")
     lines.append(f"| 📂 Open Positions | {len(positions)}/{MAX_POSITIONS} |")
@@ -705,14 +881,14 @@ def generate_markdown_report(state, signals_today, exits_today):
     if positions:
         lines.append("## 📂 Open Positions")
         lines.append("")
-        lines.append("| Ticker | Entry | Now | Δ | Score | SL | TP1 | Days |")
-        lines.append("|--------|-------|-----|---|-------|-----|------|------|")
+        lines.append("| Ticker | Entry | Shares | Now | Δ | Score | SL | TP1 | Days |")
+        lines.append("|--------|-------|--------|-----|---|-------|-----|------|------|")
         for p in sorted(positions, key=lambda x: x["composite"], reverse=True):
             days = p.get("days_held", 0)
             entry = p["entry_price"]
             current = p.get("current_price", entry)
             chg = (current - entry) / entry * 100
-            lines.append(f"| {p['ticker']} | ${entry:.2f} | ${current:.2f} | {chg:+.1f}% | {p['composite']:.1f} | ${p['sl']:.2f} | ${p['tp1']:.2f} | {days}d |")
+            lines.append(f"| {p['ticker']} | ${entry:.2f} | {p['shares']} | ${current:.2f} | {chg:+.1f}% | {p['composite']:.1f} | ${p['sl']:.2f} | ${p['tp1']:.2f} | {days}d |")
         lines.append("")
 
     # ── Closed Trades History ──

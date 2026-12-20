@@ -1,0 +1,189 @@
+[1] Loading 488 S&P 500 stocks (5y)...
+  loaded 49
+$BK: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CMA"}}}
+$CMA: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['BK', 'CMA']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 97
+$CTRA: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$DISH: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$DFS: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+3 Failed downloads:
+['CTRA', 'DISH', 'DFS']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 143
+$FBHS: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$FRC: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$FLT: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+3 Failed downloads:
+['FBHS', 'FRC', 'FLT']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 189
+$JNPR: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$IPG: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$K: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$HOLX: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+4 Failed downloads:
+['JNPR', 'IPG', 'K', 'HOLX']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 235
+$MMC: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 284
+$PEAK: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$MRO: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['PEAK', 'MRO']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 332
+$PXD: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$SEE: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$PKI: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$RE: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+4 Failed downloads:
+['PXD', 'SEE', 'PKI', 'RE']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 377
+  loaded 427
+$WBA: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+$WRK: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['WBA', 'WRK']: possibly delisted; no price data found  (period=5y) (Yahoo error = "No data found, symbol may be delisted")
+  loaded 462
+[2] Computing indicators...
+[3] Test window 2025-04-23 -> 2026-10-22 (1.5y), full 3.8y
+
+=== MIN_CONFLUENCE 4.0 ===
+{
+  "label": "WF-4.0",
+  "trades": 168,
+  "wins": 88,
+  "losses": 80,
+  "win_rate": 52.4,
+  "avg_r": 0.141,
+  "avg_win_r": 1.161,
+  "avg_loss_r": -0.982,
+  "payoff_ratio": 1.18,
+  "profit_factor": 1.3,
+  "expectancy_r": 0.141,
+  "total_r": 23.65,
+  "total_return_pct": 4.18,
+  "ann_return_pct": 2.79,
+  "ending_capital": 1041.83,
+  "max_consec_losses": 5,
+  "exit_breakdown": {
+    "TP1": {
+      "count": 77,
+      "avg_r": 1.2
+    },
+    "TP2": {
+      "count": 2,
+      "avg_r": 2.5
+    },
+    "SL": {
+      "count": 77,
+      "avg_r": -1.0
+    },
+    "EXPIRED": {
+      "count": 12,
+      "avg_r": 0.271
+    }
+  },
+  "max_dd_pct": 28.3,
+  "threshold": 4.0,
+  "window": "walk-forward-test"
+}
+
+=== MIN_CONFLUENCE 4.5 ===
+{
+  "label": "WF-4.5",
+  "trades": 144,
+  "wins": 76,
+  "losses": 68,
+  "win_rate": 52.8,
+  "avg_r": 0.152,
+  "avg_win_r": 1.167,
+  "avg_loss_r": -0.983,
+  "payoff_ratio": 1.19,
+  "profit_factor": 1.33,
+  "expectancy_r": 0.152,
+  "total_r": 21.85,
+  "total_return_pct": 7.38,
+  "ann_return_pct": 4.93,
+  "ending_capital": 1073.83,
+  "max_consec_losses": 8,
+  "exit_breakdown": {
+    "TP1": {
+      "count": 65,
+      "avg_r": 1.2
+    },
+    "TP2": {
+      "count": 2,
+      "avg_r": 2.5
+    },
+    "SL": {
+      "count": 66,
+      "avg_r": -1.0
+    },
+    "EXPIRED": {
+      "count": 11,
+      "avg_r": 0.441
+    }
+  },
+  "max_dd_pct": 16.1,
+  "threshold": 4.5,
+  "window": "walk-forward-test"
+}
+
+=== MIN_CONFLUENCE 5.0 ===
+{
+  "label": "WF-5.0",
+  "trades": 89,
+  "wins": 51,
+  "losses": 38,
+  "win_rate": 57.3,
+  "avg_r": 0.235,
+  "avg_win_r": 1.155,
+  "avg_loss_r": -1.0,
+  "payoff_ratio": 1.16,
+  "profit_factor": 1.55,
+  "expectancy_r": 0.235,
+  "total_r": 20.91,
+  "total_return_pct": 1.1,
+  "ann_return_pct": 0.74,
+  "ending_capital": 1011.02,
+  "max_consec_losses": 4,
+  "exit_breakdown": {
+    "TP1": {
+      "count": 39,
+      "avg_r": 1.2
+    },
+    "TP2": {
+      "count": 3,
+      "avg_r": 2.5
+    },
+    "SL": {
+      "count": 38,
+      "avg_r": -1.0
+    },
+    "EXPIRED": {
+      "count": 9,
+      "avg_r": 0.512
+    }
+  },
+  "max_dd_pct": 20.5,
+  "threshold": 5.0,
+  "window": "walk-forward-test"
+}
+
+Saved /root/.hermes/profiles/trader/scripts/v5_gate_sweep_results.json | elapsed 319s
+
+thr | window | trades | win% | avgR | expectancy | PF | return% | maxDD%
+4.0 | walk-forw |   168 |  52.4 | +0.141 | +0.141 |  1.30 |   +4.18 |  28.3
+4.5 | walk-forw |   144 |  52.8 | +0.152 | +0.152 |  1.33 |   +7.38 |  16.1
+5.0 | walk-forw |    89 |  57.3 | +0.235 | +0.235 |  1.55 |   +1.10 |  20.5

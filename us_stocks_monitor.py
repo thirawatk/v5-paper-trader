@@ -15,6 +15,7 @@ import sys
 import urllib.request
 import urllib.parse
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
 # ── Config ──
@@ -30,6 +31,9 @@ CONFIRM_WINDOW = 30
 STATE_FILE = "/root/.hermes/profiles/trader/scripts/us_stocks_monitor_state.json"
 ENV_FILE = "/root/.hermes/profiles/trader/.env"
 UNIVERSE_FILE = "/root/.hermes/profiles/trader/scripts/us_stocks_universe.txt"
+
+# TradingView credentials + login live in tv_feed (login is opt-in via TV_LOGIN).
+# Free plans gain nothing here: nologin already returns up to 5,000 bars.
 
 
 def load_env():
@@ -137,19 +141,128 @@ def get_universe():
     return sorted_tickers
 
 
+# ── TradingView: second price source (Yahoo batch stays primary) ──
+TV_EXCHANGES = ("NASDAQ", "NYSE", "AMEX")
+TV_MIN_BARS = 200        # check_stock needs 200 daily bars
+TV_BARS = 300            # ~1 year of daily history per fetch
+TV_MAX_BACKFILL = 60     # per-run cap so a Yahoo outage cannot stall the job
+TV_WORKERS = 4           # parallel TradingView sockets
+TV_RETRY_DAYS = 7        # don't re-probe symbols TradingView already missed
+TV_CACHE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                             "tv_backfill_cache.json")
+
+try:
+    from tvDatafeed import Interval as TVInterval
+    import tv_feed
+
+    def _tv_login_enabled():
+        """Login is opt-in (TV_LOGIN=1); nologin already returns 5,000 bars."""
+        return tv_feed.login_enabled()
+
+    def _tv_auth_token():
+        """Auth token from the shared helper, or None when login is off."""
+        return tv_feed.login_token()
+
+    def _tradingview():
+        """One TvDatafeed client per worker thread (sockets are not thread-safe)."""
+        return tv_feed.get_client()
+
+    def fetch_tradingview_daily(symbol):
+        """Daily OHLCV for one symbol from TradingView (Yahoo-shaped), or None."""
+        for exchange in TV_EXCHANGES:
+            try:
+                df = _tradingview().get_hist(
+                    symbol=symbol, exchange=exchange,
+                    interval=TVInterval.in_daily, n_bars=TV_BARS,
+                )
+            except Exception:
+                continue
+            if df is None or df.empty:
+                continue
+            df = df.rename(columns={
+                "open": "Open", "high": "High", "low": "Low",
+                "close": "Close", "volume": "Volume",
+            })
+            if not {"Open", "High", "Low", "Close", "Volume"} <= set(df.columns):
+                continue
+            df = df[["Open", "High", "Low", "Close", "Volume"]].dropna()
+            if len(df) < TV_MIN_BARS:
+                continue
+            if getattr(df.index, "tz", None) is not None:
+                df.index = df.index.tz_localize(None)
+            return df
+        return None
+
+except Exception:
+    def fetch_tradingview_daily(symbol):
+        return None
+
+
+def _load_tv_cache():
+    try:
+        with open(TV_CACHE_FILE) as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def _save_tv_cache(cache):
+    try:
+        with open(TV_CACHE_FILE, "w") as f:
+            json.dump(cache, f, indent=2, sort_keys=True)
+    except Exception:
+        pass
+
+
+def backfill_from_tradingview(all_data, tickers):
+    """Fill symbols Yahoo missed (throttled, delisted alias, short history) via TradingView."""
+    missing = [t for t in tickers
+               if t not in all_data or len(all_data[t]) < TV_MIN_BARS]
+    if not missing:
+        return 0
+
+    today = datetime.now(timezone(timedelta(hours=7))).date()
+    retry_cutoff = (today - timedelta(days=TV_RETRY_DAYS)).isoformat()
+    cache = _load_tv_cache()
+    queue = [t for t in missing if cache.get(t, "") < retry_cutoff][:TV_MAX_BACKFILL]
+    if not queue:
+        print(f"  TradingView backfill: {len(missing)} missing, all probed within {TV_RETRY_DAYS}d")
+        return 0
+
+    print(f"  TradingView backfill: trying {len(queue)}/{len(missing)} missing tickers...")
+    with ThreadPoolExecutor(max_workers=TV_WORKERS) as pool:
+        frames = list(pool.map(fetch_tradingview_daily, queue))
+
+    recovered = 0
+    for symbol, df in zip(queue, frames):
+        if df is not None:
+            all_data[symbol] = df
+            cache.pop(symbol, None)
+            recovered += 1
+        else:
+            cache[symbol] = today.isoformat()
+    _save_tv_cache(cache)
+    print(f"  TradingView backfill: recovered {recovered}/{len(queue)}")
+    return recovered
+
+
 def batch_download(tickers, period="1y", batch_size=50):
     """Download stock data in batches using yfinance."""
     import yfinance as yf
     import pandas as pd
+    import contextlib, io
 
     all_data = {}
     for i in range(0, len(tickers), batch_size):
         batch = tickers[i:i+batch_size]
         try:
-            data = yf.download(
-                batch, period=period, group_by="ticker",
-                progress=False, threads=True
-            )
+            # yfinance prints "Failed downloads: ..." to stderr for delisted names;
+            # suppress that noise — missing tickers are simply skipped.
+            with contextlib.redirect_stderr(io.StringIO()):
+                data = yf.download(
+                    batch, period=period, group_by="ticker",
+                    progress=False, threads=True
+                )
             if len(batch) == 1:
                 sym = batch[0]
                 if not data.empty:
@@ -338,6 +451,17 @@ def main():
             STATE_FILE = UNIVERSE_FILE.replace("_universe.txt", "_monitor_state.json")
 
     token, chat_id = load_env()
+    if "--tv-login" in sys.argv:
+        # Diagnostic: report login mode and, when enabled, one attempt. No secrets.
+        enabled = globals().get("_tv_login_enabled")
+        login = globals().get("_tv_auth_token")
+        if enabled and not enabled():
+            print("TV login: disabled (set TV_LOGIN=1 in .env to attempt)")
+        else:
+            tok = login() if login else None
+            print("TV login:", "ok" if tok else
+                  "failed (captcha required or credentials rejected)")
+        return
     if not token:
         print("❌ No TELEGRAM_BOT_TOKEN")
         sys.exit(1)
@@ -369,7 +493,11 @@ def main():
     # Step 3: Download data
     print(f"  Downloading data (this may take a few minutes)...")
     all_data = batch_download(tickers, period="1y")
-    print(f"  Downloaded: {len(all_data)} stocks")
+    if os.environ.get("TV_BACKFILL", "0") == "1":
+        tv_recovered = backfill_from_tradingview(all_data, tickers)
+        print(f"  Downloaded: {len(all_data)} stocks ({tv_recovered} via TradingView)")
+    else:
+        print(f"  Downloaded: {len(all_data)} stocks (TradingView backfill disabled; set TV_BACKFILL=1 to enable)")
 
     # Step 4: Check each stock
     stage1_alerts = []
@@ -430,7 +558,12 @@ def main():
         except:
             pass
 
-    # Stage 2: Individual alerts
+    # Stage 2: Individual alerts (report_mode: stdout only — never sends or writes state)
+    if report_mode:
+        for sig in stage2_alerts:
+            print(f"  [WEEKLY REPORT] would-be Stage 2: {sig['symbol']} ${sig['close']:.2f}")
+        return 0
+
     for sig in stage2_alerts:
         msg = format_stage2_alert(sig)
         if send_telegram(token, chat_id, msg):

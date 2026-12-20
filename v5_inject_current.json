@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-18",
+  "source": "stage1-3expert",
+  "note": "Stage-1 board 2026-12-18: 34 signals. Panel: ON 3/3, DXPE 2/3 -> 2 orders armed in 3 slots; 1-vote names (MTZ, GFS, MCHP, ADI, TXN, VLO) watched only.",
+  "orders": [
+    {
+      "ticker": "ON",
+      "buy_stop": 71.05,
+      "stop": 66.45,
+      "tp1": 76.57,
+      "tp2": 82.55,
+      "risk_pct": 0.005,
+      "atr": 3.72,
+      "composite": 0,
+      "source": "stage1-3expert",
+      "note": "3/3 panel; +9.51% SOS bar on 1.19x volume, RSI 55.6, reclaims SMA20 65.26 and SMA50 69.61; stop 1.24 ATR below entry, $4.60/share fits the $5 risk budget."
+    },
+    {
+      "ticker": "DXPE",
+      "buy_stop": 163.59,
+      "stop": 152.34,
+      "tp1": 177.09,
+      "tp2": 191.72,
+      "risk_pct": 0.005,
+      "atr": 6.59,
+      "composite": 0,
+      "source": "stage1-3expert",
+      "note": "2/3 panel (Thorp, Wyckoff); +6.54% bar above SMA20/50/EMA200, RSI 55.1, stop 1.71 ATR; 0.44 shares at $5 risk = one-share granularity."
+    }
+  ]
+}

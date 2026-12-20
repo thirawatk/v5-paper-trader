@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-11-24",
+  "source": "stage1-3expert",
+  "note": "Stage-1 board built on the 23 Nov 2026 close (index-wide +4.73% reversal day, VIX 26.62). 17 unique candidates after dropping GOOGL (duplicate of GOOG) and ZS (CrowdStrike all-stock acquisition = merger arb). Two names cleared the 2-of-3 expert gate: HPQ and LKQ. Buy-stop = 23 Nov bar high + 0.05; stop = 23 Nov low - 0.10; TP1/TP2 sit at the sleeve's own booked R-multiples (1.2R / 2.5R) because exits are single-shot and booked flat in R, so a distant structural target only lowers the touch probability without raising the payoff.",
+  "orders": [
+    {
+      "ticker": "HPQ",
+      "buy_stop": 29.17,
+      "stop": 28.23,
+      "tp1": 30.3,
+      "tp2": 31.52,
+      "risk_pct": 0.005,
+      "atr": 1.17,
+      "composite": 0,
+      "source": "stage1-3expert",
+      "note": "Thorp 18/40 + Medallion #1 of 17: the only candidate still above EMA200 (27.39) whose bounce is not a blowoff (0.84 ATR range, +3.4% on 1.02x). Wyckoff dissents (no structure). Stop is 0.80 ATR - tight, hence the flat 0.5% clip."
+    },
+    {
+      "ticker": "LKQ",
+      "buy_stop": 19.34,
+      "stop": 18.27,
+      "tp1": 20.63,
+      "tp2": 22.02,
+      "risk_pct": 0.005,
+      "atr": 0.79,
+      "composite": 0,
+      "source": "stage1-3expert",
+      "note": "Thorp 17/40 + Medallion #3: closed at 78% of the 23 Nov range on 1.10x volume, stop 1.35 ATR - the widest cushion of any buyable name. Wyckoff dissents (below all three MAs; MACD hist -0.02, the only negative on the board)."
+    }
+  ]
+}
