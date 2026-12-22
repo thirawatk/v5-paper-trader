@@ -1,35 +1,36 @@
-# 📊 Long-Term Entry Report — Tue 22 Dec 2026 04:31 ICT
+# 📊 Long-Term Entry Report — Wed 23 Dec 2026 04:30 ICT
 
 ## 📊 VOO Long-Term Entry Alert
 
-Price: $672.50 (+0.27%) | RSI: 46.4 | Trend: neutral
+Price: $669.94 (-0.38%) | RSI: 45.3 | Trend: bearish
 
-SMA50: $681.27 | SMA100: $693.52 | EMA200: $670.23
+SMA50: $680.36 | SMA100: $693.35 | EMA200: $670.18
 
-52-week high: $718.47 | Drawdown: -6.4%
+52-week high: $718.47 | Drawdown: -6.8%
 
-ATR: $11.01 (1.6%)
+ATR: $11.16 (1.7%)
 
 🔔 Signals:
-  • -6.4% from 52-week high
-  • Below SMA100 ($693.52) — deep value zone
+  • -6.8% from 52-week high
+  • Below SMA100 ($693.35) — deep value zone
 
 💡 Long-term DCA opportunity — consider adding at these levels
 ---
 
 ## 📊 VXUS Long-Term Entry Alert
 
-Price: $77.59 (+0.87%) | RSI: 35.6 | Trend: bearish
+Price: $77.55 (-0.05%) | RSI: 33.6 | Trend: bearish
 
-SMA50: $80.99 | SMA100: $83.77 | EMA200: $82.03
+SMA50: $80.85 | SMA100: $83.70 | EMA200: $82.00
 
-52-week high: $88.62 | Drawdown: -12.4%
+52-week high: $88.62 | Drawdown: -12.5%
 
-ATR: $1.07 (1.4%)
+ATR: $1.06 (1.4%)
 
 🔔 Signals:
-  • -12.4% from 52-week high
-  • Below SMA100 ($83.77) — deep value zone
+  • RSI approaching oversold (33.6)
+  • -12.5% from 52-week high
+  • Below SMA100 ($83.70) — deep value zone
 
 💡 Long-term DCA opportunity — consider adding at these levels
 
@@ -39,5 +40,5 @@ ATR: $1.07 (1.4%)
 
 | Ticker | Price | Chg | RSI | Trend | SMA50 | SMA100 | EMA200 | 52w High | Drawdown | ATR | Signals |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|VOO|$672.50|+0.27%|46.4|neutral|$681.27|$693.52|$670.23|$718.47|-6.4%|$11.01|-6.4% from 52-week high; Below SMA100 ($693.52) — deep value zone|
-|VXUS|$77.59|+0.87%|35.6|bearish|$80.99|$83.77|$82.03|$88.62|-12.4%|$1.07|-12.4% from 52-week high; Below SMA100 ($83.77) — deep value zone|
+|VOO|$669.94|-0.38%|45.3|bearish|$680.36|$693.35|$670.18|$718.47|-6.8%|$11.16|-6.8% from 52-week high; Below SMA100 ($693.35) — deep value zone|
+|VXUS|$77.55|-0.05%|33.6|bearish|$80.85|$83.70|$82.00|$88.62|-12.5%|$1.06|RSI approaching oversold (33.6); -12.5% from 52-week high; Below SMA100 ($83.70) — deep value zone|
