@@ -1,182 +1,165 @@
-# 📡 Entry Monitor 3-Expert Review — 18 Dec 2026
+# 📡 Entry Monitor 3-Expert Review — 23 Dec 2026
 
 | Ticker | Verdict | Action | Entry | Stop | TP1 | TP2 | Size |
 |---|---|---|---|---|---|---|---|
-| **FBK** | **MODIFIED — arm gate, not armed** (3/3) | RSI(W) 26.3 / 1.40x / closeLoc 83.6% all pass; close $44.40 is **$0.15 (0.11 ATR) below** the $44.55 gate | gate close > $44.55 | $42.54 | $46.30 | $48.20 | **0** |
-| **ACMR** | **AGREE — no trade** (3/3) | Closed $41.39 through the gate but vol **0.99x fails**. R1 is now 0.04 at market — the trade only existed at $38.65 | — | $35.72 | $41.58 | $43.36 | **0** |
-| **CRWV** | **AGREE — no trade** (3/3) | +9.44% on 1.10x, closeLoc 64.8% — second day, shrinking volume. Volume gate needs 1.5x | — | $44.71 | $56.93 | $60.00 | **0** |
-| **MRVL** | **AGREE — no trade** (3/3) | +11.02%, closeLoc 98.2% but vol 1.08x, still 2.80% below SMA50 $181.64 | gate close > $181.64 | $158.77 | $207.03 | $225.00 | **0** |
-| **AVGO** (sleeve) | **MODIFIED — HOLD past TP1, trail** (3/3) | Closed **$389.05, above TP1 $381.91**; 1.58 ATR SOS bar on 1.22x. Let the runner pay to TP2 | $353.27 (done) | **$329.40** | **TP1 hit** | $412.94 | 0.2144 sh · +$7.67 |
-| **GEV** | **AGREE — no trade** (3/3) | $805.20, 1.95% below SMA50 $820.89 on 0.87x. Structurally unsizable at $293 cap | — | $671.79 | $814.00 | $869.93 | **0** |
-| **MKSI** | **AGREE — plan retired** (3/3) | $217.62 is 3.72% ABOVE the $209.53 dip entry. R1 0.39 there; no re-arm | — | $191.86 | $216.40 | $229.76 | **0** |
+| **GDDY** | **ARMED — 3/3 want the 106.85 gate** | Only decoupler on the board (ρ_SPY 0.141). 22 Dec +3.64% on 0.75x; 21 Dec was the no-supply test | close > $106.85 on ≥1.2x, closeLoc ≥66.7% | $101.00 | $114.00 | $118.00 | **0 today** (2 sh at gate) |
+| **AMZN** | **DISAGREE — monitor's UPTREND plan is dead** (3/3) | R1 0.96 at plan entry, 0.17 at the gate. 4th green on 0.84x into the 20d high = SOT, not breakout | close > $273.00 on ≥1.2x (volume event) | $267.03 | $285.00 | $290.00 | **0** |
+| **GOOG** | **AGREE — no trade** (3/3) | 21 Dec upthrust at 292.66 on 23.77M; 22 Dec test on 0.53x — lowest volume on the board | close > $292.66 on ≥1.5x | $282.56 | $295.77 | — | **0** |
+| **RDDT** | **AGREE — no trade** (3/3) | Monitor dip band 124.77–134.25 is 9–17% ABOVE spot. 22 Dec wide-range mid-close (61%) at the 20d high | close > $116.67 on ≥1.2x, or retest 107.84–110.11 | $110.38 | $130.00 | — | **0** |
+| **FBK** | **AGREE — no trade** (2/3 no trade, 1 watch) | RSI 25.2, but 18 Dec 3.18x distribution bar unclaimed; 0.40M → 0.49M. Phase C base attempt, no spring | wick < $42.54 closing > $43.21 on ≥0.9x | $42.54 | $46.50 | $48.20 | **0** |
+| **CRWV** | **AGREE — no trade** (3/3) | −4.72% on 0.56x, closeLoc 46.2% = failed SMA50 retest. R1 1.00 at spot is a coin flip | reclaim $55.84 on ≥1.1x | $50.40 | $58.72 | $65.30 | **0** |
+| **AMKR** | **AGREE — watch only** (3/3) | 1.53x volume but closeLoc 55.7% on a −6.66% bar = direction-blind trap; 20d low 28.94 intact | close > $33.56 on ≥1.4x | $28.94 | $36.85 | $40.00 | **0** |
+| **ACMR** | **AGREE — no trade** (3/3) | −7.06%, closeLoc 79.0%, 1.00x. 20d low 35.72 is 0.32 ATR from spot — no honest stop | close > $41.03 on ≥1.2x | $35.72 | $41.58 | — | **0** |
+| **MRVL** | **AGREE — no trade** (3/3) | −7.64% on 0.86x; 176.92 ceiling failed three times on falling volume | close > $176.92 on ≥1.2x | $157.47 | $207.03 | — | **0** |
+| **MKSI** | **AGREE — no trade** (3/3) | Plan retired. −5.82%, 0.75x, 9.3% below the re-arm level | close > $213.27 on ≥1.5x | $191.89 | $216.40 | — | **0** |
+| **NVDA** | **AGREE — no trade** (3/3) | −4.60% on 0.63x, closeLoc 40.6%. Below SMA20 138.68, SMA50 170.55 | close > $141.72 on ≥1.2x | $133.89 | $160.00 | — | **0** |
+| **NVDU** | **AGREE — no trade** (3/3) | 2x NVDA, −9.23%. ρ_SPY 0.924 = doubles the board's existing SPY beta | — | — | — | — | **0** |
+| **GEV** | **AGREE — no trade** (3/3) | 1 sh = $799 vs $293 cap → 0 shares. Markup has no volume expansion (0.68x) | — | $776.63 | $1052.78 | — | **0** |
 
-**Session:** 04:30 ICT Fri 18 Dec 2026 · last completed US session = **Thu 17 Dec 2026** (broad +3% to +12% risk-on). · **Book: FLAT, 0 positions**, cash **$7,326.71** · 1% risk unit **$73.27** · 4% single-name cap **$293.07**.
-**Sleeve (job 6282d2f46c82 owns it):** capital $1,013.38 (peak $1,023.62) — **1 open** — AVGO 0.2144 sh @ $353.27, **+$7.67 (+10.13%)**.
+**Session:** 04:30 ICT Wed 23 Dec 2026 · last completed US session = **Tue 22 Dec 2026** · **Book: FLAT, 0 positions**, cash **$7,326.71** · 1% risk unit **$73.27** · 4% single-name cap **$293.07**.
+**Sleeve (job 6282d2f46c82 owns it):** capital $1,014.39, peak $1,025.87 — **2 open** — ON 1.1137 sh @ $71.05 → $68.06 **−$3.33**, DXPE 0.4554 sh @ $163.59 → $160.64 **−$1.34** (both above SL: ON 66.45 = 2.4% away, DXPE 152.34 = 5.2% away).
 
-**Regime gate: OPEN — first close above SMA20 in 9 sessions.**
-SPY $719.14 (+3.30%), SMA20 $717.51 (**+0.23%**), SMA50 $742.93 (−3.20%), EMA200 $748.42 (−3.91%), RSI(W) 48.0, ATR $13.65 (1.90%), closeLoc **99.3%**, vol **1.15x**.
-Sequence: 14 Dec closeLoc 0.7% (capitulation) → 15 Dec 0.9% @1.25x → 16 Dec +1.10% closeLoc 77.3% → **17 Dec +3.30% closeLoc 99.3%**. Gate **OPEN for 1 session only** — and 1.15x is **not a volume event**.
+**Regime gate: OPEN but volume is MISSING.**
+SPY $728.70 (−0.38%), RE-Wilder RSI 51.84, ATR $12.67 (1.74%), closeLoc 92.2%, **vol 0.69x**, SMA20 $720.49 (+1.14%), SMA50 $740.07 (−1.54%), EMA200 $744.20 (−2.13%), 20d high $741.32.
+Four consecutive closes above SMA20 with volume collapsing: 18 Dec 101.76M (1.64x) → 21 Dec 49.97M → 22 Dec 40.17M (0.69x). Range 4.50 = 0.36 ATR — the narrowest of the four sessions. Wyckoff reads it as a Phase C range test; 733.45 (21 Dec upthrust high) is unclaimed.
 
-> **Position authority:** `POSITIONS = {}` — this desk holds nothing. AVGO is the **sleeve's** position, analysed here, exited by job 6282d2f46c82. **UAL closed 17 Dec** @ $106.87 (−$5.12) — no stop trail exists for a position that is gone.
+> **Position authority:** `POSITIONS = {}` — this desk holds nothing. ON and DXPE are the **sleeve's** positions; analysed here for information only and owned by job 6282d2f46c82.
 
 ---
 
 ## 🔢 Arithmetic verified before the panel
 
-Wilder-seeded RSI14/ATR14 on 6 months of daily bars. The monitor's RSI is a simple average and is discarded.
+Wilder-seeded RSI14/ATR14 on 6 months of daily bars. The monitor's simple-average RSI is discarded (its GOOG 48.0 vs verified 53.9 is a 6-point error; FBK 15.6 vs 25.2 is a 10-point error).
 
-| Ticker | Monitor RSI | Verified RSI(W) | ATR14 | ATR% | closeLoc | vol |
-|---|---|---|---|---|---|---|
-| FBK | 13.8 | **26.3** | $1.41 | 3.18% | 83.6% | 1.40x |
-| ACMR | 45.8 | **46.9** | $3.30 | 7.97% | 88.9% | 0.99x |
-| CRWV | 58.9 | **53.5** | $5.22 | 10.11% | 64.8% | 1.10x |
-| MRVL | 71.1 | **58.6** | $12.91 | 7.31% | 98.2% | 1.08x |
-| AVGO | 75.1 | **67.0** | $19.36 | 4.98% | 97.3% | 1.22x |
-| GEV | 58.7 | **54.7** | $46.09 | 5.72% | 58.4% | 0.87x |
-| MKSI | 62.6 | **55.7** | $13.13 | 6.03% | 67.0% | 1.07x |
-| SPY | — | **48.0** | $13.65 | 1.90% | 99.3% | 1.15x |
+| Ticker | Monitor RSI | Verified RSI(W) | ATR14 | closeLoc | vol | R1 at gate | p_be | stop ATR |
+|---|---|---|---|---|---|---|---|---|
+| AMZN | 60.1 | **62.8** | $7.88 | 94.6% | 0.84x | **0.17** | 85% | 1.72 |
+| GDDY | 52.8 | **53.4** | $4.19 | 93.7% | 0.75x | **1.22** | 45% | 1.40 |
+| GOOG | 48.0 | **53.9** | $9.59 | 93.8% | 0.53x | 0.54 | 65% | 1.05 |
+| RDDT | 81.9 | **66.5** | $5.72 | 61.2% | 0.98x | 2.12 | 32% | 1.10 |
+| FBK | 15.6 | **25.2** | $1.31 | 80.8% | 1.11x | 0.97 | 51% | 1.54 |
+| CRWV | 50.2 | **53.2** | $5.10 | 46.2% | 0.56x | 0.53 | 65% | 1.07 |
+| AMKR | 38.3 | **42.3** | $2.27 | 55.7% | **1.53x** | — | — | — |
+| ACMR | 32.0 | **39.5** | $3.20 | 79.0% | 1.00x | — | — | — |
+| MRVL | 54.3 | **50.1** | $12.40 | 56.8% | 0.86x | — | — | — |
+| NVDA | 38.2 | **42.5** | $9.07 | 40.6% | 0.63x | — | — | — |
 
-| Plan | Recompute | Verdict |
-|---|---|---|
-| FBK gate $44.55 / stop $42.54 / TP1 $46.30 | R1 **0.87** (p_be 53.5%), stop **1.42 ATR** | **R1 < 1.0 — structurally unprofitable at the gate level** |
-| ACMR $38.65 / stop $36.06 / TP1 $41.58 | R1 **1.13** (p_be 46.9%), stop **0.79 ATR** | Gate passes on price, FAILS on volume; stop sub-1-ATR |
-| ACMR at market $41.39 / stop $36.06 | R1 **0.04** (p_be 96.6%) | The trade only existed at $38.65 — it is gone |
-| CRWV $51.61 / stop $46.50 / TP1 $56.93 | R1 **1.04** (p_be 49.0%), stop **0.98 ATR** | Sub-1-ATR stop; volume gate failed 1.10x |
-| MRVL $181.64 / stop $158.77 / TP1 $207.03 | R1 **1.11** (p_be 47.4%), stop **1.77 ATR** | Geometry ok at the gate; price not there |
-| AVGO fill $353.27 / stop $329.40 / TP1 $381.91 | R1 **1.20** (p_be 45.5%), stop **1.23 ATR** | Valid at fill — **TP1 now hit** |
-| GEV $730.62 / stop $684.66 / TP1 $814.00 | R1 **1.81** (p_be 35.5%), stop 1.00 ATR | Unreachable: entry 9.26% below price, cap binds |
-| MKSI $209.53 / stop $191.86 / TP1 $216.40 | R1 **0.39** (p_be 72.0%) | Plan retired; price 3.72% above the dip entry |
+**Zero names pass both gates today.** All six actionable names have vol < 1.2x (highest FBK 1.11x); five clear closeLoc ≥ 66.7% (AMZN, GDDY, GOOG, FBK, ACMR) — closeLoc without volume is under-participation chop.
 
-**Rule applied:** R1 ≥ 1.0 is necessary, not sufficient. A stop inside one ATR is not a stop.
+**Whole-share sizing under the 4% cap ($293.07):** GDDY 2 sh ($210 / risk $16.80), AMZN 1 sh ($273 / $14.22), RDDT 2 sh ($228 / $15.90), FBK 6 sh ($267 / $12.06), CRWV 5 sh ($261 / $34.80). The cap binds on every name, so each trade is a 16–47% token of the stated 1% unit.
 
 ---
 
-## 🟡 FBK — C $44.40 (+2.05%) — MODIFIED: three of four gate legs armed
+## 🟡 GDDY — C $104.96 (+3.64%) — ARMED: the only decoupler, gate at 106.85
 
-Open $43.16 / high $44.71 / low $43.16, closeLoc **83.6%**, vol **1.40x**, RSI(W) **26.3**, ATR $1.41.
-15 Dec −3.45% @1.76x closeLoc low → 16 Dec +1.66% @2.00x closeLoc 79.5% (fresh 6m low $42.54 rejected) → 17 Dec +2.05% @1.40x closeLoc 83.6%.
-Prior gate: close **> $44.55** AND vol ≥1.2x AND closeLoc ≥66.7% AND RSI(W) >25.
+O $102.99 / H $105.14 / L $102.34, closeLoc 93.7%, **vol 0.75x (2.32M vs 3.09M avg)**, RSI(W) 53.4, ATR $4.19, SMA20 $101.69, SMA50 $106.47 (price 1.42% BELOW), hi20 $106.85, lo20 $96.97. ρ_SPY **0.141** — the only true decoupler on the board.
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **WATCH, not armed** | R1 0.87 (p_be 53.5%) at the gate level — payoff is still short. Stop 1.42 ATR is now a real stop, not a noise stop |
-| Wyckoff | **WATCH — spring + test intact** | 16 Dec spring signature (new 6m low $42.54 on 2.00x, 79.5% close). 17 Dec is the test, RSI 26.3 still deeply oversold. Target HVN $49.4 / SMA20 $48.96 |
-| Medallion | **STAND ASIDE — closest real setup** | Volume gate + close location both PASS and point the same way (buyer). False-signal 4.5/10 — best in the batch. But $44.40 is −0.11 ATR sub-gate; an observation is not a signal |
+| Thorp | **WATCH → arm** | R1 1.22 at the 106.85 gate with stop 101.00 (p_be 45%, 1.40 ATR). At spot same geometry is 1.00 / p_be 50% — "at the floor, not above it". The only name that could earn a slot on correlation grounds. |
+| Wyckoff | **ARMED — Phase A→B reaccumulation** | 21 Dec 101.27 on 1.49M = no-supply test; 22 Dec 105.14 = first SOS bar (0.67x but 1.56x off the dead test). Stop 101.00 = most recent LPS (0.94 ATR). Ice to take out: 106.85. |
+| Medallion | **WATCH — noise until volume** | The 0.141 correlation is a diversification fact, not a signal. +3.64% on 0.75x below SMA50 is a bounce; needs >1.2x and a close >106.47. |
 
-**FINAL — FBK: not armed, but one close away. 3/3 agree.**
+**FINAL — GDDY: ARMED at the gate, 0 executed.** 3/3 that the structure is the best on the board; 3/3 that 22 Dec's volume is insufficient to trade it.
 
-- **Three of four legs now pass** — RSI(W) 26.3 (>25), vol 1.40x (≥1.2x), closeLoc 83.6% (≥66.7%). Only the **close > $44.55** is missing, by **$0.15 = 0.11 ATR**.
-- Arm condition at the gate: **R1 0.87 (p_be 53.5%)** — the payoff is *below* 1.0 at that level, so even if it triggers the size is small (4% cap = ~6.5 sh, $290, risks ~$13).
-- Stop $42.54 = 1.42 ATR — a legitimate stop, unlike the 0.68 ATR one flagged on 16 Dec.
-- **If $44.55 prints tonight on ≥1.2x, the desk arms; otherwise it waits and re-checks Monday.**
+- Gate: close **> $106.85 on ≥1.2x (≥3.71M) AND closeLoc ≥66.7%** — **+1.80% (+0.45 ATR) away**.
+- At the gate: entry 106.85, stop 101.00, TP1 114.00, R1 **1.22** (p_be 45%), 2 sh.
+- Kill: close **< $101.00** (21 Dec no-supply low) voids the base; **< $96.97** (20d low) ends the phase.
+- If 105.14 breaks on ≥3.0M first, Wyckoff's tighter stop 102.34 gives R1 2.45 but only 0.67 ATR — sub-1-ATR, rejected.
 
 ---
 
-## 🔴 ACMR — C $41.39 (+7.59%) — AGREE, no trade, 3/3
+## 🟢 AMZN — C $272.83 (+1.19%) — DISAGREE: the monitor's plan is arithmetically dead
 
-High $41.83 / low $38.89, closeLoc 88.9%, vol **0.99x**, RSI(W) 46.9, ATR $3.30, SMA20 $41.39 (exactly at it), SMA50 $47.80.
-Closed $41.39 — **above** the $38.65 re-arm gate on price — but volume **0.99x fails** the ≥1.2x test.
+O $270.61 / H $273.00 / L $269.88, closeLoc 94.6%, **vol 0.84x (36.60M vs 43.57M)**, RSI(W) 62.8, ATR $7.88, SMA20 $257.15, SMA50 $257.00, hi20 **$273.00**.
+Four consecutive green closes (17–22 Dec). The monitor prints "entry confirmation per approved plan" — the approved entry zone 257.78–252.35 is **1.84–2.53 ATR BELOW spot** and prices R1 0.96 (p_be 51%).
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **NO TRADE** | At $41.39 the R1 has collapsed to **0.04** (p_be 96.6%) against a $36.06 stop. The trade only existed at $38.65. Stop 0.79 ATR = noise |
-| Wyckoff | **NO TRADE** | Wide-range up bar on **0.99x through the $41.52 ceiling** = liquidity-vacuum drift, not SOS. 5 panels of shortening of thrust; only valid stop is the 6m low $35.72 (1.72 ATR) |
-| Medallion | **REJECT — 9.5/10** | **5 panels, 4 stop revisions = institutionalised curve-fitting.** Vol gate direction-blind; +7.59% on sub-average volume is short-covering |
+| Thorp | **NO TRADE — R1 0.96 at plan** | At the gate (273.00 / stop 259.43) R1 is 0.17 = p_be 85%. Beats the index? ρ_SPY 0.856 — SPY is 0.60 ATR below its own 20d high, the cheaper expression. |
+| Wyckoff | **NO TRADE — SOT at the ceiling** | 22 Dec is a 0.40 ATR bar closing 95% of range on 0.61x of the prior-three average (89.71M → 42.07M → 36.60M). Three pushes into 273.00 on falling volume = supply. Monitor's 240.19 stop is 4.14 ATR away. |
+| Medallion | **WATCH — 85% p_be priced in** | Gate touch (close 0.06% under the 20d high on 0.84x) = stop-run, not breakout. Pure SPY beta in a market on its 4th close above SMA20 on decaying volume. |
 
-**FINAL — ACMR: no trade. 3/3. Gate stays dead until volume arrives.**
+**FINAL — AMZN: no trade. 3/3. The monitor's "entry confirmation" refers to a plan whose R1 never reached 1.0.**
 
-- Re-arm: close **> $38.65 on ≥1.2x AND closeLoc ≥66.7%** → stop $36.06 (0.79 ATR — sub-minimum), TP1 $41.58.
-- Price is now 6.62% above the gate — **the level has been run without volume twice.**
-- Five panels, four stop revisions ($38.55 → $37.60 → $36.95 → $36.06): the desk's clearest curve-fit signal. Do not re-open on price alone.
+- Confirmation: close **> $273.00 on ≥1.2x (≥52.3M)** — a volume event, not a drift. Entry 273.00, stop 269.88 is 0.40 ATR (too tight); use 267.03 (0.76 ATR), TP1 285.00, R1 2.01.
+- Kill: close **< $267.03** (21 Dec low) puts 273.00 back in the upthrust column.
+- No dip-buy: the entry band the monitor quotes is 2 ATR away and prices 0.96R.
 
 ---
 
-## 🔴 CRWV — C $51.61 (+9.44%) — AGREE, no trade, 3/3
+## 🔴 GOOG — C $286.02 (+0.05%) — AGREE: 21 Dec upthrust stands, lowest volume on the board
 
-closeLoc 64.8%, vol **1.10x**, RSI(W) 53.5, ATR $5.22 (10.11%), SMA50 $53.66 (+3.97%), SMA20 $45.85.
-Two consecutive legs: 16 Dec +14.35% @1.18x closeLoc 93.1% → 17 Dec +9.44% @1.10x closeLoc 64.8%.
+O $283.57 / H $286.25 / L $282.56, closeLoc 93.8%, **vol 0.53x (13.35M vs 25.18M)**, RSI(W) 53.9, ATR $9.59, SMA20 $277.59, SMA50 $291.94, hi20 $298.15.
+21 Dec: O 290.15, H 292.66, L 284.36, C 285.87, closeLoc **18%**, 23.77M — a gap-up upthrust above the 279–279.26 shelf.
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **NO TRADE** | R1 1.04 (p_be 49.0%) on a stop 0.98 ATR away — inside one ATR = noise. Vol gate needs 1.5x, got 1.10x |
-| Wyckoff | **NO TRADE** | Volume **shrinking** on the second push (1.18x → 1.10x) into SMA50 $53.66 = shortening of thrust. No higher low above $44.71 |
-| Medallion | **REJECT — 7.0/10** | closeLoc 64.8% fails. Highest correlation to the semis block (ρ 0.849–0.880) — a leveraged beta print, not an independent signal |
+| Thorp | **NO TRADE — 0.94 ATR stop** | R1 1.33 needs a 288 entry that doesn't exist yet; at the 292.66 gate with 282.56 stop R1 is 0.54. "A 0.94 ATR stop plus a 0.53x bid is a two-sided failure." |
+| Wyckoff | **REVERSED — Phase C/D distribution** | 21 Dec upthrust unclaimed at 292.66; 22 Dec rally on 0.39x of the prior-three average = no-demand test. Short-side or no-trade, not a long. |
+| Medallion | **WATCH — stale label** | Monitor's "testing psychological support at 290" is inverted: close 286.02 is 3.98 BELOW 290. +0.05% on 0.53x is a doji, not a reversal. |
 
-**FINAL — CRWV: no trade. 3/3. Two-day +25% run already priced the move.**
+**FINAL — GOOG: no trade. 3/3. The monitor's 290 "support" line is stale by 3.98.**
 
-- Gate: close > $47.47 **on ≥1.5x** — price cleared, volume did not. 1.10x is a third of the required expansion.
-- Next valid structure stop is $44.71 (1.32 ATR) — that would give R1 ~0.50 at $51.61. Worse payoff than the sub-1-ATR version.
-- First resistance = SMA50 $53.66, **+3.97% overhead**. Chasing a 25% two-day move into overhead supply is the definition of no edge.
+- Confirmation: close **> $292.66 on ≥1.5x (≥37.8M)** resets the upthrust read.
+- Kill: close **< $282.56** (22 Dec low) confirms distribution → 275.29, 271.60.
+- Long stop below 282.56 is 0.36 ATR — untradeable until the level is reclaimed.
 
 ---
 
-## 🔴 MRVL — C $176.68 (+11.02%) — AGREE, no trade, 3/3
+## 🟡 RDDT — C $114.23 (+0.70%) — AGREE: the monitor's dip band is 9–17% above spot
 
-closeLoc **98.2%** (closed at the high), vol **1.08x**, RSI(W) 58.6, ATR $12.91, SMA50 $181.64 (+2.80% overhead), SMA20 $147.42, 6m low $117.80.
+O $111.50 / H $116.67 (new 20d high) / L $110.38, closeLoc 61.2%, **vol 0.98x (4.26M vs 4.34M)**, RSI(W) 66.5, ATR $5.72, SMA20 $98.21 (+16.3% above), SMA50 $109.99, hi20 $116.67.
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **NO TRADE** | R1 1.11 (p_be 47.4%) only at the $181.64 gate — price is not there. Entry at market gives no defined stop |
-| Wyckoff | **NO TRADE** | Single +11% bar, closeLoc 98.2% — right shape, but vol 1.08x is below the >1.2x SOS threshold. One bar does not make a phase; Phase B into overhead supply |
-| Medallion | **WATCH ONLY — 5.0/10** | vol 1.08x fails (not a volume event); ρ_SPY 0.894 — it is the index's beta with the first SMA50 test directly overhead |
+| Thorp | **NO TRADE — unfillable entry** | Monitor's 124.77–134.25 band is 9–17% ABOVE spot; the "stop 110.10" sits below the 22 Dec low 110.38. R1 7.67 is a 45%-TP artefact — strip to a 130 target, R1 2.12. |
+| Wyckoff | **NO SIGNAL — wide-range mid-close** | 22 Dec range 6.29 = 1.10 ATR, closeLoc 61% on 0.76x of 21 Dec = supply into the extension. Only a break >116.67 on ≥1.2x or a 107.84–110.11 retest. |
+| Medallion | **WATCH — upthrust at the 20d high** | high 116.67 = the 20d high, closed 61% of range on average volume. RSI 66.5, 2.8 ATR above SMA20. ρ_SPY 0.629 — partially independent, and the independent factor is fading. |
 
-**FINAL — MRVL: no trade. 3/3. Needs a second bar.**
+**FINAL — RDDT: no trade. 3/3. The only name with a real trend, at the worst spot in it.**
 
-- Gate: **close > $181.64 (SMA50) on ≥1.2x** → entry $181.64, stop $158.77 (1.77 ATR), TP1 $207.03, TP2 $225.00, R1 1.11.
-- **+2.80% (0.38 ATR) to the gate** — nearest structure test on the board after GOOG's SMA20 and NVDA's SMA20.
-- Do not chase +11.02% into the 50-day line at 1.08x volume.
+- Breakout: close **> $116.67 on ≥1.2x (≥5.21M)** → entry 116.67, stop 110.38 (1.10 ATR), TP1 130.00, R1 2.12 (p_be 32%), 2 sh.
+- Preferred: retest 107.84–110.11 that holds on shrinking volume, stop < 107.84 (1.54 ATR), R1 1.99.
+- Kill: close **< $107.84** (18 Dec close) → 18 Dec was climax distribution.
 
 ---
 
-## 🟢 AVGO (sleeve) — C $389.05 (+7.87%) — MODIFIED: HOLD past TP1, trail
+## 🟠 FBK — C $44.01 (−0.14%) — AGREE: no trade, the 3.18x distribution bar is unclaimed
 
-closeLoc **97.3%**, vol **1.22x**, RSI(W) 67.0, ATR $19.36, SMA100 $353.38, EMA200 $368.60.
-Sleeve: 0.2144 sh @ $353.27 · stop $329.40 · TP1 **$381.91 (hit)** · TP2 $412.94 · risked $5.12 · **+$7.67 (+10.13%, 1.50R)**.
+O $44.13 / H $44.20 / L $43.21, closeLoc 80.8%, **vol 1.11x (0.49M vs 0.44M)**, RSI(W) 25.2, ATR $1.31, SMA20 $47.81, SMA50 $51.08, hi20 $53.22, lo20 $42.54.
+18 Dec 1.24M (3.18x) closeLoc 12% = supply into strength; then 0.40M, 0.49M.
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **HOLD + trail** | +1.50R locked notional; stop 3.08 ATR away (18.1% cushion). Trail to $360.01 (1.5 ATR below) → locks ≥+$2.43. Exit at TP1 leaves 2.5R unclaimed |
-| Wyckoff | **HOLD — 17 Dec is an SOS** | closeLoc 97.3% + vol 1.22x + +7.87% through TP1 = confirmed sign of strength. Phase D/E markup. Stop 329.40 structural; tighten only after a close above $400 |
-| Medallion | **CONTINUATION, not exhaustion** | RSI(W) 67.0 < 70 — no exhaustion print. 1.58 ATR bar, not a >2 ATR blow-off. False-signal 2.0/10, the batch's cleanest bar. No add: cap/risk already used |
+| Thorp | **NO TRADE — R1 0.97** | p_be 51.5% before costs vs a 51.3% system win rate. Volume must return above 1.0x after the distribution bar — "0.40M then 0.49M is an absence of buyers, not accumulation." |
+| Wyckoff | **NO SIGNAL — Phase C base attempt** | 18→21→22 Dec at 1.24M → 0.40M → 0.49M on a flat 44 shelf = shortening of thrust to the downside. Not a spring until a wick under 42.54 closes back over 43.21. |
+| Medallion | **NO TRADE — downtrend** | RSI 25.2 is a condition, not a signal. ρ_SPY now 0.762 (was the measured decoupler at 0.216 mid-Dec) — the decoupling has decayed. |
 
-**FINAL — AVGO: HOLD past TP1, trail to protect. 3/3. Sleeve job 6282d2f46c82 executes.**
+**FINAL — FBK: no trade. 2/3 NO TRADE, 1 WATCH — held at the same level.**
 
-- **TP1 $381.91 was taken by the close ($389.05, +1.87% above).** The three experts do NOT recommend selling into the SOS bar.
-- Hard stop stays **$329.40** (3.08 ATR below, 18.1% cushion).
-- Trail proposal: **$360.01 = 1.5 ATR below $389.05** → locks ≥ +$2.43 if stopped, keeps TP2 $412.94 (+6.14%, 1.23 ATR) live.
-- Cut-early rule from 17 Dec ($345) is moot — now 2.44 ATR below the close.
-- **No add** — the sleeve holds one name; the 4% cap and the $5.12 risk unit are already committed.
+- Spring entry: wick **< $42.54 closing back > $43.21 on ≥0.9x (≥0.40M)** → stop 42.54, TP1 46.50, R1 1.70 at a 42.54 entry (p_be 37%).
+- Gate: close **> $44.55 on ≥1.2x** — R1 0.97 still sub-1.0.
+- Kill: close **< $42.54** on rising volume voids the base → next shelf 41.36.
 
 ---
 
-## 🔴 GEV — C $805.20 (+4.97%) — AGREE, no trade, 3/3
+## 🔴 CRWV — C $52.27 (−4.72%) — AGREE: failed SMA50 retest, R1 1.00 is a coin flip
 
-closeLoc 58.4%, vol 0.87x, RSI(W) 54.7, ATR $46.09, SMA50 $820.89 (**+1.95% overhead**), SMA20 $748.96, 6m low $671.79.
-
-| Expert | Call | Key reason |
-|---|---|---|
-| Thorp | **NO TRADE** | R1 1.81 (p_be 35.5%) looks good at the $730.62 trigger — but that entry is 9.26% BELOW spot and never filled. At market: no defined stop |
-| Wyckoff | **NO TRADE** | Reclaimed SMA20 on 0.87x — volume below average, not a liquidity event. SMA50 $820.89 is the first supply shelf |
-| Medallion | **NO TRADE** | Gate did not fire: vol 0.87x < 1.5x. 0.19 ATR to SMA50. Unsizable at $805 vs $293 cap (0.36 sh) |
-
-**FINAL — GEV: no trade. 3/3. Structurally unsizable on this desk.**
-
-- The binding constraint remains **$805/share vs the $293 cap** — even a perfect entry sizes to 0.36 sh.
-- Trigger (unchanged): green close **> $730.62 on ≥1.5x** — but price is 9.26% above it, so the trigger is stale. Rebuild the plan only if it retreats or reclaims SMA50 $820.89 on ≥1.2x.
-
----
-
-## 🔴 MKSI — C $217.62 (+5.99%) — AGREE, plan retired, 3/3
-
-closeLoc 67.0%, vol 1.07x, RSI(W) 55.7, ATR $13.13, SMA50 $209.53, SMA20 $200.72.
+O $53.02 / H $53.69 / L $51.05, closeLoc 46.2%, **vol 0.56x (32.63M vs 58.27M)**, RSI(W) 53.2, ATR $5.10, SMA20 $47.35, SMA50 $52.03, hi20 $57.99, lo20 $37.40.
+18 Dec 95.83M (SOS) → 21 Dec 36.06M closeLoc 34% (upthrust at 57.99) → 22 Dec 32.63M closeLoc 46% (failed retest).
 
 | Expert | Call | Key reason |
 |---|---|---|
-| Thorp | **NO TRADE** | Plan retired. At $209.53 the R1 was 0.39 (p_be 72.0%); price is now **3.72% above that entry** — the level is gone |
-| Wyckoff | **NO TRADE** | Phase B bounce, 1.07x. 20d high $229.76 is the ceiling; no SOS bar |
-| Medallion | **NO TRADE — 8/10** | Volume gate did not fire (1.07x). One-bar bounce above SMA20; no statistical support |
+| Thorp | **NO TRADE — R1 1.00 = p_be 50%** | At spot the stop 45.31 gives R1 1.00 — "a coin flip before costs". At a 53.00 entry it's 0.74 / p_be 57%. |
+| Wyckoff | **SOW-leaning test** | 22 Dec undercut 21 Dec's 53.24 low, failed 55.84, closed mid-range on 0.49x. The stop the monitor quotes (45.31) is the 18 Dec accumulation low, not the 51.05–50.40 shelf the price sits on. |
+| Medallion | **NO TRADE — no willing buyer** | Lightest volume in the batch, closeLoc 46% on a −4.72% bar. UPTREND label on a bar closing below mid = label fighting the tape. |
 
-**FINAL — MKSI: no trade. 3/3. The monitor's "MKSI STOP ZONE $217.62" strip is a stale mislabel — ignore it.**
+**FINAL — CRWV: no trade. 3/3. Stop must sit under 50.40, not 45.31.**
+
+- Reclaim: close **> $55.84 on ≥1.1x (≥64M)** → entry 55.84, stop 50.40 (1.07 ATR), TP2 65.30, R1 1.74 (TP1 58.72 only gives 0.53).
+- Kill: close **< $50.40** on ≥1.1x completes the 21 Dec upthrust → 47.35 SMA20.
+- The monitor's "entry on dip 52.03" is 0.05 ATR from spot — not a dip.
 
 ---
 
@@ -184,61 +167,59 @@ closeLoc 67.0%, vol 1.07x, RSI(W) 55.7, ATR $13.13, SMA50 $209.53, SMA20 $200.72
 
 | Pair | ρ (10d) | Reading |
 |---|---|---|
-| SPY ~ NVDA | **0.923** | index beta |
-| SPY ~ MRVL | 0.894 | index beta |
-| SPY ~ GOOG | 0.872 | index beta |
-| SPY ~ ACMR | 0.861 | index beta |
-| SPY ~ AMZN | 0.830 | index beta |
-| SPY ~ MKSI | 0.797 | index beta |
-| SPY ~ RDDT | 0.766 | index beta |
-| SPY ~ FBK | **0.726** | **no longer the decoupler it was (0.53 on 16 Dec)** |
-| SPY ~ GEV | 0.721 | index beta |
-| SPY ~ CRWV | 0.662 | mid-beta |
-| SPY ~ AVGO | **0.595** | most decoupled of the traded names |
-| AVGO ~ CRWV | 0.453 | — |
-| ACMR ~ CRWV | **0.880** | same complex — one bet |
-| CRWV ~ MRVL | 0.849 | same complex — one bet |
+| SPY ~ NVDA | **+0.926** | index beta |
+| SPY ~ NVDU | +0.924 | index beta (2x NVDA — one bet with NVDA) |
+| SPY ~ GOOG | +0.921 | index beta |
+| SPY ~ AMZN | +0.856 | index beta |
+| SPY ~ FBK | +0.762 | no longer the decoupler it was (0.216 mid-Dec) |
+| SPY ~ ACMR | +0.744 | index beta |
+| SPY ~ MRVL | +0.738 | index beta |
+| SPY ~ MKSI | +0.683 | mid-beta |
+| SPY ~ CRWV | +0.635 | mid-beta |
+| SPY ~ RDDT | +0.629 | most decoupled traded name after GDDY |
+| SPY ~ GDDY | **+0.141** | **the only real decoupler on the board** |
 
-**Effective N = 2.28 for the 13 names** (eigenvalues [8.36, 1.42, 1.08, 0.90, 0.41, …]).
-λ₁ = 8.36 = **64.3% of variance** = one SPY/mega-cap-beta factor. The 17 Dec move (+3% to +12%, SPY +3.30%) was **that one factor**. Counting the six movers as six signals would be the classic error.
+**Effective N ≈ 1.74 across the 27-name scan** (average off-diagonal correlation 0.557; mean ρ² 0.563 → N_eff 1.78). The semis complex (AMKR, ACMR, MRVL, MKSI, NVDA, ON, MCHP, ADI, TXN, GFS, AVGO, NVDU) has an average pairwise correlation of **0.86** — one bet, not twelve.
 
-**FBK is no longer a clean decoupler**: ρ 0.53 on the 16 Dec window, **0.726** now. Its 15–17 Dec bounce was part of the same risk-on bid, not an independent spring.
+**22 Dec was a semis distribution day:** AMKR −6.66% (1.53x), ACMR −7.06%, MRVL −7.64%, MKSI −5.82%, NVDA −4.60%, NVDU −9.23%, ON −4.24%, GFS −4.51%, ADI −3.16%, TXN −2.40%, AVGO −2.71%. SPY closed −0.38% at 92.2% closeLoc on 0.69x — the index is not distributing, the cohort is.
 
 ---
 
 ## ⚠️ Data caveats
 
-- **Monitor RSI is a simple average** — FBK 13.8 vs **26.3** Wilder, NVDA 41.2 vs 43.8, GEV 58.7 vs 54.7, MKSI 62.6 vs 55.7. Monitor RSI discarded for all decisions. FBK's "13.8" would have read as deep oversold; Wilder says 26.3 — the floor has been crossed.
-- **The monitor's "MKSI STOP ZONE $217.62" block is a stale mislabel** from the retired plan — no position exists.
-- **Monitor's OPEN "Stop: $2.00" is a target, not a stop** — 9th consecutive session. OPEN $1.00, RSI(W) 36.8, vol 0.64x, trigger $1.19 needs +19%.
-- **The SPY gate opened on 1.15x — not a volume event.** 14:30 closeLoc 0.7% (14 Dec) → 99.3% (17 Dec) is a 3-session reversal; only one of them had >1.2x volume.
-- **4% cap binds on every name**: at 1% risk ($73.27) a stop must be ≤25% of notional. GEV 1 sh = 2.7× cap, WTM 1 sh = 6.8× cap, AVGO 1 sh = 1.3× cap. Fractional sizing is not tradeable.
-- **FBK R1 0.87 is below 1.0 at the gate** — even if armed, the breakeven win rate is 53.5%. This is a small-size watch, not a conviction entry.
+- **Monitor RSI is a simple average** — GOOG 48.0 vs **53.9** Wilder, FBK 15.6 vs 25.2, AMKR 38.3 vs 42.3, NVDA 38.2 vs 42.5, RDDT 81.9 vs 66.5. Discarded for all decisions. RDDT's 81.9 reads "overbought, avoid"; Wilder says 66.5 — still extended, not a blow-off.
+- **Monitor's AMZN "entry confirmation per approved plan" is stale** — the approved band 257.78–252.35 is 1.84–2.53 ATR below spot and prices R1 0.96. The monitor's 240.19 stop is 4.14 ATR away, under the 20d low 235.96.
+- **Monitor's RDDT "entry on dip 134.25–124.77" is inverted** — 9–17% ABOVE spot. The real dip shelf is 107.84–110.11.
+- **Monitor's GOOG "testing psychological support at 290" is stale** — close 286.02, 3.98 below it; 290 is the gap shelf from the 21 Dec upthrust.
+- **Monitor's CRWV "entry on dip 52.03"** is 0.05 ATR from spot, and its 45.31 stop is the 18 Dec accumulation low, not the 51.05–50.40 shelf.
+- **GEV** "BOUNCE — wait for SMA50 reclaim (>$809.65)" is right in direction, but 1 sh = $799 vs a $293 cap → 0 shares; the markup 671.79 → 869.93 has no volume expansion (0.68x on 22 Dec).
+- **The 4% cap binds on every name** — at 1% risk ($73.27) the cap allows 1 share AMZN, 2 GDDY, 2 RDDT, 6 FBK, 5 CRWV. Realised risk per trade is 16–47% of the stated unit, not 100%.
+- **n_eff = 2.24 per name on a single 5-day move**; a 27-name scan at α=0.05 with Bonferroni requires |z| > 3.11 (raw z > 2.08). Nothing on this board reaches it.
 
 ---
 
 ## Desk conclusion
 
-**Zero entries, zero new arms. Book stays flat at $7,326.71.**
+**Zero entries, zero new arms executed. Book stays flat at $7,326.71. GDDY is the only armed level.**
 
-What changed since the 17 Dec panel:
+What changed since yesterday's panel (22 Dec 04:30):
 
-1. **SPY closed above SMA20 for the first time in 9 sessions** — $719.14, +3.30%, closeLoc 99.3%. Gate OPEN for one session, on a **1.15x** (non-event) volume.
-2. **FBK now passes 3 of 4 gate legs** — RSI(W) 26.3 (>25), 1.40x, closeLoc 83.6%. Only the $44.55 close is missing, by **0.11 ATR**.
-3. **AVGO's sleeve took TP1** — close $389.05, +1.87% above $381.91, an SOS bar (1.22x, closeLoc 97.3%). Panel says **hold for TP2, trail to $360.01**.
-4. **ACMR closed through its gate on price but failed on volume (0.99x)** — the level is spent; at market R1 is 0.04.
-5. **CRWV and MRVL both printed wide-range up bars on <1.1x volume** — selling into those bars counts as shortening of thrust, not confirmation.
-6. **FBK is no longer a decoupler** — ρ_SPY 0.726, up from 0.53. Effective N for the batch = **2.28**, not 13.
+1. **The semis cohort broke.** AMKR −6.66% on 1.53x volume, ACMR −7.06%, MRVL −7.64%, NVDA −4.60%, NVDU −9.23% — a real SOW cluster with volume expansion. SPY only −0.38% on 0.69x, so the index is not distributing: the cohort is.
+2. **SPY's bounce is decelerating on falling volume** — 4th close above SMA20 but 1.64x → 0.69x. 22 Dec was the narrowest bar of the sequence (0.36 ATR) closing 92% of range; Wyckoff reads a Phase C range test with 733.45 unclaimed.
+3. **GDDY became the one name worth arming** — Phase A→B reaccumulation, 21 Dec no-supply test at 1.49M, 22 Dec first SOS bar, ρ_SPY 0.141. Gate: close > 106.85 on ≥1.2x.
+4. **AMZN's plan was re-checked and rejected twice** — R1 0.96 at the approved entry, 0.17 at the gate. Three pushes into 273.00 on falling volume (89.71M → 42.07M → 36.60M) = supply.
+5. **CRWV failed its SMA50 retest on the lightest volume of any name** (0.56x, closeLoc 46.2%). R1 1.00 at spot.
+6. **FBK's distribution bar is still unclaimed** — 18 Dec 3.18x closeLoc 12%, then 0.40M and 0.49M. A Phase C base attempt, not a spring.
+7. **Effective N ≈ 1.74.** Every name is SPY beta except GDDY.
 
 **Nearest live conditions, in order:**
 
-1. **FBK arm gate** — close **> $44.55 on ≥1.2x**, closeLoc ≥66.7%, RSI(W) >25. **+0.34% (0.11 ATR) away** — the closest name on the board.
-2. **AVGO** — hold $329.40, trail to $360.01, TP2 $412.94. Sleeve job executes.
-3. **MRVL** — close **> $181.64 on ≥1.2x** (SMA50 reclaim). **+2.80% away**.
-4. **NVDA** — close **> $139.63** (SMA20 reclaim). **+1.35% away**.
-5. **GOOG** — close **> $275.79** (SMA20 reclaim). **+0.18% away** (0.05 ATR).
-6. **CRWV** — close **> $53.66** (SMA50) on ≥1.5x. **+3.97% away**.
-7. **ACMR** — re-arm only on close **> $38.65 on ≥1.2x** + closeLoc ≥66.7%. Price is 6.62% above it — level spent.
-8. **AVGO** — TP2 $412.94 (+6.14%).
+1. **GDDY gate** — close **> $106.85 on ≥1.2x (≥3.71M) AND closeLoc ≥66.7%**. **+1.80% (+0.45 ATR) away.** R1 1.22, stop 101.00, 2 sh.
+2. **AMZN** — close **> $273.00 on ≥1.2x (≥52.3M)**. **+0.06% away** but R1 0.17 at the gate — needs a volume event, not a drift.
+3. **RDDT** — close **> $116.67 on ≥1.2x**, or a retest of 107.84–110.11. **+2.14% away** for the breakout.
+4. **GOOG** — close **> $292.66 on ≥1.5x** resets the upthrust. **+2.32% away.** Kill < $282.56.
+5. **CRWV** — reclaim **$55.84 on ≥1.1x**. **+6.8% away.** Kill < $50.40.
+6. **FBK** — spring: wick < $42.54 closing > $43.21 on ≥0.9x. **+3.4% away.**
+7. **MRVL / MKSI / ACMR** — 9–12% from their re-arm gates. No action this week.
 
 *Paper/planning levels only — no live orders placed by this agent.*
