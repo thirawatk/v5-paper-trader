@@ -1,80 +1,87 @@
-# 📊 Daily Entry Report — Tue 29 Dec 2026 ICT
+# 📊 Daily Entry Report — Wed 30 Dec 2026 ICT
 
 ## 🔍 Full Scan Results
-Scanned: 1,218 stocks (2,283 market rows / 1,463-ticker universe) | Candidates (score ≥7.0): **0**
 
-**Near-miss (below floor):** 1 name — CLX 6.5
+Scanned: 1,225 stocks | Candidates: 1
 
 | Ticker | Score | Price | %Δ | Setup reason |
-|---|---|---|---|---|
-| CLX | 6.5 | $103.88 | -1.85% | PULLBACK — below SMA20 $109.71, above SMA50 $102.78; Stoch 9.9; RSI 42.5; vol 1.11x; closed at 14% of range |
+|--------|------:|------:|---:|--------------|
+| XNCR | 7.5 | $35.40 | -1.28% | PULLBACK, RSI 44.0, Stoch 18.9, vol 0.38x, $2.7B mcap |
 
-**Filter outcome:** zero candidates cleared the 7.0 composite floor. CLX (NYSE, $12.8B mcap, ~2.2M avg vol) clears the liquidity floor and was reviewed as the day's only near-miss. Watchlist names (GOOG, RDDT, GDDY, ZS, BCC, FBK, AMZN, MRVL, GEV, WTM, ITRN, NVDA, ACMR, AMKR, CRWV, OPEN) showed no 🟢 entry verdict in the monitor snapshot. ZS and AMZN are held → context only.
+_Qualifying threshold ≥7.0. No other name cleared the bar out of 1,225 — a single-candidate day, no cross-sectional confirmation._
 
 ## ⚡ Intra-Day Watchlist Snapshot (informational)
 
 | Ticker | Price | %Δ | RSI | Vol | SMA 20 | SMA 50 | SMA 100 | 5d | Verdict |
-|---|---|---|---|---|---|---|---|---|---|
-| CLX | $103.88 | -1.85% | 42.5 | 1.11x | $109.71 | $102.78 | $97.81 | 3🔴/2🟢 | 🟡 WATCH — NO BET |
+|--------|------:|----:|---:|----:|-------:|-------:|--------:|---|---------|
+| GOOG | $281.75 | -1.40% | 51.4 | 0.63x | $279.11 | $287.29 | $314.37 | 3🔴/2🟢 | ⏳ MONITOR |
+| RDDT | $107.67 | -3.93% | 66.0 | 1.18x | $102.17 | $106.61 | $130.51 | 3🔴/2🟢 | — |
+| GDDY | $105.38 | +0.97% | 58.9 | 0.21x | $101.89 | $106.43 | $102.40 | 2🔴/3🟢 | ⏳ MONITOR |
+| ZS | $293.71 | +1.33% | 53.9 | 0.44x | $276.80 | $243.27 | $217.63 | 1🔴/4🟢 | HELD — context only |
+| BCC | $55.54 | +0.71% | 27.0 | 0.69x | $59.05 | $66.48 | $72.16 | 2🔴/3🟢 | — |
+| FBK | $44.51 | -0.74% | 28.2 | 0.83x | $46.26 | $50.57 | $53.06 | 2🔴/3🟢 | — |
+| AMZN | $273.99 | -0.02% | 68.2 | 0.48x | $261.45 | $258.56 | $257.82 | 2🔴/3🟢 | HELD — context only |
+| MRVL | $159.62 | -1.41% | 58.5 | 0.47x | $157.66 | $168.82 | $204.93 | 3🔴/2🟢 | — |
+| GEV | $809.29 | -0.83% | 64.3 | 0.48x | $775.63 | $798.86 | $881.35 | 3🔴/2🟢 | ⏳ entry zone above price |
+| ACMR | $36.13 | -2.88% | 41.1 | 0.46x | $39.63 | $44.15 | $59.28 | 3🔴/2🟢 | 🔴 WAIT |
+| NVDA | $140.11 | -1.23% | 58.9 | 0.52x | $136.53 | $164.22 | $193.65 | 2🔴/3🟢 | — |
+| VOO | $676.87 | -0.35% | 55.9 | — | $677.93 | $677.93 | $692.28 | — | LT DCA zone |
+| VXUS | $77.97 | -0.18% | 39.0 | — | $80.39 | $80.39 | $83.38 | — | LT DCA zone |
 
 ## 📍 Entry Verdicts & Levels (new entries only)
 
 | Ticker | Verdict | Regime | Entry Zone | Stop | TP | Trigger/Notes |
-|---|---|---|---|---|---|---|
-| CLX | 🟡 WATCH — NO BET | PULLBACK (below SMA20, above SMA50) | buy-stop $106.40 (above 12-28 high $105.85) — NOT armed | $102.70 (below 12-23 low $103.24, 1.25 ATR) | $111.30 | Trigger NOT PRINTED — last bar closed 14% of range on 1.11x vol; no SOS bar, no Wyckoff event |
+|--------|---------|--------|-----------|------|-----|---------------|
+| XNCR | 🔴 NO NEW ENTRY | DOWNTREND / distribution | $36.20 buy-stop (above 12-29 high $36.17) | $31.47 (2.0x ATR) | TP1 $39.33 / TP2 $40.31 | NOT PRINTED — price sits on the 20d low shelf, below SMA20, volume contracting 0.37x |
 
-## 🧠 3-Expert Analysis (delegate_task — 3 independent subagents per ticker)
+## 🧠 3-Expert Analysis (delegate_task — 3 independent subagents)
 
-### CLX | Entry $106.40 (buy-stop) | Stop $102.70 | TP1 $108.50 | TP2 $111.30 | R:R 0.57 / 1.32 | Trigger: NOT PRINTED — 12-28 close 14% of range, 1.11x vol, 6 lower lows since 12-11
+### XNCR | Entry $36.20 | Stop $31.47 | TP1 $39.33 | TP2 $40.31 | R:R 1.00R / 1.25R | Trigger: NOT PRINTED — last close $35.40 (-1.28%), close location 18.4% of range, volume 0.37x avg, 3rd lower high in a row
 
 | Expert | Verdict | Conf | Action |
-|---|---|---|---|
-| thorp-edge-evaluation | **NO BET** — 19/40 (below 25 proceed bar) | High | Stand aside; fails edge-test vs SPY |
-| wyckoff-2-0-trader | **NO TRADE** — no Wyckoff event (no SC/AR/ST/Spring/LPS/SOS); marking-down falling knife | High | Only a volume-expanding SOS above $106.40 would open a conditional long |
-| medallion-pattern-recognition | **NO BET** — conditional base rates fail all horizons; t≈1.7 < 3.0; n_eff=1 | High | Statistics fail the Medallion bar |
+|--------|---------|------|--------|
+| Thorp edge (12/40) | NO BET | HIGH | No edge thesis stateable; scorecard fails logical basis (1) and statistical significance (1) |
+| Wyckoff 2.0 | NO ENTRY | HIGH | Phase D distribution → markdown; LH chain 40.38→40.23→38.12→36.50→36.17; no Spring, no SOS, no demand |
+| Medallion patterns | NO BET | HIGH | n_eff = 1, single ticker, single period, t-stat cannot exceed ~1.0; fails every validation box |
 
-**Key math (recomputed from approved levels):** entry $106.40, stop $102.70 (risk $3.70 = 1.25 ATR). TP1 $108.50 → **R1 0.57, breakeven p = 1/(1+0.57) = 63.8%** — R1 below 1.0, structurally unprofitable. TP2 $111.30 → R2 1.32, breakeven p = 43.0%. TP1 would need to be ≥ $110.10 for R1 = 1.0 at this entry/stop. The Thorp child's own tuple ($106.40 / $99.86, risk $6.54 = 2.20 ATR) is worse still: TP1 $108.50 → R1 0.32 (be 75.7%), TP2 $112.30 → R2 0.90 (be 52.6%); it also breaches the 15% notional cap (16 sh × $106.40 = $1,702 vs cap $1,605). The screener's "R 1.25" used the *last close* $103.88 as entry with a $97.95 stop (2.00 ATR) — that is not a Wyckoff trigger price, and at the required buy-stop above $105.85 the same stop gives R1 0.44.
-
-**Base rate caveat:** CLX's own 6-month history (n=28 conditional bars where RSI<45 AND close<SMA20) — 5d hit 35.7% / mean −1.92% vs unconditional 53.3% / +0.45%; 10d 35.7% / −2.34% vs 56.4% / +1.30%; 20d 60.7% / +0.49% vs 66.4% / +3.46%. Conditional mean is **worse than unconditional at all three horizons**. Selected from a 1,463-ticker scan → multiple-testing hurdle far above t=3.0; n_eff ≈ 1 (one name, one regime, no out-of-sample split). Volume gate warning: 1.11x on a close at 14% of range is distribution, not accumulation.
-
-**Consensus:** NO ENTRY. Direction: neutral/skip. Invalidation: break below $103.24 (20d low) targets $99.50 (SMA100/EMA200 confluence). Catalyst risk: no confirmed earnings date — unpriced gap risk. Do NOT market-buy the pullback; do NOT lower the stop to rescue the R multiple — the binding constraint is the trigger price and the absent SOS bar, not the stop.
+**Consensus:** NO ENTRY. All three independent experts rejected the name. Size: 0. Stop $31.47 is structural (2.0x ATR, correct width) and would be valid on a confirmed trigger, but R1 = 1.25 with a 44.5% breakeven probability is not a sufficient edge — Wyckoff notes the scanner's stop-to-TP geometry reads only 0.76R at the $37.10 reclaim trigger. Invalidation: any close below $34.90 (20d low) kills the shelf. Catalyst risk: biotech Q4/FY reporting Jan–Feb, earnings date unretrievable (Yahoo quoteSummary 401) — binary gap risk unquantified. Do NOT: do not market-buy, do not arm a buy-stop into a contracting-volume lower-high sequence.
+**Budget $2,500 — $0 deployed today.**
 
 ## 🚨 Active Positions — informational only (owned by 906420a9f2e2)
 
 | Ticker | Price | Entry | P&L | Regime | RSI | ATR | Monitor flag |
-|---|---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — | No open paper-desk positions (book flat, cash $7,326.71) |
+|--------|------:|------:|----:|--------|----:|----:|--------------|
+| ZS | $293.71 | — | — | UPTREND | 53.9 | — | no flag |
+| AMZN | $273.99 | — | — | UPTREND | 68.2 | — | no flag |
 
-Monitor report shows **0 open positions, 0 exit signals, 27 tickers watched, 5 entry verdicts**. Position decisions belong to 906420a9f2e2. Note: the 04:30 monitor's 🟢 UPTREND verdicts on AMZN and GEV are context only — AMZN is held and cannot be re-entered as a new position.
+No exit signals fired on 30 Dec (exit signals: 0, open positions: 0 in this job's book). Any position action stays with cron 906420a9f2e2 — nothing re-decided here.
 
 ## 📈 Journey Snapshot
 
 | Account | Capital | Deployed | Total | Today | Target |
-|---|---|---|---|---|---|
-| Journey (10-position sleeve) | $9,680.02 | $465.11 (5/5) | $10,145.13 | $0.00 | $100/day (1%) |
+|---------|--------:|---------:|------:|------:|-------:|
+| Journey | $9,680.02 | $465.11 (5/5) | $10,145.13 🟢 +1.45% | $+0.00 | $100/day |
 
 | Ticker | Entry→ | R | Days | Status |
-|---|---|---|---|---|
-| ARKW | $154.06→$151.38 | -0.4R | 4d | 🔴 |
-| HUBS | $240.51→$239.86 | -0.0R | 4d | 🔴 |
-| ZM | $109.84→$106.30 | -0.5R | 4d | 🔴 |
-| BCO | $127.46→$127.63 | +0.0R | 16d | 🟢 |
-| VSTS | $16.52→$16.67 | +0.1R | 11d | 🟢 |
+|--------|-------:|--:|-----:|--------|
+| ARKW | $154.06→$151.38 | -0.4R | 4 | 🔴 |
+| HUBS | $240.51→$239.86 | -0.0R | 4 | 🔴 |
+| ZM | $109.84→$106.30 | -0.5R | 4 | 🔴 |
+| BCO | $127.46→$132.94 | +0.8R | 17 | 🟢 |
+| VSTS | $16.52→$16.77 | +0.2R | 12 | 🟢 |
 
-Stats: W/L 5/5 (50% WR) | Total R +1.54 (avg +0.15) | Total P&L +$145.12 | PF 1.38 | Max DD 1.7% | VIX 15.6
+Stats: 10 trades, 5W/5L, WR 50%, PF 1.38, total R +1.54, avg R +0.15, max DD 1.7%, P&L $+145.12.
 
 ## 📋 SUMMARY — All Entry Points
 
 | Ticker | Side | Entry | Stop | TP1 | TP2 | R:R | Trigger State | Expert Consensus | Budget $2,500 |
-|---|---|---|---|---|---|---|---|---|---|
-| CLX | Long (conditional) | $106.40 buy-stop | $102.70 | $108.50 | $111.30 | 0.57 / 1.32 | NOT PRINTED | 3/3 NO BET / NO TRADE | $0 deployed |
-
-**No entries today.** The scan cleared zero names at the 7.0 floor; the one near-miss (CLX 6.5) was rejected by all three experts on measured expectancy: 19/40 Thorp score, no Wyckoff structure event, conditional base rates below unconditional at every horizon, t≈1.7 vs the t>3 Medallion bar. CLX becomes actionable only if a wide-range SOS bar closes in the upper third of its range on ≥1.5–2.5x volume expansion above $106.40 AND R1 recomputes ≥1.0 — with entry $106.40 that requires TP1 ≥ $110.10, not the current $108.50.
+|--------|------|------:|-----:|----:|----:|----:|---------------|------------------|--------------:|
+| XNCR | LONG | $36.20 (buy-stop) | $31.47 | $39.33 | $40.31 | 1.00R / 1.25R | NOT PRINTED — $35.40 close, 18.4% of range, 0.37x vol | 3/3 NO ENTRY | $0 of $2,500 |
 
 ## 🏁 Final Results (3-expert consensus on the day's best entry)
 
 | Ticker | Best Call | Direction | Size | Entry | Stop | TP | R:R | Expert Consensus | Invalidation | Catalyst risk | Budget $2,500 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| CLX | NO BET | — | 0 shares | $106.40 buy-stop (not armed) | $102.70 | $108.50 / $111.30 | 0.57 / 1.32 | 3/3 NO BET or NO TRADE | Close < $103.24 (20d low) → $99.50 | Unknown earnings date — unpriced gap | $0 |
+|--------|-----------|-----------|------|------:|-----:|---:|----:|------------------|--------------|---------------|--------------:|
+| XNCR | NO ENTRY | long-only candidate, rejected | 0 sh | $36.20 (unarmed) | $31.47 | $40.31 | 1.25R | 3/3 NO ENTRY (12/40 edge, Phase D distribution, n_eff=1) | close < $34.90 (20d low) | Jan–Feb Q4/FY earnings, date unknown, binary biotech gap | $0 |
 
-**Bottom line:** zero qualifying scan candidates, zero watchlist 🟢 signals, one near-miss rejected 3/3. No capital deployed today. Watch CLX for a volume-expanding SOS bar above $106.40; without it, stand aside.
+**Verdict: no new entry today.** Single-candidate scan, and all three experts independently rejected it — an unconfirmed pullback sitting on the 20-day low with contracting volume, a three-bar lower-high sequence, and no measurable edge (Thorp 12/40, below the 20/40 floor). Watch for a Spring below $34.90 with volume rejection, or a reclaim of $37.10, before re-scoring.
