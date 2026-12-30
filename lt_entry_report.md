@@ -1,35 +1,35 @@
-# 📊 Long-Term Entry Report — Wed 30 Dec 2026 04:30 ICT
+# 📊 Long-Term Entry Report — Thu 31 Dec 2026 04:30 ICT
 
 ## 📊 VOO Long-Term Entry Alert
 
-Price: $676.87 (-0.35%) | RSI: 55.9 | Trend: neutral
+Price: $670.86 (-0.89%) | RSI: 52.4 | Trend: neutral
 
-SMA50: $677.93 | SMA100: $692.28 | EMA200: $670.32
+SMA50: $677.26 | SMA100: $691.88 | EMA200: $670.32
 
-52-week high: $718.47 | Drawdown: -5.8%
+52-week high: $718.47 | Drawdown: -6.6%
 
-ATR: $10.29 (1.5%)
+ATR: $10.09 (1.5%)
 
 🔔 Signals:
-  • -5.8% from 52-week high
-  • Below SMA100 ($692.28) — deep value zone
+  • -6.6% from 52-week high
+  • Below SMA100 ($691.88) — deep value zone
 
 💡 Long-term DCA opportunity — consider adding at these levels
 ---
 
 ## 📊 VXUS Long-Term Entry Alert
 
-Price: $77.97 (-0.18%) | RSI: 39.0 | Trend: bearish
+Price: $77.57 (-0.51%) | RSI: 35.1 | Trend: bearish
 
-SMA50: $80.39 | SMA100: $83.38 | EMA200: $81.92
+SMA50: $80.28 | SMA100: $83.28 | EMA200: $81.90
 
-52-week high: $88.62 | Drawdown: -12.0%
+52-week high: $88.62 | Drawdown: -12.5%
 
-ATR: $1.04 (1.3%)
+ATR: $1.01 (1.3%)
 
 🔔 Signals:
-  • -12.0% from 52-week high
-  • Below SMA100 ($83.38) — deep value zone
+  • -12.5% from 52-week high
+  • Below SMA100 ($83.28) — deep value zone
 
 💡 Long-term DCA opportunity — consider adding at these levels
 
@@ -39,5 +39,5 @@ ATR: $1.04 (1.3%)
 
 | Ticker | Price | Chg | RSI | Trend | SMA50 | SMA100 | EMA200 | 52w High | Drawdown | ATR | Signals |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|VOO|$676.87|-0.35%|55.9|neutral|$677.93|$692.28|$670.32|$718.47|-5.8%|$10.29|-5.8% from 52-week high; Below SMA100 ($692.28) — deep value zone|
-|VXUS|$77.97|-0.18%|39.0|bearish|$80.39|$83.38|$81.92|$88.62|-12.0%|$1.04|-12.0% from 52-week high; Below SMA100 ($83.38) — deep value zone|
+|VOO|$670.86|-0.89%|52.4|neutral|$677.26|$691.88|$670.32|$718.47|-6.6%|$10.09|-6.6% from 52-week high; Below SMA100 ($691.88) — deep value zone|
+|VXUS|$77.57|-0.51%|35.1|bearish|$80.28|$83.28|$81.90|$88.62|-12.5%|$1.01|-12.5% from 52-week high; Below SMA100 ($83.28) — deep value zone|
