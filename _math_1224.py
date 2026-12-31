@@ -19,7 +19,13 @@ BARS_FILE = f"{SCRIPTS}/_bars_1224.json"
 
 
 def _to_bar_rows(frame):
-    """Normalize a pandas OHLC frame from either data source (tv = lowercase, yahoo = Capitalized)."""
+    """Normalize a pandas OHLC frame from either data source (tv = lowercase, yahoo = Capitalized).
+
+    Rows with any NaN field (Yahoo emits one for NVDU's first bar) are dropped before
+    the Wilder seeding, otherwise RSI comes back NaN.
+    """
+    frame = frame.dropna(subset=[c for c in frame.columns if c.lower() in
+                                 ("open", "high", "low", "close", "volume")])
     columns = {name.lower(): name for name in frame.columns}
     rows = []
     for ts, record in frame.iterrows():
@@ -52,24 +58,29 @@ def _fetch_yahoo(ticker):
     return _to_bar_rows(frame) if len(frame) > MIN_SEED_BARS else None
 
 
-def load_daily_bars():
-    try:
-        from tvDatafeed import TvDatafeed
-        client = TvDatafeed()
-    except Exception as exc:
-        print("TradingView unavailable:", exc)
-        client = None
+def last_market_date():
+    """Latest completed US session date, taken from the SPY benchmark series."""
+    spy = _fetch_yahoo("SPY")
+    return spy[-1]["date"] if spy else None
 
-    history = {}
+
+def load_daily_bars():
+    """Yahoo is the source today: TradingView was missing 22 Dec bars for 6 names."""
+    latest_session = last_market_date()
+    print("last completed US session:", latest_session)
+
+    history, stale = {}, []
     for ticker in UNIVERSE:
-        bars = _fetch_tv(ticker, client) if client else None
-        if bars is None:
-            bars = _fetch_yahoo(ticker)
+        bars = _fetch_yahoo(ticker)
         if bars is None:
             print("NO BARS", ticker)
-        else:
-            history[ticker] = bars
-        time.sleep(0.15)
+            continue
+        if bars[-1]["date"] != latest_session:
+            stale.append(ticker)
+        history[ticker] = bars
+        time.sleep(0.1)
+    if stale:
+        print("STALE (last bar != session):", stale)
     return history
 
 
